@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lokales LLM · Opfold-Dokumentation</title>
+    <meta name="description" content="Lokales LLM: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-B3ZLJ2r0.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-DcePIiPe.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/plugin-local-llm.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-local-llm.html" aria-current="page">Lokales LLM</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-local-llm.html" aria-current="page">Lokales LLM</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Lokales LLM</h1>
+<p>Das Plugin fügt zwei Chat-Agenten hinzu, die ein Modell auf deinem Computer ausführen. Kein Text verlässt den Computer.</p>
+<ul>
+<li><strong>llama.cpp (lokales Modell)</strong>: Opfold führt den Agenten mit dem llama.cpp-Server aus. Das Modell kann die Dateien des Vaults lesen, durchsuchen und ändern, und es kann Befehle ausführen.</li>
+<li><strong>Lokales Modell (Ollama)</strong>: Ollama führt das Modell aus. Das Modell hat keine Werkzeuge.</li>
+</ul>
+<h2 id="llama-cpp">llama.cpp</h2>
+<ol>
+<li>Installiere llama.cpp, zum Beispiel:</li>
+</ol>
+<pre><code class="language-bash">brew install llama.cpp
+</code></pre>
+<ol start="2">
+<li>Öffne <strong>Einstellungen &gt; Anbieter &gt; llama.cpp</strong>.</li>
+<li>Gib unter <strong>Modell installieren</strong> ein Hugging-Face-Repository mit GGUF-Dateien und die Quantisierung ein, zum Beispiel <code>ggml-org/Qwen3-8B-GGUF:Q8_0</code>. Wähle danach <strong>Installieren</strong>.</li>
+<li>Öffne in Opfold eine Chat-Session. Wähle in der Auswahl <strong>llama.cpp (lokales Modell)</strong> und danach das Modell.</li>
+</ol>
+<p>Opfold speichert die Modelldateien im Ordner <code>.opfold/models</code> in deinem Home-Ordner. Der erste Chat-Durchgang startet den Server und lädt das Modell. Der Abschnitt <strong>Server</strong> beim Anbieter zeigt den Zustand des Servers.</p>
+<p>Der Berechtigungsmodus des Chats legt die Werkzeuge fest. Im Modus <strong>Nur lesen</strong> liest das Modell nur. Im Modus <strong>Manuell</strong> fragt das Modell vor jeder Änderung und vor jedem Befehl.</p>
+<h3 id="workflows-und-teams">Workflows und Teams</h3>
+<p>Auch ein Workflow-Schritt und ein Team-Mitglied können ein Modell von llama.cpp nutzen. Die Opfold-App startet den Server und lädt das Modell. Der Lauf muss deshalb in der App starten.</p>
+<ul>
+<li><strong>Workflow</strong>: Wähle in der Auswahl des Schritts den Agenten <strong>llama-cpp</strong> und ein Modell. Eine Workflow-Datei kann auch <code>agent: llama-cpp</code> und ein <code>model</code> angeben. Der Schritt läuft ohne eine Person. Das Modell ändert deshalb Dateien und führt Befehle ohne Rückfrage aus.</li>
+<li><strong>Team</strong>: Wähle für ein Mitglied <strong>llama.cpp (lokales Modell)</strong> und ein Modell. Ein Mitglied ohne Schreibrecht liest nur. Ein Mitglied mit Schreibrecht ändert Dateien, führt aber keine Befehle aus. Das Mitglied hat keine Team-Werkzeuge, zum Beispiel das Whiteboard.</li>
+</ul>
+<p>Der Server hält immer nur ein Modell. Zwei Schritte oder Mitglieder mit verschiedenen Modellen laden ihre Modelle abwechselnd, und jedes Laden braucht Zeit.</p>
+<h2 id="ollama">Ollama</h2>
+<ol>
+<li>Installiere Ollama. Lade danach in einem Terminal ein Modell, zum Beispiel:</li>
+</ol>
+<pre><code class="language-bash">ollama pull llama3.2
+</code></pre>
+<ol start="2">
+<li>Öffne in Opfold eine Chat-Session.</li>
+<li>Wähle in der Auswahl <strong>Lokales Modell (Ollama)</strong> und danach das Modell.</li>
+</ol>
+<p>Die Auswahl listet die Modelle auf, die <code>ollama list</code> zeigt.</p>
+<h2 id="grenzen">Grenzen</h2>
+<ul>
+<li>Das Modell von Ollama hat keine Werkzeuge. Es liest keine Datei des Vaults und ändert nichts. Es antwortet nur aus dem Text des Chats.</li>
+<li>Ein kleines Modell von llama.cpp kann ein falsches Werkzeug aufrufen oder zu früh aufhören. Ein Modell mit Werkzeug-Unterstützung und 8 Milliarden Parametern oder mehr liefert bessere Ergebnisse.</li>
+<li>Die Geschwindigkeit hängt von deinem Computer und von der Größe des Modells ab.</li>
+<li>Ein Workflow oder ein Team mit einem lokalen Modell läuft nicht aus dem Terminal, weil nur die App den Server startet.</li>
+</ul>
+<h2 id="wann-du-das-plugin-nutzt">Wann du das Plugin nutzt</h2>
+<p>Nutze es für private Texte, für einen schnellen Entwurf und für die Arbeit ohne Netzwerk. Nutze llama.cpp, wenn der lokale Agent Dateien lesen oder ändern muss.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./plugin-action-block.html"><span class="c-docs-pager__label">Zurück</span>Aktionsblöcke</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./command-line.html"><span class="c-docs-pager__label">Weiter</span>Kommandozeile</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#llama-cpp">llama.cpp</a></li>
+            <li><a class="c-docs-nav__link" href="#ollama">Ollama</a></li>
+            <li><a class="c-docs-nav__link" href="#grenzen">Grenzen</a></li>
+            <li><a class="c-docs-nav__link" href="#wann-du-das-plugin-nutzt">Wann du das Plugin nutzt</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort</p>
+      </div>
+    </footer>
+  </body>
+</html>
