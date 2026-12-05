@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Der Vault · Opfold-Dokumentation</title>
+    <meta name="description" content="Der Vault: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-CIUMG_6b.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-WRHJ6mis.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/vault.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link is-active" href="./vault.html" aria-current="page">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link is-active" href="./vault.html" aria-current="page">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Der Vault</h1>
+<p>Der Vault ist der Ordner, mit dem Opfold arbeitet. Jeder Teil deiner Arbeit ist eine Datei darin.</p>
+<h2 id="die-ordner">Die Ordner</h2>
+<p>Opfold verwendet standardmäßig diese Ordner. Du kannst jeden Namen in den Einstellungen des Vaults ändern.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Ordner</th>
+<th>Inhalt</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>00 Context</code></td>
+<td>Notizen über dich und dein Team sowie die Workflows in <code>00 Context/workflows</code></td>
+</tr>
+<tr>
+<td><code>01 Inbox</code></td>
+<td>Neue Notizen ohne festen Platz, zum Beispiel aus der Schnellerfassung</td>
+</tr>
+<tr>
+<td><code>02 Projects</code></td>
+<td>Ein Ordner für jedes Projekt, mit seinen Aufgaben</td>
+</tr>
+<tr>
+<td><code>05 Daily Notes</code></td>
+<td>Eine Notiz für jeden Tag</td>
+</tr>
+<tr>
+<td><code>08 Templates</code></td>
+<td>Vorlagen für neue Notizen</td>
+</tr>
+<tr>
+<td><code>skills</code></td>
+<td>Die Skills deiner Agenten</td>
+</tr>
+</tbody></table></div>
+<h2 id="der-versteckte-ordner">Der versteckte Ordner</h2>
+<p>Der Ordner <code>.opfold</code> enthält die Daten der App.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Pfad</th>
+<th>Inhalt</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>.opfold/config.json</code></td>
+<td>Die Einstellungen des Vaults</td>
+</tr>
+<tr>
+<td><code>.opfold/agents.json</code></td>
+<td>Deine Agenten und ihre Modelle</td>
+</tr>
+<tr>
+<td><code>.opfold/sessions</code></td>
+<td>Deine Chat-Sessions</td>
+</tr>
+<tr>
+<td><code>.opfold/workflows</code></td>
+<td>Die Läufe und die Zeitpläne der Workflows</td>
+</tr>
+<tr>
+<td><code>.opfold/plugins</code></td>
+<td>Die Plugins, die du in diesen Vault installiert hast</td>
+</tr>
+</tbody></table></div>
+<h2 id="dateien-in-der-app">Dateien in der App</h2>
+<ul>
+<li><strong>Dateibaum:</strong> Wähle das Ordnersymbol oben in der Seitenleiste. Der Baum merkt sich die geöffneten Ordner und seine Position.</li>
+<li><strong>Dateibereich:</strong> Ein Klick auf eine Datei öffnet sie rechts. Mehrere Dateien erscheinen als Tabs. Mit einem Rechtsklick auf einen Tab kannst du die Datei umbenennen oder in den Papierkorb verschieben. Im selben Menü schließt du alle Tabs oder die Tabs rechts oder links davon. Ein Tab mit ungespeicherten Änderungen bleibt offen. Die Tab-Leiste scrollt, und ihre Bildlaufleiste liegt unter den Tabs.</li>
+<li><strong>Pfad einer Datei:</strong> Die Werkzeugleiste zeigt den Pfad der offenen Datei mit dem Dateinamen am Ende. Scrolle den Pfad nach links, um die Ordner zu sehen.</li>
+<li><strong>Aktionen einer Datei:</strong> Das Menü <strong>Aktionen</strong> in der Werkzeugleiste startet eine Session mit der Datei als Anhang oder öffnet die Workflows mit der Datei als Aufgabendatei. Für eine Markdown-Datei speichert das Menü auch eine PDF-Datei, wenn das Plugin PDF-Export an ist. <strong>Im Dateimanager zeigen</strong> zeigt die Datei im Finder.</li>
+<li><strong>Dateitypen:</strong> Opfold zeigt Markdown, Code, Tabellen (CSV), Bilder, PDF-Dateien und Diagramme.</li>
+<li><strong>Befehle in Markdown:</strong> Ein Codeblock mit einer Shell-Sprache, zum Beispiel <code>bash</code>, <code>sh</code>, <code>zsh</code> oder <code>powershell</code>, enthält Befehle für ein Terminal. Der Block hat eine Schaltfläche, die den Befehl kopiert, und eine Schaltfläche, die ein Terminal im Vault-Ordner öffnet.</li>
+<li><strong>Tabellen in Markdown:</strong> Ziehe die rechte Linie einer Kopfzelle, um die Breite der Spalte zu ändern. Die Schaltfläche oben rechts an der Tabelle öffnet die Tabelle im Vollbild.</li>
+<li><strong>Bearbeiten:</strong> Wähle im Dateibereich <strong>Quelltext bearbeiten</strong>. Ändere den Text. Speichere dann die Datei. Cmd+E wechselt die offene Datei zwischen Vorschau und Bearbeitungsmodus. Der Editor hat Syntaxfarben, Zeilennummern und Rückgängig mit Cmd+Z. Tab fügt zwei Leerzeichen am Cursor ein. Mit einer Auswahl rückt Tab jede ausgewählte Zeile ein.</li>
+<li><strong>Vim-Modus:</strong> Schalte in den Einstellungen auf der Seite <strong>Editor</strong> den Schalter <strong>Tasten von vim nutzen</strong> ein. Der Editor nutzt dann die Tasten von vim. Der Schalter <strong>Dateieditor</strong> auf derselben Seite schaltet vim nur für den Editor aus. Der Status unter dem Text zeigt den Modus, zum Beispiel <code>--NORMAL--</code>. Escape wechselt in den Normalmodus, und <code>:w</code> speichert die Datei. <code>:q</code> geht zurück zur Vorschau, und <code>:wq</code> speichert die Datei und geht zurück zur Vorschau. Mit dem Schalter <strong>Navigation der App</strong> startet <code>i</code> außerhalb eines Textfelds den Bearbeitungsmodus der offenen Datei. Im Editor geht eine Taste mit Ctrl an vim, zum Beispiel Ctrl+R für Wiederholen. Die Tastenkürzel der App funktionieren mit ⌘. Die Seite <strong>Editor</strong> der Einstellungen zeigt eine Tabelle der Tasten.</li>
+<li><strong>An derselben Stelle bearbeiten:</strong> Klicke in der Vorschau in den Text oder markiere einen Text. Wähle dann <strong>Quelltext bearbeiten</strong>. Der Editor setzt den Cursor an diese Stelle. Ein Klick auf eine Plugin-Karte, ein Diagramm oder einen Befehlsblock setzt den Cursor an den Anfang des Blocks.</li>
+<li><strong>An derselben Stelle lesen:</strong> Setze den Cursor im Bearbeitungsmodus an eine Stelle, und wähle die Vorschau. Die Vorschau zeigt den Block, in dem der Cursor steht, und hebt ihn kurz hervor.</li>
+<li><strong>In einer Datei suchen:</strong> Drücke im Bearbeitungsmodus Cmd+F (Strg+F unter Windows und Linux). Die Suchleiste markiert jeden Treffer und zeigt die Zahl der Treffer. Enter wählt den nächsten Treffer, Shift+Enter den vorherigen Treffer. Escape schließt die Leiste.</li>
+<li><strong>Links:</strong> Ein Link in einer Chat-Antwort öffnet die Datei. Ein Link mit einer Zeilennummer, zum Beispiel <code>notes/plan.md:12</code>, öffnet die Datei an dieser Zeile.</li>
+</ul>
+<h2 id="dateien-und-ordner-aendern">Dateien und Ordner ändern</h2>
+<p>Klicke mit der rechten Maustaste auf einen Eintrag im Dateibaum, um seine Befehle zu sehen. Ein Rechtsklick auf die freie Fläche des Baums oder die Schaltfläche <strong>+</strong> zeigt die Befehle für den Vault-Ordner.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Befehl</th>
+<th>Was er tut</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Neue Datei</strong>, <strong>Neuer Ordner</strong></td>
+<td>Zeigt ein Namensfeld im Ordner. Ein Name mit <code>/</code> legt auch die Ordner des Pfads an, zum Beispiel <code>ideas/plan</code>.</td>
+</tr>
+<tr>
+<td><strong>Umbenennen</strong></td>
+<td>Zeigt ein Namensfeld in der Zeile. Die Taste F2 macht dasselbe.</td>
+</tr>
+<tr>
+<td><strong>Duplizieren</strong></td>
+<td>Kopiert die Datei oder den Ordner. Die Kopie bekommt eine Nummer, zum Beispiel <code>Plan 1.md</code>.</td>
+</tr>
+<tr>
+<td><strong>Verschieben nach …</strong></td>
+<td>Öffnet den Ordnerdialog. Du kannst einen Eintrag auch auf einen Ordner ziehen. Die freie Fläche des Baums steht für den Vault-Ordner.</td>
+</tr>
+<tr>
+<td><strong>Pfad kopieren</strong></td>
+<td>Kopiert den Vault-Pfad des Eintrags.</td>
+</tr>
+<tr>
+<td><strong>Im Dateimanager zeigen</strong></td>
+<td>Zeigt den Eintrag im Finder.</td>
+</tr>
+<tr>
+<td><strong>In den Papierkorb legen …</strong></td>
+<td>Fragt zuerst nach. Dann kommt der Eintrag in den Papierkorb des Computers. Die Tasten Delete und Cmd+Backspace machen dasselbe.</td>
+</tr>
+</tbody></table></div>
+<p>Eine neue Datei ohne Endung bekommt die Endung <code>.md</code> und öffnet sich im Bearbeitungsmodus. Ein geöffneter Tab folgt seiner Datei, wenn du die Datei umbenennst oder verschiebst.</p>
+<p>Opfold ändert die Links auf eine Notiz nicht, wenn du die Notiz umbenennst oder verschiebst. Solange im Filter ein Text steht, zeigt der Baum nur die passenden Dateien in ihren Ordnern. Jeder Ordner des Ergebnisses ist offen, und ein Klick schließt ihn. Das Ergebnis hat keine Befehle per Rechtsklick.</p>
+<h2 id="anweisungen-fuer-deine-agenten">Anweisungen für deine Agenten</h2>
+<p>Eine Datei mit dem Namen <code>CLAUDE.md</code> oder <code>AGENTS.md</code> im Stammordner des Vaults enthält die Anweisungen für jeden Agenten. Das Plugin <a href="./plugin-memory.html">Agentengedächtnis</a> zeigt diese Dateien und das Gedächtnis, das ein Agent geschrieben hat.</p>
+<h2 id="mehr-als-ein-vault">Mehr als ein Vault</h2>
+<p>Jeder Vault hat eigene Einstellungen, Sessions und Workflows. Du kannst den Vault eines Fensters wechseln oder jeden Vault in einem eigenen Fenster öffnen, wie ein Projekt in einer IDE.</p>
+<ul>
+<li><strong>Vault dieses Fensters wechseln:</strong> Wähle den Namen des Vaults in der Seitenleiste und dann einen anderen Vault oder <strong>Vault öffnen …</strong>.</li>
+<li><strong>Vault in neuem Fenster öffnen:</strong> Wähle in derselben Liste den Fenster-Button neben dem Vault. Das geht auch über <strong>Ablage › Vault in neuem Fenster öffnen …</strong> (⌘⇧N) oder über die Vault-Liste im Menü des Dock-Symbols.</li>
+</ul>
+<p>Jedes Fenster zeigt den Eingang, die Sessions und die Dateien seines eigenen Vaults. Die Zeitpläne jedes offenen Vaults laufen. Das zuletzt genutzte Fenster bestimmt den aktiven Vault. Die Handy-App, die Menüleiste und die Schnellerfassung nutzen den aktiven Vault.</p>
+<p>Die Einstellungen der App gelten in jedem Fenster: Design, Sprache, Benachrichtigungen, Relay und die verbundenen Handys. Beim nächsten Start öffnet Opfold die Fenster des letzten Laufs wieder.</p>
+<h2 id="dein-vault-und-git">Dein Vault und git</h2>
+<p>Ein Vault funktioniert gut als git-Repository. Dann hat jede Änderung einen Verlauf, und ein Team kann den Vault teilen.</p>
+<p>Deine Sessions und deine Laufdaten müssen außerhalb von git bleiben. Trage diese zwei Zeilen in die Datei <code>.gitignore</code> des Vaults ein:</p>
+<pre><code>.opfold/sessions/
+.opfold/workflows/
+</code></pre>
+<p>Der Abschnitt <strong>Einrichtung</strong> im Bereich Vault zeigt dir, wenn die Zeile für die Sessions fehlt. Das Plugin <a href="./plugin-git.html">Git</a> zeigt die Änderungen und erstellt Commits dafür.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./first-steps.html"><span class="c-docs-pager__label">Zurück</span>Erste Schritte</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./chat.html"><span class="c-docs-pager__label">Weiter</span>Chat</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#die-ordner">Die Ordner</a></li>
+            <li><a class="c-docs-nav__link" href="#der-versteckte-ordner">Der versteckte Ordner</a></li>
+            <li><a class="c-docs-nav__link" href="#dateien-in-der-app">Dateien in der App</a></li>
+            <li><a class="c-docs-nav__link" href="#dateien-und-ordner-aendern">Dateien und Ordner ändern</a></li>
+            <li><a class="c-docs-nav__link" href="#anweisungen-fuer-deine-agenten">Anweisungen für deine Agenten</a></li>
+            <li><a class="c-docs-nav__link" href="#mehr-als-ein-vault">Mehr als ein Vault</a></li>
+            <li><a class="c-docs-nav__link" href="#dein-vault-und-git">Dein Vault und git</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>
