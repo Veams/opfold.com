@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Datenschutzerklärung · Opfold</title>
+    <meta name="description" content="Welche Daten Opfold verarbeitet: Desktop-App, Handy-App, Relay, Push-Benachrichtigungen, Konto, Abo und Website." />
+    <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <link rel="alternate" hreflang="en" href="https://opfold.com/privacy" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/site-CIUMG_6b.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-WRHJ6mis.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container">
+        <a class="c-logo" href="./index.html" aria-label="Opfold, Startseite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="./index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="./index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--docs" href="./docs/index.html">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../privacy.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="./index.html#download">Download</a>
+      </div>
+    </header>
+
+    <main class="c-legal r-container" id="main">
+      <article class="c-prose">
+        <h1>Datenschutzerklärung</h1>
+        <p>Stand: 5. Dezember 2026</p>
+        <p>
+          Diese Seite erklärt, welche personenbezogenen Daten Opfold verarbeitet, warum, und wie lange. Opfold arbeitet lokal: Die
+          Desktop-App speichert deine Dateien auf deinem Computer. Nur die freiwillige Verbindung des Handys für unterwegs schickt
+          Daten an einen Server.
+        </p>
+
+        <h2 id="controller">1. Verantwortlicher</h2>
+        <p>
+          Sebastian Paul Fitzner<br />
+          E-Mail: <a href="mailto:privacy@veams.org">privacy@veams.org</a><br />
+          Anschrift: siehe <a href="./impressum.html">Impressum</a>
+        </p>
+        <p>An diese Adresse kannst du jede Frage zu deinen Daten und jeden Antrag zu deinen Rechten schicken.</p>
+
+        <h2 id="desktop">2. Die Desktop-App</h2>
+        <p>
+          Die Desktop-App läuft auf deinem Computer. Dein Vault, deine Aufgaben, deine Sessions und deine Einstellungen bleiben auf
+          deinem Computer. Die App hat kein Konto, keine Analyse und kein Tracking. Sie schickt uns keine Daten über deine Nutzung.
+        </p>
+        <p>
+          Aus Opfold kannst du KI-Agenten starten, zum Beispiel Claude Code, Codex oder ein lokales Modell. Der Agent schickt deine
+          Prompts und die Dateien, die er liest, an seinen Anbieter. Das geschieht im Rahmen deines Vertrags mit diesem Anbieter, und
+          es gilt dessen Datenschutzerklärung. Opfold erhält diese Daten nicht.
+        </p>
+
+        <h2 id="phone-home">3. Die Handy-App im Heimnetz</h2>
+        <p>
+          Im Heimnetz verbindet sich die Handy-App direkt mit der Desktop-App auf deinem Computer. Die Daten gehen nur zwischen deinem
+          Handy und deinem Computer hin und her. Wir erhalten keine Daten.
+        </p>
+
+        <h2 id="relay">4. Die Verbindung für unterwegs (Relay)</h2>
+        <p>
+          Wenn du dein Handy für unterwegs verbindest, schicken Handy und Computer ihre Nachrichten über das Opfold-Relay. Die Server
+          des Relays betreibt Amazon Web Services EMEA SARL für uns in Frankfurt am Main (AWS-Region eu-central-1).
+        </p>
+        <p>
+          Handy und Computer verschlüsseln jede Nachricht Ende-zu-Ende. Nur dein Handy und dein Computer haben die Schlüssel. Das Relay
+          kann den Inhalt einer Nachricht nicht lesen, zum Beispiel eine Datei, eine Aufgabe oder eine Antwort eines Agenten.
+        </p>
+        <p>Das Relay speichert diese Daten:</p>
+        <ul>
+          <li>Eine zufällige ID jedes Computers und jedes Handys sowie deren öffentliche Schlüssel.</li>
+          <li>Den Namen eines Computers, den du mit deinem Konto verbindest, zum Beispiel „MacBook Pro“.</li>
+          <li>Den Push-Token jedes Handys und den Push-Token jeder Live-Aktivität. Siehe <a href="#push">Abschnitt 5</a>.</li>
+          <li>Die offenen Verbindungen. Das Relay löscht einen Verbindungseintrag spätestens nach 3 Stunden.</li>
+          <li>Verbindungscodes und Einmalwerte der Geräte-Anmeldung. Das Relay löscht sie nach 10 Minuten.</li>
+        </ul>
+        <p>
+          Das Relay schreibt technische Protokolle mit dem Namen einer Aktion, einer Anzahl und einem Fehlercode. Die Protokolle
+          enthalten keine Inhalte, keine IDs, keine Token und keine Schlüssel. Das Relay löscht sie nach 14 Tagen. AWS verarbeitet
+          deine IP-Adresse, um die Daten zu übertragen. Das Relay speichert die IP-Adresse nicht.
+        </p>
+        <p>
+          Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO, weil das Relay Teil des Dienstes ist, den du nutzt. Für die Protokolle: Art. 6
+          Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist der sichere und stabile Betrieb des Relays.
+        </p>
+
+        <h2 id="push">5. Push-Benachrichtigungen und Live-Aktivitäten</h2>
+        <p>
+          Die Handy-App kann Benachrichtigungen zeigen, zum Beispiel wenn eine Entscheidung wartet oder ein Agent seinen Zug beendet
+          hat. Apple stellt die Benachrichtigungen über den Apple Push Notification service (APNs) zu. Dafür speichert das Relay den
+          Push-Token deines Handys und schickt jede Benachrichtigung an Apple.
+        </p>
+        <p>Eine Benachrichtigung enthält nur diese Daten:</p>
+        <ul>
+          <li>Einen allgemeinen Text, zum Beispiel „Eine Entscheidung wartet“. Der Text enthält nie Inhalte aus deinem Vault.</li>
+          <li>Die Stelle in der App, die die Benachrichtigung öffnet, mit einer technischen ID einer Session, eines Laufs oder einer Entscheidung.</li>
+          <li>Die ID des Computers, damit die App den richtigen Computer öffnet.</li>
+          <li>Bei einer Schnellantwort: die IDs der Entscheidung und ihrer Optionen.</li>
+          <li>Beim Morgenbericht und beim Nutzungshinweis: Anzahlen und einen Prozentwert.</li>
+        </ul>
+        <p>
+          Eine Live-Aktivität auf dem Sperrbildschirm erhält nur einen Status, die Nummer des aktuellen Schritts, die Anzahl der
+          Schritte und die Startzeit. Der Titel einer Live-Aktivität bleibt auf deinem Handy. Das Relay löscht den Token einer
+          Live-Aktivität spätestens nach 12 Stunden.
+        </p>
+        <p>
+          Das Handy fragt vor der ersten Benachrichtigung nach deiner Einwilligung. Du kannst Benachrichtigungen jederzeit in den
+          Einstellungen von iOS oder in den Einstellungen der Desktop-App ausschalten. Wenn du ein Handy in der Desktop-App entfernst,
+          löscht das Relay das Handy und seinen Push-Token.
+        </p>
+        <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (deine Einwilligung) und Art. 6 Abs. 1 lit. b DSGVO.</p>
+
+        <h2 id="account">6. Das Opfold-Konto</h2>
+        <p>Die Verbindung für unterwegs braucht ein Opfold-Konto. Du meldest dich mit „Mit Apple anmelden“ an. Das Relay speichert diese Kontodaten:</p>
+        <ul>
+          <li>Eine zufällige Konto-ID und das Erstellungsdatum.</li>
+          <li>Die Nutzer-ID, die Apple an Opfold gibt. Apple erzeugt diese ID nur für Opfold.</li>
+          <li>Einen Hash jedes Sitzungstokens. Das Handy speichert den Token im Schlüsselbund. Eine Sitzung endet nach 180 Tagen.</li>
+          <li>Die Computer des Kontos mit ihren Namen und dem Datum der Verbindung.</li>
+        </ul>
+        <p>Das Relay speichert weder deinen Namen noch deine E-Mail-Adresse.</p>
+        <p>
+          Du kannst das Konto in der Handy-App löschen: Einstellungen, Konto, Konto löschen. Das Relay löscht dann sofort das Konto,
+          seine Sitzungen und die Verbindungen seiner Computer.
+        </p>
+        <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
+
+        <h2 id="subscription">7. Das Abo</h2>
+        <p>
+          Du kaufst das Abo im App Store. Apple wickelt die Zahlung ab. Wir erhalten keine Zahlungsdaten. Handy und Apple geben dem
+          Relay eine signierte Transaktion. Das Relay speichert das Produkt, das Enddatum, die Umgebung, den Status der Verlängerung
+          und die Transaktions-ID von Apple. Apple schickt dem Relay außerdem Mitteilungen über Verlängerungen, Kündigungen und
+          Erstattungen.
+        </p>
+        <p>
+          Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO. Für die Dauer der steuer- und handelsrechtlichen Aufbewahrungspflichten
+          speichern wir die Transaktionsdaten außerdem nach Art. 6 Abs. 1 lit. c DSGVO.
+        </p>
+
+        <h2 id="website">8. Diese Website</h2>
+        <p>
+          GitHub, Inc. hostet diese Website auf GitHub Pages. Wenn du eine Seite öffnest, verarbeitet GitHub deine IP-Adresse und die
+          Daten der Anfrage, um die Seite auszuliefern und den Dienst zu schützen. Diese Website setzt keine Cookies und nutzt keine
+          Analyse. Sie speichert deine Wahl des hellen oder dunklen Designs im Speicher deines Browsers. Dieser Wert bleibt in deinem
+          Browser.
+        </p>
+        <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist die sichere Auslieferung der Website.</p>
+
+        <h2 id="recipients">9. Empfänger und Übermittlung außerhalb der EU</h2>
+        <ul>
+          <li>Amazon Web Services EMEA SARL, Luxemburg: Betrieb des Relays in Frankfurt am Main.</li>
+          <li>Apple Distribution International Ltd., Irland, und Apple Inc., USA: „Mit Apple anmelden“, Push-Benachrichtigungen, App Store.</li>
+          <li>GitHub, Inc., USA: Hosting der Website.</li>
+        </ul>
+        <p>
+          Eine Übermittlung in die USA ist möglich. Apple, Amazon und GitHub sind nach dem EU-U.S. Data Privacy Framework zertifiziert.
+          Die Übermittlung stützt sich daher auf einen Angemessenheitsbeschluss der Europäischen Kommission (Art. 45 DSGVO).
+        </p>
+
+        <h2 id="rights">10. Deine Rechte</h2>
+        <p>Du hast diese Rechte zu deinen personenbezogenen Daten:</p>
+        <ul>
+          <li>Auskunft (Art. 15 DSGVO)</li>
+          <li>Berichtigung (Art. 16 DSGVO)</li>
+          <li>Löschung (Art. 17 DSGVO)</li>
+          <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+          <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
+          <li>Widerspruch gegen eine Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21 DSGVO)</li>
+          <li>Widerruf einer Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)</li>
+        </ul>
+        <p>
+          Du kannst dich außerdem bei einer Aufsichtsbehörde beschweren. Für uns zuständig ist die Berliner Beauftragte für Datenschutz
+          und Informationsfreiheit.
+        </p>
+
+        <h2 id="changes">11. Änderungen</h2>
+        <p>Wenn Opfold die Verarbeitung von Daten ändert, passen wir diese Seite an. Das Datum oben zeigt den letzten Stand.</p>
+      </article>
+    </main>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="./docs/index.html">Dokumentation</a>
+        <a class="c-footer__link" href="./privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="./impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>
