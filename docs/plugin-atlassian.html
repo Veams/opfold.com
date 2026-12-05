@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atlassian · Opfold documentation</title>
+    <meta name="description" content="Atlassian: documentation of Opfold, the app that folds your work into one place." />
+    <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/site-C9i5CjJj.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-Bg1IAtZj.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Go to the content</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, start page">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Why Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Tour</a>
+          <a class="c-nav__link" href="../index.html#features">Features</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Documentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../de/docs/plugin-atlassian.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+        <button class="c-theme-switch" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Pages of the documentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR Reviews</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-atlassian.html" aria-current="page">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Documentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR Reviews</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-atlassian.html" aria-current="page">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Atlassian</h1>
+<p>The plugin connects a vault with Jira and Confluence. It makes the Jira key of a file a link, shows your Atlassian site in the app, and syncs an issue or a page into a project.</p>
+<p>An agent does each read and each write of Atlassian content with the Atlassian MCP server. The plugin stores no password and no token.</p>
+<h2 id="set-up">Set up</h2>
+<ol>
+<li><p>Enable the plugin. Its icon then shows in the icon bar.</p>
+</li>
+<li><p>Open the plugin page and set <strong>Atlassian site URL</strong>, for example <code>https://example.atlassian.net</code>. Set <strong>Jira board URL</strong> to the address of your board, when the view must start at the board.</p>
+</li>
+<li><p>Add the Atlassian MCP server to your agent CLI. The plugin page has one command for Claude Code and one for Codex.</p>
+</li>
+<li><p>Sign in to the MCP server in the agent CLI. In Claude Code, type <code>/mcp</code>. In Codex, run this command:</p>
+<pre><code class="language-bash">codex mcp login atlassian
+</code></pre>
+</li>
+</ol>
+<p>The first page in the app asks for your Atlassian sign-in. The app keeps that sign-in in a storage of its own.</p>
+<h2 id="jira-links">Jira links</h2>
+<p>A file names its issue in the frontmatter:</p>
+<pre><code class="language-yaml">jira: SHUB-12
+jiraUrl: https://other.atlassian.net/browse/SHUB-12
+</code></pre>
+<ul>
+<li><code>jira</code> is the key of the issue. The task list, the task board, and the properties of a note show the key as a link.</li>
+<li><code>jiraUrl</code> is optional. It names the address of the issue for this file.</li>
+<li>Without <code>jiraUrl</code>, the link is the Atlassian site of the settings with the key.</li>
+</ul>
+<p>While the plugin is off, the key shows as text.</p>
+<h2 id="browse-jira-and-confluence">Browse Jira and Confluence</h2>
+<p>Select the plugin icon in the icon bar. The view starts at your Jira board. The bar above the page has these buttons:</p>
+<ul>
+<li><strong>Back</strong> and <strong>Load the page again</strong>.</li>
+<li><strong>Jira</strong> opens the Jira board of the settings. Without a board, it opens the Jira start page of the site.</li>
+<li><strong>Atlassian</strong> opens the start page of the Atlassian site.</li>
+</ul>
+<p>A link that opens a new window in a browser opens in the same view.</p>
+<h2 id="sync-a-jira-issue-into-a-task">Sync a Jira issue into a task</h2>
+<p>The view finds the Jira issue of the open page. The bar then shows the key of the issue, and the button changes:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>The bar shows</th>
+<th>The button</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The key and a task</td>
+<td><strong>Sync into the task</strong></td>
+<td>A task names this key in <code>jira</code>. The agent writes the goal of that task from the issue.</td>
+</tr>
+<tr>
+<td>Only the key</td>
+<td><strong>Create a task</strong></td>
+<td>No task names this key. The plugin creates a task in the selected project. Then the agent writes its goal from the issue.</td>
+</tr>
+</tbody></table></div>
+<p>Select the task in the bar to open its file.</p>
+<p>After the button, a chat session opens with the prompt for the agent. Send the prompt. The agent reads the issue with the MCP server. It writes the sections <code>Goal</code> and <code>Acceptance Criteria</code> of the task. When one of these sections has your own text, the agent names each difference first.</p>
+<p>The view finds an issue on its own page, and on a board with an open issue.</p>
+<h2 id="sync-a-page-into-a-project">Sync a page into a project</h2>
+<p>For a page without an issue, for example a Confluence page:</p>
+<ol>
+<li>Open the page in the view.</li>
+<li>Select the project in the bar.</li>
+<li>Select <strong>Sync into the project</strong>.</li>
+</ol>
+<p>The plugin creates the file first. Then a chat session opens with the prompt for the agent. Send the prompt. The agent reads the content with the MCP server and writes it into the file.</p>
+<ul>
+<li>The file has the title of the page as its name.</li>
+<li>The file is a copy. A sync replaces its text, so do not write your own notes into it.</li>
+</ul>
+<p>You can also start each sync without the view: go to <strong>Sync from Atlassian</strong> or to <strong>Sync a Jira issue into a task</strong> on the plugin page.</p>
+<h2 id="create-an-issue-or-a-page-from-a-template">Create an issue or a page from a template</h2>
+<p>The view has the buttons <strong>New issue</strong> and <strong>New page</strong>.</p>
+<ol>
+<li>Select <strong>New issue</strong> for a Jira issue, or <strong>New page</strong> for a Confluence page.</li>
+<li>Select the template. The list shows each type of the template folder. <strong>Select a file…</strong> opens the file dialog of the system for a template at another place in the vault.</li>
+<li>Select the project and write the title.</li>
+<li>Optional: write a request. The agent then writes the draft from that text.</li>
+<li>Select <strong>Create the draft</strong>.</li>
+</ol>
+<p>The plugin creates the draft from the template and opens it in the file panel. A chat session opens with the prompt. Send the prompt when the draft is ready.</p>
+<p>The agent shows you the values that it sends and waits for your confirmation. After the create, it writes <code>jira</code> and <code>jiraUrl</code> into the frontmatter of the draft. For a page, it writes <code>url</code>.</p>
+<p>The draft of an issue is in <code>outputs/jira-drafts</code> of the project, and the draft of a page is in <code>outputs/confluence-drafts</code>.</p>
+<h2 id="create-an-issue-from-a-suggestion-in-the-chat">Create an issue from a suggestion in the chat</h2>
+<p>When an answer of the agent suggests a new ticket, the answer gets a button <strong>Jira issue: …</strong> with the title of the suggestion. A list after a line such as &quot;Follow-up tickets:&quot; gives one button for each item. An answer gets at most three buttons.</p>
+<ol>
+<li>Select the button. The dialog <strong>Create a Jira issue</strong> opens with the title and the request of the suggestion.</li>
+<li>Select the template and check the project. The dialog selects the project that the chat session names.</li>
+<li>Select <strong>Create the draft</strong>.</li>
+</ol>
+<p>The new chat session opens in the group <strong>Atlassian</strong>. Its prompt has a section with the facts of the earlier session: your first request, the Jira keys that the session names, the answer with the suggestion, and the file with each message of the session. Check the prompt, then send it.</p>
+<p>The app finds a suggestion with a text search, so the buttons use no tokens. The prompt of the new session uses tokens when you send it. The setting <strong>Jira buttons in the chat</strong> turns the buttons off.</p>
+<h2 id="templates">Templates</h2>
+<p>A template is a Markdown file. The name of the file is the type, for example <code>Bug.md</code>, <code>Story.md</code>, <code>Epic.md</code>, or <code>Employee Goal.md</code>. You define the types: each file is one type.</p>
+<p>The template folder has one folder for each kind:</p>
+<pre><code class="language-text">08 Templates/atlassian/
+  jira/
+    Bug.md
+    Story.md
+  confluence/
+    Meeting Notes.md
+</code></pre>
+<p>The frontmatter of a template holds the values that the agent uses for the create:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Value</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Jira issue</td>
+<td><code>issueType</code></td>
+<td>The issue type in Jira, for example <code>Bug</code></td>
+</tr>
+<tr>
+<td>Jira issue</td>
+<td><code>jiraProject</code></td>
+<td>The key of the Jira project, for example <code>SHUB</code></td>
+</tr>
+<tr>
+<td>Jira issue</td>
+<td><code>labels</code></td>
+<td>The labels of the issue</td>
+</tr>
+<tr>
+<td>Confluence page</td>
+<td><code>space</code></td>
+<td>The key of the space</td>
+</tr>
+<tr>
+<td>Confluence page</td>
+<td><code>parent</code></td>
+<td>The title or the address of the parent page</td>
+</tr>
+</tbody></table></div>
+<p>The agent asks you for a value that the draft does not have. The text <code>{{input.title}}</code> in a template becomes the title of the draft.</p>
+<p>To store a template, select <strong>Save a template</strong> in the view:</p>
+<ol>
+<li>Select the kind and write the type.</li>
+<li>Select the text of the template: the open file of the file panel, or the basic template.</li>
+<li>Select <strong>Select the place…</strong>. The save dialog of the system opens in the template folder. You can select another place in the vault.</li>
+</ol>
+<p>A template at another place is not in the list of the types. Select it with <strong>Select a file…</strong>.</p>
+<h2 id="move-the-jira-issue-with-the-task-board">Move the Jira issue with the task board</h2>
+<p>A lane of the task board can name a Jira status. A drop of a task into that lane then moves the Jira issue of the task.</p>
+<ol>
+<li>Open <strong>Tasks</strong>, select <strong>Board</strong>, and select <strong>Board lanes</strong>.</li>
+<li>Write the status into the field <strong>Jira status</strong> of a lane, for example <code>In Review</code>. Use the name of the status in your Jira workflow.</li>
+<li>Select <strong>Save lanes</strong>.</li>
+</ol>
+<p>When you drop a task with <code>jira</code> in its frontmatter into the lane, Opfold asks you: move the Jira issue to this status?</p>
+<ul>
+<li><strong>Move the issue:</strong> a session moves the issue in the background. You stay on the board, and a text on the board names the session.</li>
+<li><strong>Not now:</strong> the issue stays as it is.</li>
+</ul>
+<p>After your answer, the lane does its own work, for example it opens its session or starts its workflow.</p>
+<p>The background session uses the agent, the model, and the permission mode of the chat. When the agent asks for a permission, the question waits in that session.</p>
+<p>The agent reads the possible transitions of the issue first. When no transition leads to the status, the agent changes nothing and names the statuses that are possible.</p>
+<p>The sync goes in one direction, from the task board to Jira. A change in Jira does not move a card. A state that a workflow sets without a drop does not move the issue.</p>
+<h3 id="the-sync-button-on-a-card">The sync button on a card</h3>
+<p>A card in a lane with a Jira status has a sync button, when its task has <code>jira</code> in its frontmatter. The button does the same as a drop of the card into its lane: a session moves the Jira issue to the Jira status of the lane in the background. The button does not ask first, and it does not start the trigger of the lane. Use the button when a workflow moved the card, or when the issue changed in Jira.</p>
+<p>The tooltip of the button names the status. After a click, the tooltip names the new session for some seconds. The setting <strong>Jira sync buttons on the task board</strong> turns the buttons off.</p>
+<h2 id="the-session-group">The session group</h2>
+<p>Each chat session that the plugin starts goes into the group <strong>Atlassian</strong> of the session list. The plugin creates the group with its first session. The session of a lane with its own prompt is no session of the plugin, so it stays outside of the group.</p>
+<h2 id="write-a-draft-to-atlassian">Write a draft to Atlassian</h2>
+<p>Go to <strong>Write a draft to Atlassian</strong> on the plugin page and name the file of the draft. A chat session opens. The agent shows the target and the fields first, and it writes only after your confirmation.</p>
+<ul>
+<li>A draft with <code>jira</code> or <code>jiraUrl</code> in its frontmatter updates that issue.</li>
+<li>A draft with <code>url</code> of a Confluence page updates that page.</li>
+<li>Each other draft creates a new issue or a new page. The agent then writes the key and the address into the frontmatter of the draft.</li>
+</ul>
+<h2 id="settings">Settings</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Atlassian site URL</td>
+<td>The address of your Atlassian site. The <strong>Atlassian</strong> button opens it, and a Jira key links to it.</td>
+</tr>
+<tr>
+<td>Jira board URL</td>
+<td>Optional. The address that the view starts at and that the <strong>Jira</strong> button opens.</td>
+</tr>
+<tr>
+<td>Sync folder</td>
+<td>The vault folder for the synced content. The default is <code>inputs/atlassian</code> in the folder of the project.</td>
+</tr>
+<tr>
+<td>Template folder</td>
+<td>The vault folder with the templates. Without a value, it is <code>atlassian</code> in the template folder of the vault.</td>
+</tr>
+<tr>
+<td>Draft folder</td>
+<td>The vault folder for the drafts of a new issue and of a new page. The default is <code>outputs</code> in the folder of the project.</td>
+</tr>
+<tr>
+<td>Name of the MCP server</td>
+<td>The name of the Atlassian MCP server in the agent CLI. The default is <code>atlassian</code>.</td>
+</tr>
+<tr>
+<td>Address of the MCP server</td>
+<td>The address that the two commands add to an agent CLI.</td>
+</tr>
+</tbody></table></div>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Page before and next page">
+          <a class="c-docs-pager__link" href="./plugin-pr-reviews.html"><span class="c-docs-pager__label">Before</span>PR Reviews</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./plugin-git.html"><span class="c-docs-pager__label">Next</span>Git</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="On this page">
+          <p class="c-docs-nav__title">On this page</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#set-up">Set up</a></li>
+            <li><a class="c-docs-nav__link" href="#jira-links">Jira links</a></li>
+            <li><a class="c-docs-nav__link" href="#browse-jira-and-confluence">Browse Jira and Confluence</a></li>
+            <li><a class="c-docs-nav__link" href="#sync-a-jira-issue-into-a-task">Sync a Jira issue into a task</a></li>
+            <li><a class="c-docs-nav__link" href="#sync-a-page-into-a-project">Sync a page into a project</a></li>
+            <li><a class="c-docs-nav__link" href="#create-an-issue-or-a-page-from-a-template">Create an issue or a page from a template</a></li>
+            <li><a class="c-docs-nav__link" href="#create-an-issue-from-a-suggestion-in-the-chat">Create an issue from a suggestion in the chat</a></li>
+            <li><a class="c-docs-nav__link" href="#templates">Templates</a></li>
+            <li><a class="c-docs-nav__link" href="#move-the-jira-issue-with-the-task-board">Move the Jira issue with the task board</a></li>
+            <li><a class="c-docs-nav__link" href="#the-session-group">The session group</a></li>
+            <li><a class="c-docs-nav__link" href="#write-a-draft-to-atlassian">Write a draft to Atlassian</a></li>
+            <li><a class="c-docs-nav__link" href="#settings">Settings</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Fold your work into one place</p>
+        <a class="c-footer__link" href="../privacy.html">Privacy</a>
+        <a class="c-footer__link" href="../impressum.html">Legal notice</a>
+      </div>
+    </footer>
+  </body>
+</html>

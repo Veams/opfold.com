@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Heute · Opfold-Dokumentation</title>
+    <meta name="description" content="Heute: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-C9i5CjJj.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-Bg1IAtZj.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/today.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./today.html" aria-current="page">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./today.html" aria-current="page">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Heute</h1>
+<p>Die Heute-Ansicht zeigt einen Tag deines Vaults auf einer Seite. Öffne sie mit dem Kalendersymbol in der Symbolleiste.</p>
+<h2 id="was-die-ansicht-zeigt">Was die Ansicht zeigt</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Abschnitt</th>
+<th>Inhalt</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tagesnotiz</td>
+<td>Die Notiz des Tages. <strong>Tagesnotiz erstellen</strong> erstellt sie.</td>
+</tr>
+<tr>
+<td>Workflow-Läufe</td>
+<td>Jeder Lauf, der an diesem Tag gestartet ist. Ein Lauf eines Zeitplans zeigt den Namen seines Zeitplans.</td>
+</tr>
+<tr>
+<td>Sessions</td>
+<td>Jede Chat-Session und jede Wissensfrage mit einer Nachricht an diesem Tag</td>
+</tr>
+<tr>
+<td>Geänderte Aufgaben</td>
+<td>Jede Aufgabe, die sich an diesem Tag geändert hat</td>
+</tr>
+<tr>
+<td>Neue Notiz aus einer Vorlage</td>
+<td>Die Vorlagen deines Vaults</td>
+</tr>
+</tbody></table></div>
+<p>Die Pfeile oben wechseln den Tag. Das Datumsfeld zwischen den Pfeilen öffnet einen Kalender.</p>
+<h2 id="der-verlauf-eines-tages">Der Verlauf eines Tages</h2>
+<p>Opfold speichert die Daten jeder Session und jedes Laufs eines Tages in <code>.opfold/history</code>. Wenn du eine Session oder den Ordner eines Laufs löschst, bleibt die zugehörige Zeile im Tag stehen und hat die Kennzeichnung <strong>gelöscht</strong>. Ein gelöschter Eintrag hat keinen Link, weil sein Inhalt nicht mehr existiert. Eine vorhandene Session öffnet sich mit einem Klick.</p>
+<p>Eine Session mit Nachrichten an zwei Tagen erscheint an beiden Tagen.</p>
+<h2 id="der-morgenbericht">Der Morgenbericht</h2>
+<p>Wähle <strong>Morgenbericht</strong>. Opfold schreibt eine Notiz in deinen Eingangsordner. Die Notiz umfasst die letzten 24 Stunden. Mit der Einstellung <strong>Morgenbericht: Stunden</strong> änderst du diesen Zeitraum auf 1 bis 168 Stunden. Jeder Abschnitt ist eine Tabelle:</p>
+<ul>
+<li><strong>Decisions that wait for you:</strong> die Gates der Workflow-Läufe, mit der Aufgabe, dem Schritt und der Zeit des Gates.</li>
+<li><strong>Workflow runs:</strong> die fehlgeschlagenen, die aktiven und die abgeschlossenen Läufe, mit der Aufgabe, dem Workflow und dem Schritt, der fehlgeschlagen ist oder gerade arbeitet.</li>
+<li><strong>Sessions:</strong> die Chat-Sessions mit einer Nachricht. Der Titel ist die ganze erste Zeile der Session.</li>
+<li><strong>Token use per session:</strong> die Tokens jeder Agenten-Session, die größte zuerst.</li>
+<li><strong>Moved tasks:</strong> die Aufgaben mit einem neuen Status, mit dem alten und dem neuen Status.</li>
+<li><strong>Knowledge indexing:</strong> eine Zeile für jede Wissensbasis mit einer Aktualisierung oder einem fehlgeschlagenen Index-Lauf. Unter der Tabelle zeigt jede Wissensbasis ihre indexierten und entfernten Dateien, die neueste zuerst.</li>
+<li><strong>Usage that is left:</strong> der Anteil jedes Nutzungslimits, der noch bleibt, und die Zeit, zu der das Limit neu beginnt.</li>
+</ul>
+<p>Eine Wissensbasis ohne Änderung in dieser Zeit erscheint nicht. Die Seite des Plugins Heute hat für jeden Abschnitt einen Schalter. Wenn du einen Abschnitt ausschaltest, lässt der nächste Bericht ihn weg.</p>
+<h3 id="der-bericht-nach-zeitplan">Der Bericht nach Zeitplan</h3>
+<p>Opfold kann den Bericht zu einer festen Zeit schreiben:</p>
+<ol>
+<li>Öffne die Seite des Plugins Heute.</li>
+<li>Schalte <strong>Morgenbericht: nach Zeitplan schreiben</strong> ein.</li>
+<li>Stelle die Uhrzeit in <strong>Morgenbericht: Uhrzeit</strong> ein.</li>
+<li>Wähle die Tage in <strong>Morgenbericht: Tage</strong>. Jeder Tag ist eine Schaltfläche, und ein gewählter Tag hat die Akzentfarbe.</li>
+</ol>
+<p>Zur Uhrzeit eines gewählten Tags schreibt Opfold den Bericht und legt eine Meldung in den Eingang. Ein Klick auf die Meldung öffnet den Bericht. Opfold muss zu dieser Zeit offen sein. Startest du Opfold später an diesem Tag, schreibt es den Bericht sofort. Der Zeitplan schreibt einen Bericht pro Tag.</p>
+<h2 id="vorlagen">Vorlagen</h2>
+<p>Eine Vorlage ist eine Markdown-Datei im Vorlagenordner. Ein Platzhalter wie <code>{{customer}}</code> in einer Vorlage ist eine Frage. Opfold stellt dir jede Frage und schreibt dann die neue Notiz. Die Werte für <code>{{date}}</code>, <code>{{time}}</code> und <code>{{title}}</code> füllt Opfold für dich aus.</p>
+<h2 id="schnellerfassung">Schnellerfassung</h2>
+<p>Drücke in einer beliebigen App Alt+Shift+Leertaste. Ein kleines Fenster öffnet sich. Schreibe deinen Gedanken. Mit Command+Enter speicherst du ihn als Notiz im Eingangsordner. Mit Shift+Command+Enter startest du damit eine Chat-Session.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./tasks-and-projects.html"><span class="c-docs-pager__label">Zurück</span>Aufgaben und Projekte</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./knowledge-base.html"><span class="c-docs-pager__label">Weiter</span>Wissensbasis</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#was-die-ansicht-zeigt">Was die Ansicht zeigt</a></li>
+            <li><a class="c-docs-nav__link" href="#der-verlauf-eines-tages">Der Verlauf eines Tages</a></li>
+            <li><a class="c-docs-nav__link" href="#der-morgenbericht">Der Morgenbericht</a></li>
+            <li><a class="c-docs-nav__link" href="#vorlagen">Vorlagen</a></li>
+            <li><a class="c-docs-nav__link" href="#schnellerfassung">Schnellerfassung</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>

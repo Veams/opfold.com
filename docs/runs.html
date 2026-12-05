@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Runs · Opfold documentation</title>
+    <meta name="description" content="Runs: documentation of Opfold, the app that folds your work into one place." />
+    <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/site-C9i5CjJj.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-Bg1IAtZj.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Go to the content</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, start page">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Why Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Tour</a>
+          <a class="c-nav__link" href="../index.html#features">Features</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Documentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../de/docs/runs.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+        <button class="c-theme-switch" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Pages of the documentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./runs.html" aria-current="page">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Documentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./runs.html" aria-current="page">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Runs</h1>
+<p>A run is one execution of a workflow for one task. The <strong>Runs</strong> tab of the Workflows area shows each run.</p>
+<h2 id="the-list">The list</h2>
+<p>Each row is one run with its task, its workflow, and its state. The bar above the list filters by state and by text. <strong>Clear</strong> moves the shown runs that ended into the trash of your computer.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>running</td>
+<td>An agent works.</td>
+</tr>
+<tr>
+<td>waiting</td>
+<td>The run waits at a gate.</td>
+</tr>
+<tr>
+<td>success</td>
+<td>Each step ended.</td>
+</tr>
+<tr>
+<td>failed</td>
+<td>A step failed.</td>
+</tr>
+<tr>
+<td>stopped</td>
+<td>You stopped the run: at a gate, at a breakpoint, or with <strong>Stop</strong>. A stop is no failure, so the state has a neutral color. <strong>Run again</strong> starts the run at the step where it stopped.</td>
+</tr>
+<tr>
+<td>interrupted</td>
+<td>The process of the run ended without a result. Select <strong>Stop</strong> to record it as stopped.</td>
+</tr>
+</tbody></table></div>
+<p>When you start a run in the app, or start a run again, a notice in the bottom right corner of the window shows the run until it ends. Select the notice to open the run. Select the close button to hide the notice. The run continues.</p>
+<p>Above the runs, the list <strong>Planned runs</strong> shows each open timer of a workflow with its time. Select a planned run to open the Schedulers area, where you change or remove the timer.</p>
+<h2 id="one-run">One run</h2>
+<p>Select a run. The panel shows each step with its agent, its model, its time, and its token use. Select a step to read its output. The output also shows while the step works.</p>
+<p>When the run waits at a gate, the panel shows the gate at the top. Select your decision there. See <a href="./gates-and-branches.html">Gates and branches</a>.</p>
+<p>While a run works or waits, each step that did not start yet shows the switches <strong>Pause before</strong> and <strong>Notify after</strong>. A change applies to this run only.</p>
+<p>Above the steps, the panel links to the parts of the run. Select a part to open it:</p>
+<ul>
+<li><p><strong>Task file:</strong> opens the task file of the run in the file panel.</p>
+</li>
+<li><p><strong>Workflow:</strong> opens the workflow in the editor.</p>
+</li>
+<li><p><strong>Schedule:</strong> opens the Schedulers area. Only a run of a schedule has this link.</p>
+</li>
+<li><p><strong>About … left:</strong> an estimate for a running run. It comes from the earlier runs of the same workflow.</p>
+</li>
+<li><p><strong>Tokens of the run:</strong> the sum of the steps that ended.</p>
+</li>
+<li><p><strong>PDF:</strong> stores the report of the run as a PDF file.</p>
+</li>
+</ul>
+<h2 id="stop-and-start-again">Stop and start again</h2>
+<ul>
+<li><strong>Stop</strong> ends a running run. The step that worked gets the state failed.</li>
+<li><strong>Run again</strong> starts a failed run at its failed step. The steps that ended before do not run again.</li>
+</ul>
+<h2 id="when-an-agent-reaches-its-limit">When an agent reaches its limit</h2>
+<p>Turn on <strong>Continue a run after a usage limit</strong> in the settings. A run that failed at a limit then starts again after the limit starts again. Opfold must stay open for this.</p>
+<h2 id="when-a-run-has-no-output">When a run has no output</h2>
+<p>A run without any output for 15 minutes sends you a notice. Look at the run, and stop it when the agent does not continue.</p>
+<h2 id="how-a-step-ends">How a step ends</h2>
+<p>An agent must write a small result file at the end of its step, with the result &quot;success&quot;, &quot;blocked&quot;, or &quot;failed&quot;. Opfold adds this rule to the instruction of the agent. A step without a &quot;success&quot; result stops the run. So a run does not continue after a step that did not do its work. Such a step writes the task state from before the step again, so <strong>Run again</strong> finds the same task state as the first try.</p>
+<p>A step can also stop before its agent starts. The contract <code>opfold.yaml</code> of its skill names the preconditions, for example a task state or an approved plan. When a check fails, the step gets the result &quot;blocked&quot;, and the run shows each failed check. No agent starts, so the step costs no tokens. Fix the cause and select <strong>Run again</strong>.</p>
+<p>Opfold records each step in the file <code>timeline.json</code> of the task folder: the start, the end, the result, the reason, the agent, the model, and the tokens. The task file shows the steps in its block <code>opfold-timeline</code>. See <a href="./tasks-and-projects.html">Tasks and projects</a>.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Page before and next page">
+          <a class="c-docs-pager__link" href="./gates-and-branches.html"><span class="c-docs-pager__label">Before</span>Gates and branches</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./schedules.html"><span class="c-docs-pager__label">Next</span>Schedules</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="On this page">
+          <p class="c-docs-nav__title">On this page</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#the-list">The list</a></li>
+            <li><a class="c-docs-nav__link" href="#one-run">One run</a></li>
+            <li><a class="c-docs-nav__link" href="#stop-and-start-again">Stop and start again</a></li>
+            <li><a class="c-docs-nav__link" href="#when-an-agent-reaches-its-limit">When an agent reaches its limit</a></li>
+            <li><a class="c-docs-nav__link" href="#when-a-run-has-no-output">When a run has no output</a></li>
+            <li><a class="c-docs-nav__link" href="#how-a-step-ends">How a step ends</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Fold your work into one place</p>
+        <a class="c-footer__link" href="../privacy.html">Privacy</a>
+        <a class="c-footer__link" href="../impressum.html">Legal notice</a>
+      </div>
+    </footer>
+  </body>
+</html>
