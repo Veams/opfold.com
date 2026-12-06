@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Zeitpläne · Opfold-Dokumentation</title>
+    <meta name="description" content="Zeitpläne: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-CIUMG_6b.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-WRHJ6mis.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/schedules.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./schedules.html" aria-current="page">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./schedules.html" aria-current="page">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Zeitpläne</h1>
+<p>Ein Zeitplan startet Arbeit zu einem Zeitpunkt, den du festlegst. Er kann drei Arten von Arbeit starten:</p>
+<ul>
+<li>Eine <strong>Chat-Session</strong>: ein Prompt für einen Agenten, zum Beispiel „Lies meinen Eingang und liste die drei wichtigsten Punkte auf“. Die Session erscheint in der Seitenleiste wie jede andere Session.</li>
+<li>Einen <strong>Workflow</strong>: ein Workflow-Lauf für eine Aufgabe, zum Beispiel ein Review jede Nacht oder ein Bericht jeden Montag.</li>
+<li>Einen <strong>Team-Raum</strong>: ein Lauf eines <a href="./teams.html">Teams</a> in einem neuen Raum, zum Beispiel ein Plan für eine Aufgabe jeden Morgen.</li>
+</ul>
+<h2 id="einen-zeitplan-erstellen">Einen Zeitplan erstellen</h2>
+<ol>
+<li>Öffne den Bereich <strong>Zeitpläne</strong>. Wähle dann <strong>Neuer Zeitplan</strong>.</li>
+<li>Wähle unter <strong>Starten</strong> die Option <strong>Chat-Session</strong>, <strong>Workflow</strong> oder <strong>Team-Raum</strong>.</li>
+<li>Schreibe für eine Chat-Session den <strong>Prompt</strong>. Lege dann <strong>Agent</strong>, <strong>Modell</strong>, <strong>Aufwand</strong> und <strong>Berechtigungen</strong> fest.</li>
+<li>Wähle für einen Workflow den <strong>Workflow</strong> und die <strong>Aufgabe</strong>. Ein Workflow mit Variablen zeigt ein Feld für jede Variable.
+Wähle für einen Team-Raum das <strong>Team</strong>. Wähle optional eine <strong>Aufgabe</strong> und die <strong>Art der Arbeit</strong>: <strong>Entscheiden</strong> oder <strong>Planen</strong>. Schreibe dann die <strong>Frage oder Ziel</strong>. Ohne Aufgabe arbeitet das Team an einem Ziel. Jeder Lauf öffnet einen neuen Raum.</li>
+<li>Wähle unter <strong>Wiederholen</strong>, wann der Zeitplan startet:<ul>
+<li><strong>Einmal</strong>: an einem Datum zu einer Uhrzeit.</li>
+<li><strong>Jeden Tag</strong>, <strong>Jeden Werktag</strong> oder <strong>Jede Woche</strong>: zu einer Uhrzeit.</li>
+<li><strong>Alle paar Minuten</strong>: in einem Abstand von einer festen Anzahl Minuten.</li>
+<li><strong>Benutzerdefiniert (Cron)</strong>: mit einer oder mehreren Cron-Zeilen.</li>
+</ul>
+</li>
+<li>Optional: Fülle das Feld <strong>Name</strong> aus. Ohne Namen verwendet der Zeitplan die erste Zeile des Prompts oder den Namen der Aufgabendatei.</li>
+<li>Wähle <strong>Zeitplan speichern</strong>.</li>
+</ol>
+<p>Um einen Zeitplan zu ändern, wähle ihn in der Liste. Das Formular öffnet sich mit seinen Werten.</p>
+<p>Auch im Chat und in der Ansicht eines Workflow-Laufs kannst du einen einmaligen Zeitplan erstellen: einen Timer. Die Liste zeigt einen Timer wie jeden anderen Zeitplan. Siehe <a href="./chat.html">Chat</a> und <a href="./runs.html">Läufe</a>.</p>
+<h2 id="variablen-im-prompt">Variablen im Prompt</h2>
+<p>Ein Prompt kann Variablen enthalten. Schreibe eine Variable als <code>{{name}}</code>, zum Beispiel: „Review PR(s) {{pr_numbers}} in {{project}} project.“ Ein Name besteht aus Buchstaben, Ziffern und Unterstrichen.</p>
+<p>Das Formular zeigt jede Variable des Prompts unter <strong>Variablen</strong>, am Ende des Formulars. Wähle für jede Variable ihre Art und ihren Wert:</p>
+<ul>
+<li><strong>Text</strong>: ein Text, den du schreibst.</li>
+<li><strong>Projekt</strong>: ein Projekt des Vaults.</li>
+<li><strong>Pull Requests</strong>: ein oder mehrere offene Pull Requests. Die Liste enthält die Pull Requests des Projekts, das du in einer Variable der Art <strong>Projekt</strong> wählst. Der Prompt braucht darum auch eine Projektvariable.</li>
+<li><strong>Aufgabe</strong>: eine Aufgabe des Vaults. Der Prompt bekommt einen Link auf die Aufgabendatei.</li>
+</ul>
+<p>Wenn der Zeitplan startet, schreibt Opfold die Werte in den Prompt. Der Agent bekommt den vollständigen Text. Du kannst den Zeitplan nur speichern, wenn jede Variable einen Wert hat.</p>
+<h2 id="die-liste-verwenden">Die Liste verwenden</h2>
+<p>Jeder Eintrag beginnt mit der Uhrzeit des nächsten Laufs in großen Ziffern. Unter der Uhrzeit steht der Tag des Laufs: heute, morgen oder ein Datum. Ein ausgeschalteter Zeitplan zeigt seine Uhrzeit in Grau mit „Aus“. Die zweite Zeile nennt den Rhythmus und was der Zeitplan startet, zum Beispiel „Jeden Werktag · Chat-Session mit claude“.</p>
+<ul>
+<li>Der Schalter schaltet einen Zeitplan ein oder aus.</li>
+<li>Die Wiedergabe-Schaltfläche startet den Zeitplan sofort. Der nächste fällige Zeitpunkt ändert sich nicht.</li>
+<li>Ein Klick auf den Status des letzten Laufs öffnet diesen Lauf: die Chat-Session im Chat oder den Workflow-Lauf im Bereich Workflows.</li>
+<li>Die Papierkorb-Schaltfläche löscht den Zeitplan.</li>
+</ul>
+<h2 id="wann-ein-zeitplan-laeuft">Wann ein Zeitplan läuft</h2>
+<p>Opfold führt die Zeitpläne aus, solange es geöffnet ist. Die App prüft alle 30 Sekunden, ob Zeitpläne fällig sind.</p>
+<ul>
+<li>Ein Zeitplan, der fällig war, während Opfold geschlossen war, läuft beim nächsten Start einmal.</li>
+<li>Ein Zeitplan mit <strong>Einmal</strong> schaltet sich nach seinem Lauf aus.</li>
+<li>Für eine Chat-Session und einen Team-Raum muss die App geöffnet sein. Der Hintergrundprozess startet sie nicht.</li>
+</ul>
+<p>Für Workflows kann auch ein Hintergrundprozess die Zeitpläne ausführen, während Opfold geschlossen ist. Schalte dafür im Bereich Zeitpläne <strong>Die Workflow-Zeitpläne auch ausführen, wenn Opfold geschlossen ist</strong> ein. Der Schalter springt sofort um, und sein Knopf dreht sich, bis der Hintergrundprozess läuft oder stoppt. Der Hintergrundprozess läuft nur, wenn der Computer eingeschaltet und wach ist.</p>
+<h2 id="berechtigungen-einer-geplanten-session">Berechtigungen einer geplanten Session</h2>
+<p>Eine geplante Session läuft ohne Aufsicht. Wähle die Berechtigungen sorgfältig.</p>
+<ul>
+<li><strong>Änderungen annehmen</strong> ist der Standard. Der Agent ändert Dateien und fragt vor jedem Befehl nach.</li>
+<li>Eine Frage des Agenten wartet in der Session. Öffne die Session in der Seitenleiste. Beantworte dort die Frage.</li>
+<li><strong>YOLO</strong> erteilt jede Berechtigung ohne Rückfrage. Verwende YOLO nur für Prompts, denen du vertraust.</li>
+</ul>
+<h2 id="sehen-was-ein-zeitplan-getan-hat">Sehen, was ein Zeitplan getan hat</h2>
+<ul>
+<li>Die Seitenleiste zeigt jede Session, die ein Zeitplan gestartet hat, mit einem Uhrsymbol.</li>
+<li>Die Ansicht <strong>Heute</strong> zeigt die Workflow-Läufe eines Zeitplans mit dem Namen des Zeitplans.</li>
+<li>Der <strong>Eingang</strong> zeigt fehlgeschlagene Läufe und Entscheidungen, die auf dich warten.</li>
+<li>Der <strong>Morgenbericht</strong> listet die Läufe der Nacht auf.</li>
+</ul>
+<h2 id="gut-zu-wissen">Gut zu wissen</h2>
+<ul>
+<li>Ein geplanter Workflow-Lauf zeigt keine Plankarte, weil niemand vor dem Computer sitzt.</li>
+<li>Ein geplanter Workflow-Lauf hält an einem Gate an wie jeder andere Lauf und wartet auf dich.</li>
+<li>Schalte in den Einstellungen <strong>Computer wach halten</strong> ein, damit der Computer während eines Laufs nicht in den Ruhezustand wechselt.</li>
+</ul>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./runs.html"><span class="c-docs-pager__label">Zurück</span>Läufe</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./teams.html"><span class="c-docs-pager__label">Weiter</span>Teams</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#einen-zeitplan-erstellen">Einen Zeitplan erstellen</a></li>
+            <li><a class="c-docs-nav__link" href="#variablen-im-prompt">Variablen im Prompt</a></li>
+            <li><a class="c-docs-nav__link" href="#die-liste-verwenden">Die Liste verwenden</a></li>
+            <li><a class="c-docs-nav__link" href="#wann-ein-zeitplan-laeuft">Wann ein Zeitplan läuft</a></li>
+            <li><a class="c-docs-nav__link" href="#berechtigungen-einer-geplanten-session">Berechtigungen einer geplanten Session</a></li>
+            <li><a class="c-docs-nav__link" href="#sehen-was-ein-zeitplan-getan-hat">Sehen, was ein Zeitplan getan hat</a></li>
+            <li><a class="c-docs-nav__link" href="#gut-zu-wissen">Gut zu wissen</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>
