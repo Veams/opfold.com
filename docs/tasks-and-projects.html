@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tasks and projects · Opfold documentation</title>
+    <meta name="description" content="Tasks and projects: documentation of Opfold, the app that folds your work into one place." />
+    <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/site-BDhHKNHB.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-CSN0i60K.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Go to the content</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, start page">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Why Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Tour</a>
+          <a class="c-nav__link" href="../index.html#features">Features</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Documentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../de/docs/tasks-and-projects.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+        <button class="c-theme-switch" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Pages of the documentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./tasks-and-projects.html" aria-current="page">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Documentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./tasks-and-projects.html" aria-current="page">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Tasks and projects</h1>
+<p>A project is a folder with a project note. A task is a folder in that project: the split layout.</p>
+<h2 id="a-task">A task</h2>
+<pre><code class="language-text">tasks/task-012 - New pricing page/
+  task-012 - New pricing page.md   the root file
+  concept.md, instructions.md, …   the parts
+  timeline.json                    the steps of the task. Opfold writes it.
+</code></pre>
+<pre><code class="language-markdown">---
+tags: [task]
+taskStatus: planned
+id: task-012
+project: Website Relaunch
+layout: split
+---
+
+# New pricing page
+
+## Goal
+
+The website shows three plans on one page.
+
+## Status
+
+```opfold-timeline
+```
+</code></pre>
+<p>The value <code>taskStatus</code> is the state of the task. You can change it in the app or in the file.</p>
+<p>An open task must use the split layout. <code>opfold kit doctor</code> reports an open task in an older layout, for example a single file. An archived task can keep its older layout: Opfold reads it as a plain note, and no command writes to it.</p>
+<h2 id="the-timeline-of-a-task">The timeline of a task</h2>
+<p>Opfold records each step of a task in the file <code>timeline.json</code> of the task folder: the skill, the change of the state, the start, the end, the result, the reason, the agent, the model, and the tokens. A workflow run and a skill in a chat both write it. No agent writes a timeline.</p>
+<p>The block <code>opfold-timeline</code> of the root file shows the file as a table. The table changes when a step starts or ends. Obsidian without Opfold shows an empty code block.</p>
+<p>A step that started and did not end is an open step. A card with an open step shows it, with two buttons:</p>
+<ul>
+<li><strong>Mark as done</strong> ends the step as successful. The task gets the state of a successful end.</li>
+<li><strong>Mark as failed</strong> ends the step as failed. The task keeps the state of the start of the step.</li>
+</ul>
+<p>Use the buttons when an agent forgot to report the end of its step.</p>
+<h2 id="create-a-task">Create a task</h2>
+<p>Select <strong>New task</strong> in the Tasks area, or <strong>Create task</strong> in the search.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Project</td>
+<td>The project of the task</td>
+</tr>
+<tr>
+<td>Headline</td>
+<td>The title</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>What the task must reach</td>
+</tr>
+<tr>
+<td>Tags, Jira, Branch</td>
+<td>Optional values for your process</td>
+</tr>
+<tr>
+<td>Plan review, Worktree</td>
+<td>Options that your workflows can read</td>
+</tr>
+</tbody></table></div>
+<h2 id="create-a-project">Create a project</h2>
+<p>Select <strong>Create project</strong> in the search. The form has the fields Name, Goal, Scope, Out of scope, Constraints, GitHub, Branch strategy, and Local path.</p>
+<h2 id="list-and-board">List and board</h2>
+<p>The Tasks area has two forms. <strong>List</strong> shows the tasks as rows. <strong>Board</strong> shows one lane for each group of task states.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Lane</th>
+<th>Task states</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Backlog</td>
+<td>created, open, todo, pending</td>
+</tr>
+<tr>
+<td>Planning</td>
+<td>planning, planned, reviewing-plan</td>
+</tr>
+<tr>
+<td>Implementation</td>
+<td>implementing, implemented</td>
+</tr>
+<tr>
+<td>Review</td>
+<td>reviewing, finalizing, in-review</td>
+</tr>
+<tr>
+<td>Done</td>
+<td>completed, done, closed</td>
+</tr>
+</tbody></table></div>
+<p>Move a card to another lane to change the task state.</p>
+<p>A task has two kinds of state:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>Field in the task file</th>
+<th>What it does on the board</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Task state</td>
+<td><code>taskStatus</code></td>
+<td>Selects the lane of the card. You, a lane, or a task step set it.</td>
+</tr>
+<tr>
+<td>Workflow state</td>
+<td><code>workflowStatus</code></td>
+<td>Groups the cards inside a lane. Opfold sets it for each step of a workflow run and of a skill in a chat.</td>
+</tr>
+</tbody></table></div>
+<p>The contract <code>opfold.yaml</code> of a skill names the states of its steps. A task step changes both states, so the card moves to another lane. A sub step, for example <code>helper-consolidation</code>, changes only the workflow state. See <a href="./skills.html">Skills</a>.</p>
+<p>In <strong>Board lanes</strong>, the field <strong>Task states</strong> lists the task states of each lane. The info symbol next to the field explains the two kinds of state.</p>
+<p>To leave the lane settings, select <strong>List</strong>, <strong>Board</strong>, or <strong>Board lanes</strong> again. As with <strong>Cancel</strong>, a change that you did not save is lost.</p>
+<p>The groups of a lane, for example <code>planning</code> or <code>implementing</code>, have the order of the steps of your workflows. A task without a workflow state is in the last group. A lane without a workflow state on its tasks shows no group titles.</p>
+<h2 id="automated-flows">Automated flows</h2>
+<p>A lane can start work when you drop a task on it.</p>
+<ol>
+<li>Select <strong>Board lanes</strong>.</li>
+<li>Select a lane.</li>
+<li>Set <strong>After a drop</strong>:</li>
+</ol>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Value</th>
+<th>What happens when a task arrives in the lane</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Only change the state</td>
+<td>The task gets the first task state of the lane.</td>
+</tr>
+<tr>
+<td>Run a workflow</td>
+<td>Opfold starts the workflow that you select for that task.</td>
+</tr>
+<tr>
+<td>Open a chat session with a prompt</td>
+<td>A session opens with your prepared message and the task.</td>
+</tr>
+<tr>
+<td>Select at the drop</td>
+<td>Opfold asks you each time.</td>
+</tr>
+</tbody></table></div>
+<p>Example: the lane Planning runs the workflow <code>plan.yaml</code>. When you move a task into that lane, Opfold runs the plan for that task.</p>
+<p>A lane with <strong>Open a chat session with a prompt</strong> and an empty prompt starts the skill whose contract <code>opfold.yaml</code> starts a task state of the lane. For the lane Planning, that is for example <code>/task-planning {{task}}</code>. The prompt field shows this default as its placeholder.</p>
+<p>With the Atlassian plugin, a lane can also name a <strong>Jira status</strong>. After a drop, Opfold asks you, and a session moves the Jira issue of the task to that status in the background. A card in such a lane also has a sync button. The button moves the Jira issue to the status of the lane without a drop. See the page of the Atlassian plugin.</p>
+<h2 id="a-run-on-a-card">A run on a card</h2>
+<p>A card shows the last workflow run of its task: the name of the workflow and one point for each step. Select the run to open it in the run history of the Workflows area. The list shows the same run next to each task, and the right-click menu has <strong>Open the workflow run</strong>.</p>
+<p>Each card has two buttons. The chat button starts a session for the task: the task file is attached, and the name of the task with a colon starts the message. The play button runs a workflow for the task. A right click on a card shows the same two actions.</p>
+<h2 id="delete-a-task">Delete a task</h2>
+<p>Right click on a task and select <strong>Delete</strong>. The task goes into the trash of your computer, so you can restore it.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Page before and next page">
+          <a class="c-docs-pager__link" href="./chat.html"><span class="c-docs-pager__label">Before</span>Chat</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./today.html"><span class="c-docs-pager__label">Next</span>Today</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="On this page">
+          <p class="c-docs-nav__title">On this page</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#a-task">A task</a></li>
+            <li><a class="c-docs-nav__link" href="#the-timeline-of-a-task">The timeline of a task</a></li>
+            <li><a class="c-docs-nav__link" href="#create-a-task">Create a task</a></li>
+            <li><a class="c-docs-nav__link" href="#create-a-project">Create a project</a></li>
+            <li><a class="c-docs-nav__link" href="#list-and-board">List and board</a></li>
+            <li><a class="c-docs-nav__link" href="#automated-flows">Automated flows</a></li>
+            <li><a class="c-docs-nav__link" href="#a-run-on-a-card">A run on a card</a></li>
+            <li><a class="c-docs-nav__link" href="#delete-a-task">Delete a task</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Fold your work into one place. Unfold your potential.</p>
+        <a class="c-footer__link" href="../privacy.html">Privacy</a>
+        <a class="c-footer__link" href="../impressum.html">Legal notice</a>
+      </div>
+    </footer>
+  </body>
+</html>
