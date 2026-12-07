@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Workflows · Opfold-Dokumentation</title>
+    <meta name="description" content="Workflows: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-BDhHKNHB.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-CSN0i60K.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/workflows.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link is-active" href="./workflows.html" aria-current="page">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link is-active" href="./workflows.html" aria-current="page">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Workflows</h1>
+<p>Ein Workflow führt deine Agenten Schritt für Schritt aus. Er ist eine YAML-Datei im Workflow-Ordner deines Vaults, und du kannst ihn in einem visuellen Editor erstellen.</p>
+<h2 id="die-teile-eines-workflows">Die Teile eines Workflows</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Teil</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agentenschritt</td>
+<td>Startet einen Agenten mit einem Skill oder einem Prompt, zum Beispiel „plane die Aufgabe“</td>
+</tr>
+<tr>
+<td>Gate</td>
+<td>Hält den Lauf an und wartet auf deine Entscheidung. Siehe <a href="./gates-and-branches.html">Gates und Zweige</a>.</td>
+</tr>
+<tr>
+<td>Workflow-Schritt</td>
+<td>Führt an dieser Stelle alle Schritte eines anderen Workflows aus</td>
+</tr>
+<tr>
+<td>Aufgabendatei</td>
+<td>Die Aufgabe, an der der Lauf arbeitet. Jeder Lauf braucht eine Aufgabendatei.</td>
+</tr>
+</tbody></table></div>
+<h2 id="der-editor">Der Editor</h2>
+<p>Öffne den Bereich <strong>Workflows</strong>. Die Leiste oben enthält das Feld <strong>Workflow</strong>: Wähle dort einen Workflow, oder tippe einen Teil seines Namens. Der Ablauf unter der Leiste zeigt die Schritte vom Auslöser bis zum Ende. Die Seitenleiste rechts zeigt das Formular des gewählten Schritts. Beim nächsten Besuch öffnet der Bereich wieder den letzten Workflow des Vaults.</p>
+<ul>
+<li><strong>Schritt hinzufügen:</strong> Wähle das <strong>+</strong> zwischen zwei Schritten.</li>
+<li><strong>Gate hinzufügen:</strong> Wähle das Schildsymbol zwischen zwei Schritten.</li>
+<li><strong>Schritt ändern:</strong> Wähle den Schritt. Rechts öffnet sich ein Formular.</li>
+<li><strong>Reihenfolge ändern:</strong> Verwende die Pfeile oben im Formular.</li>
+<li><strong>Schritt überspringen:</strong> Entferne den Haken links neben der Überschrift einer Schrittkarte. Der nächste Lauf überspringt den Schritt. Mit Haken führt der Lauf den Schritt aus. Das Kästchen ändert denselben Wert wie die Option zum Überspringen im Formular des Schritts.</li>
+<li><strong>Workflow erstellen:</strong> Schreibe einen Namen in das Feld <strong>Neuer Workflow</strong> in der Leiste, und wähle das <strong>+</strong>.</li>
+<li><strong>Workflow löschen:</strong> Wähle den Papierkorb neben dem Feld <strong>Workflow</strong>.</li>
+</ul>
+<p><strong>Speichern</strong> schreibt die Datei. <strong>Verwerfen</strong> entfernt deine Änderungen. <strong>YAML</strong> öffnet die Datei im Dateibereich.</p>
+<h2 id="das-formular-eines-agentenschritts">Das Formular eines Agentenschritts</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Feld</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Id</td>
+<td>Der Name des Schritts. Er muss im Workflow eindeutig sein.</td>
+</tr>
+<tr>
+<td>Agent und Modell</td>
+<td>Wer den Schritt ausführt</td>
+</tr>
+<tr>
+<td>Skill-Prompt</td>
+<td>Die Anweisung als Text</td>
+</tr>
+<tr>
+<td>Skill-Datei</td>
+<td>Eine Datei mit der Anweisung. Der Prompt hat Vorrang, wenn beide einen Wert haben.</td>
+</tr>
+<tr>
+<td>Ausführungsbedingung</td>
+<td>Immer oder nur, wenn ein Review etwas gefunden hat</td>
+</tr>
+<tr>
+<td>Branch</td>
+<td>Der Schritt läuft nur bei bestimmten Entscheidungen eines Gates</td>
+</tr>
+<tr>
+<td>Status beim Start, Status nach Erfolg</td>
+<td>Der Workflow-Status der Aufgabe während des Schritts und danach. Bei leeren Feldern gilt der Vertrag <code>opfold.yaml</code> des Skills, und der Platzhalter zeigt dessen Wert.</td>
+</tr>
+<tr>
+<td>Aufgabenstatus beim Start, Aufgabenstatus nach Erfolg</td>
+<td>Der Aufgabenstatus eines Aufgabenschritts. Bei leeren Feldern gilt der Vertrag des Skills.</td>
+</tr>
+</tbody></table></div>
+<h2 id="einen-lauf-starten">Einen Lauf starten</h2>
+<ol>
+<li>Wähle den Workflow.</li>
+<li>Wähle im Bereich <strong>Ausführen</strong> die <strong>Aufgabendatei</strong>. Fülle die Variablen aus, wenn der Workflow Variablen hat.</li>
+<li>Wähle <strong>Ausführen</strong>.</li>
+</ol>
+<p><strong>Probelauf</strong> gibt aus, was der Lauf tun würde, und startet keinen Agenten.</p>
+<p>Du kannst den Workflow erneut starten, während ein Lauf arbeitet. Wähle eine andere Aufgabendatei und wähle wieder <strong>Ausführen</strong>. Derselbe Workflow arbeitet dann gleichzeitig an zwei Aufgaben.</p>
+<p>Unter den Feldern zeigt die Liste <strong>Aktive Läufe</strong> alle Läufe des Workflows, die arbeiten oder warten. Wähle eine Zeile, um den Lauf im Tab <strong>Läufe</strong> zu öffnen. Der Hinweis nach einem Start hat auch die Schaltfläche <strong>Lauf öffnen</strong>. Im Tab <strong>Läufe</strong> stoppst du einen Lauf und beantwortest seine Gates.</p>
+<h2 id="der-plan-vor-einem-lauf">Der Plan vor einem Lauf</h2>
+<p>Bevor ein Lauf startet, zeigt Opfold seinen Plan:</p>
+<ul>
+<li>jeden Schritt mit seinem Agenten und seinem Modell,</li>
+<li>die Token-Nutzung des letzten Laufs dieses Workflows,</li>
+<li>das Ergebnis der Prüfungen.</li>
+</ul>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Prüfung</th>
+<th>Ein Problem bedeutet</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Skill-Dateien</td>
+<td>Ein Schritt nennt eine Skill-Datei, die es nicht gibt.</td>
+</tr>
+<tr>
+<td>Agenten</td>
+<td>Opfold findet das Programm eines Agenten nicht.</td>
+</tr>
+<tr>
+<td>Zweiter Lauf</td>
+<td>Ein anderer Lauf arbeitet schon an dieser Aufgabe.</td>
+</tr>
+<tr>
+<td>Aufgabenstatus</td>
+<td>Der Skill eines Schritts akzeptiert den Aufgabenstatus nicht, den der vorherige Schritt hinterlässt. Die Verträge <code>opfold.yaml</code> der Skills nennen die Status. Das Formular des Schritts zeigt dieselbe Warnung.</td>
+</tr>
+<tr>
+<td>Repository</td>
+<td>Deine lokale Kopie liegt hinter dem Haupt-Branch zurück.</td>
+</tr>
+<tr>
+<td>Nutzung</td>
+<td>Ein Limit eines Agenten ist fast erreicht.</td>
+</tr>
+</tbody></table></div>
+<p>Wähle <strong>Einmal</strong>, um den Lauf zu starten, <strong>Immer</strong>, um diesen Workflow ab jetzt ohne den Plan zu starten, oder <strong>Ablehnen</strong>.</p>
+<h2 id="einen-schritt-beobachten">Einen Schritt beobachten</h2>
+<p>Über jedem Schritt im Ablauf findest du zwei Schalter. <strong>Vorher pausieren</strong> hält den Lauf vor dem Schritt an und wartet auf dich. <strong>Danach benachrichtigen</strong> sendet dir eine Meldung, wenn der Schritt endet. Die Schalter im Ablauf gelten für den nächsten Lauf, den du startest.</p>
+<p>Um die Schalter eines Laufs zu ändern, der arbeitet oder wartet, öffne den Lauf im Tab <strong>Läufe</strong>. Dort zeigt jeder Schritt, der noch nicht begonnen hat, dieselben zwei Schalter.</p>
+<h2 id="skills">Skills</h2>
+<p>Ein Skill ist eine Markdown-Datei mit Anweisungen für einen Agenten. Ein Schritt gibt seinen Skill relativ zum Skill-Ordner des Vaults an. Wähle <strong>Einstellungen</strong> im Bereich Workflows, um diesen Ordner zu ändern.</p>
+<h2 id="weiterlesen">Weiterlesen</h2>
+<ul>
+<li><a href="./gates-and-branches.html">Gates und Zweige</a></li>
+<li><a href="./runs.html">Läufe</a></li>
+<li><a href="./workflow-file.html">Workflow-Datei</a> listet alle Schlüssel der Datei auf.</li>
+</ul>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./knowledge-base.html"><span class="c-docs-pager__label">Zurück</span>Wissensbasis</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./gates-and-branches.html"><span class="c-docs-pager__label">Weiter</span>Gates und Zweige</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#die-teile-eines-workflows">Die Teile eines Workflows</a></li>
+            <li><a class="c-docs-nav__link" href="#der-editor">Der Editor</a></li>
+            <li><a class="c-docs-nav__link" href="#das-formular-eines-agentenschritts">Das Formular eines Agentenschritts</a></li>
+            <li><a class="c-docs-nav__link" href="#einen-lauf-starten">Einen Lauf starten</a></li>
+            <li><a class="c-docs-nav__link" href="#der-plan-vor-einem-lauf">Der Plan vor einem Lauf</a></li>
+            <li><a class="c-docs-nav__link" href="#einen-schritt-beobachten">Einen Schritt beobachten</a></li>
+            <li><a class="c-docs-nav__link" href="#skills">Skills</a></li>
+            <li><a class="c-docs-nav__link" href="#weiterlesen">Weiterlesen</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>
