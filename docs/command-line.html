@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Command line · Opfold documentation</title>
+    <meta name="description" content="Command line: documentation of Opfold, the app that folds your work into one place." />
+    <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/site-BDhHKNHB.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-CSN0i60K.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Go to the content</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, start page">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Why Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Tour</a>
+          <a class="c-nav__link" href="../index.html#features">Features</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Documentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../de/docs/command-line.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+        <button class="c-theme-switch" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Pages of the documentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link is-active" href="./command-line.html" aria-current="page">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Documentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link is-active" href="./command-line.html" aria-current="page">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Command line</h1>
+<p>Each function of Opfold is also a command for a terminal. Scripts, skills, and workflows use it. The commands for a new vault are on the page <a href="./vault-starters.html#the-command-line">Vault starters</a>.</p>
+<h2 id="install-the-command">Install the command</h2>
+<p>Open <strong>Settings</strong>, then the page <strong>System</strong>, and select <strong>Install the opfold command</strong>. Opfold writes the command to <code>~/.local/bin/opfold</code>. When your terminal does not find it, add this line to the start file of your shell:</p>
+<pre><code class="language-sh">export PATH=&quot;$HOME/.local/bin:$PATH&quot;
+</code></pre>
+<p>On Windows, Opfold writes two files to <code>%USERPROFILE%\.local\bin</code>: <code>opfold.cmd</code> for PowerShell and cmd.exe, and <code>opfold</code> for Git Bash. When your terminal does not find the command, run this command in PowerShell. Then start your terminals and Opfold again:</p>
+<pre><code class="language-powershell">[Environment]::SetEnvironmentVariable(&#39;Path&#39;, [Environment]::GetEnvironmentVariable(&#39;Path&#39;, &#39;User&#39;) + &quot;;$env:USERPROFILE\.local\bin&quot;, &#39;User&#39;)
+</code></pre>
+<h2 id="use-the-command">Use the command</h2>
+<p>Run a command in the folder of your vault, or name the vault with <code>--vault</code>.</p>
+<pre><code class="language-sh">opfold task list
+opfold workflow runs
+opfold usage summary
+opfold note brief
+opfold skill list
+opfold skill diff skills/code-review/SKILL.md
+</code></pre>
+<p><code>opfold help</code> lists each command.</p>
+<p>Each command prints JSON: <code>{ &quot;ok&quot;: true, &quot;data&quot;: … }</code>, or <code>{ &quot;ok&quot;: false, &quot;error&quot;: &quot;…&quot; }</code> after a failure.</p>
+<h2 id="paths-for-your-skills">Paths for your skills</h2>
+<p>A skill must not guess where a project or a task is. The kit commands give the paths.</p>
+<pre><code class="language-sh">opfold kit resolve project &quot;Website Relaunch&quot;
+opfold kit resolve task task-012
+opfold kit doctor
+</code></pre>
+<p><code>kit doctor</code> reports an open task that does not use the split layout as an error. An archived task can keep an older layout, because no command writes to it.</p>
+<h2 id="plugins-and-bundles">Plugins and bundles</h2>
+<pre><code class="language-sh">opfold plugin list
+opfold plugin install ./my-plugin
+opfold plugin update hello-service
+opfold plugin remove hello-service
+opfold bundle list
+opfold bundle add opfold:learning --dry-run yes
+</code></pre>
+<p><code>plugin install</code> takes a git address or a folder. The page <a href="./bundles.html">Bundles</a> lists each bundle command, and the page <a href="./plugin-development.html">Write a plugin</a> describes the folder of a plugin.</p>
+<h2 id="steps-of-a-task-outside-of-opfold">Steps of a task outside of Opfold</h2>
+<p>Inside Opfold, the workflow runner and the chat record each step of a skill. An agent outside of Opfold, for example Claude Code in a terminal, uses these commands:</p>
+<pre><code class="language-sh">opfold kit context --skill code-review --task &quot;02 Projects/Website Relaunch/tasks/task-012 - New pricing page/task-012 - New pricing page.md&quot;
+opfold task step start --skill code-review --task &quot;&lt;task root&gt;&quot;
+opfold task step end --skill code-review --task &quot;&lt;task root&gt;&quot; --result success --reason &quot;No blocking finding.&quot;
+</code></pre>
+<ul>
+<li><code>kit context</code> writes the step context of the skill as Markdown, or as JSON with <code>--json</code>.</li>
+<li><code>task step start</code> writes the start values of the contract <code>opfold.yaml</code> and an open entry into <code>timeline.json</code>.</li>
+<li><code>task step end</code> ends the open entry. The result is <code>success</code>, <code>blocked</code>, or <code>failed</code>. <code>success</code> writes the success values. <code>blocked</code> and <code>failed</code> write the values from before the step again. A second end changes nothing.</li>
+</ul>
+<p><code>opfold task timeline &lt;task root&gt;</code> lists the steps of a task. <code>opfold skill flow</code> lists the status values of each skill with a contract.</p>
+<h2 id="api-keys-of-the-agents">API keys of the agents</h2>
+<p>The id of an agent is the program of its CLI, for example <code>claude</code>. An agent command of a workflow file, for example <code>qwen</code>, can also get a key.</p>
+<pre><code class="language-sh">pbpaste | opfold agent key set claude          # the key comes from the input, never from an argument
+opfold agent key set qwen --var DASHSCOPE_API_KEY &lt; key.txt
+opfold agent key mode claude api-key           # or: login
+opfold agent key status                        # the mode, the variable, and the last four characters
+opfold agent key remove claude
+</code></pre>
+<p>A workflow run that starts in a terminal or in the schedule daemon reads the key from the keychain too.</p>
+<h2 id="the-local-http-api">The local HTTP API</h2>
+<p>To control Opfold from another program on the same computer, open <strong>Settings</strong>, then <strong>Connections</strong>, then the tab <strong>Local API</strong>, and turn the API on. Each request needs the token of that tab.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Request</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>GET /v1/tasks</code></td>
+<td>The tasks</td>
+</tr>
+<tr>
+<td><code>GET /v1/runs</code></td>
+<td>The runs</td>
+</tr>
+<tr>
+<td><code>GET /v1/inbox</code></td>
+<td>The things that need you</td>
+</tr>
+<tr>
+<td><code>POST /v1/runs</code></td>
+<td>Starts a workflow</td>
+</tr>
+<tr>
+<td><code>POST /v1/gates/resolve</code></td>
+<td>Decides a gate</td>
+</tr>
+<tr>
+<td><code>POST /v1/notes</code></td>
+<td>Stores a note in the inbox folder</td>
+</tr>
+<tr>
+<td><code>POST /v1/events</code></td>
+<td>Shows a notice, and can start a workflow</td>
+</tr>
+</tbody></table></div>
+<p>The API listens only on this computer. A program with the token can start a workflow, so give the token only to a program that you trust.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Page before and next page">
+          <a class="c-docs-pager__link" href="./plugin-flashcards.html"><span class="c-docs-pager__label">Before</span>Flashcards</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./troubleshooting.html"><span class="c-docs-pager__label">Next</span>Troubleshooting</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="On this page">
+          <p class="c-docs-nav__title">On this page</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#install-the-command">Install the command</a></li>
+            <li><a class="c-docs-nav__link" href="#use-the-command">Use the command</a></li>
+            <li><a class="c-docs-nav__link" href="#paths-for-your-skills">Paths for your skills</a></li>
+            <li><a class="c-docs-nav__link" href="#plugins-and-bundles">Plugins and bundles</a></li>
+            <li><a class="c-docs-nav__link" href="#steps-of-a-task-outside-of-opfold">Steps of a task outside of Opfold</a></li>
+            <li><a class="c-docs-nav__link" href="#api-keys-of-the-agents">API keys of the agents</a></li>
+            <li><a class="c-docs-nav__link" href="#the-local-http-api">The local HTTP API</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Fold your work into one place. Unfold your potential.</p>
+        <a class="c-footer__link" href="../privacy.html">Privacy</a>
+        <a class="c-footer__link" href="../impressum.html">Legal notice</a>
+      </div>
+    </footer>
+  </body>
+</html>

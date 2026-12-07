@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bundles · Opfold documentation</title>
+    <meta name="description" content="Bundles: documentation of Opfold, the app that folds your work into one place." />
+    <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/site-BDhHKNHB.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-CSN0i60K.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Go to the content</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, start page">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Why Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Tour</a>
+          <a class="c-nav__link" href="../index.html#features">Features</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Documentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../de/docs/bundles.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+        <button class="c-theme-switch" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Pages of the documentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./bundles.html" aria-current="page">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Documentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./bundles.html" aria-current="page">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Bundles</h1>
+<p>A bundle adds a set of resources to your vault. A resource is one item, for example a skill, a prompt template, a workflow, a schedule, or the setting of a plugin. You install a bundle once. You can turn each resource on or off, and you can remove the whole bundle later.</p>
+<h2 id="where-a-bundle-comes-from">Where a bundle comes from</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Example</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The catalog of Opfold</td>
+<td>The bundle <strong>Learning</strong></td>
+<td>The bundles that come with the app.</td>
+</tr>
+<tr>
+<td>A git repository</td>
+<td><code>https://github.com/acme/opfold-sme-financing.git</code></td>
+<td>Uses your git login, so a private repository works. Add <code>#v1.2.0</code> to the address to select a tag.</td>
+</tr>
+<tr>
+<td>A folder</td>
+<td>A folder on your computer</td>
+<td>No git needed. Useful for a bundle from a colleague or for your own bundle.</td>
+</tr>
+</tbody></table></div>
+<p>The catalog also lists the starter packs. A starter pack adds the files of a starter to your vault. A starter pack installs at once, without a preview.</p>
+<h2 id="install-a-bundle">Install a bundle</h2>
+<ol>
+<li>Open the <strong>Vault</strong> area and go to the section <strong>Bundles</strong>.</li>
+<li>Select <strong>Add a bundle</strong>.</li>
+<li>Do one of these steps:<ul>
+<li>Select a bundle of the catalog.</li>
+<li>Write the git address into the field <strong>Git address</strong>.</li>
+<li>Select <strong>Select a folder…</strong> and select the folder of the bundle.</li>
+</ul>
+</li>
+<li>Read the preview. Each resource shows its risk level, and the preview lists each file that Opfold skips.</li>
+<li>Turn off each resource that you do not want.</li>
+<li>Select <strong>Install</strong>.</li>
+</ol>
+<p>A file or a setting that already exists stays as it is. The preview lists it under <strong>Skipped</strong>.</p>
+<h3 id="risk-levels">Risk levels</h3>
+<p>Each resource has one of four risk levels:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Meaning</th>
+<th>Confirmation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Content</td>
+<td>Text for you, for example a prompt template.</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Instruction</td>
+<td>Text that steers an agent, for example a skill. The preview shows the text of each skill.</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Configuration</td>
+<td>A change of a setting, for example a plugin that turns on.</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Code</td>
+<td>A process can start on your computer, for example a schedule or an MCP server.</td>
+<td>You must select <strong>I trust the code of this bundle</strong>.</td>
+</tr>
+</tbody></table></div>
+<p>Read the preview before you install a bundle with code. Install code only from a source that you trust.</p>
+<h3 id="what-a-resource-changes">What a resource changes</h3>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>Where it lands</th>
+<th>Risk</th>
+<th>When you turn it off</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prompt template</td>
+<td>The folder of the prompt templates</td>
+<td>Content</td>
+<td>Opfold removes the file, if you did not change it.</td>
+</tr>
+<tr>
+<td>Skill</td>
+<td>The folder <code>skills/&lt;name&gt;</code> in the vault. Opfold syncs the skill to the agents.</td>
+<td>Instruction</td>
+<td>Opfold removes the skill and syncs again.</td>
+</tr>
+<tr>
+<td>Workflow</td>
+<td>The context folder of the vault</td>
+<td>Instruction</td>
+<td>Opfold removes the file, if you did not change it.</td>
+</tr>
+<tr>
+<td>Plugin setting or plugin switch</td>
+<td>The file <code>.opfold/config.json</code></td>
+<td>Configuration</td>
+<td>Opfold restores the value from before the install.</td>
+</tr>
+<tr>
+<td>Schedule</td>
+<td>The file <code>.opfold/workflows/schedules.json</code></td>
+<td>Code</td>
+<td>Opfold removes the schedule.</td>
+</tr>
+<tr>
+<td>MCP server preset</td>
+<td>The tab <strong>MCP servers</strong> in <strong>Settings</strong></td>
+<td>Code, when you add the server</td>
+<td>Opfold removes the preset. A server that you added stays.</td>
+</tr>
+</tbody></table></div>
+<p>An MCP server preset does not add a server. Open the tab <strong>MCP servers</strong> in <strong>Settings</strong> and select <strong>Add</strong> to add the server.</p>
+<h2 id="update-and-remove-a-bundle">Update and remove a bundle</h2>
+<p>Open a bundle in the <strong>Bundles</strong> section to see its version and its resources. A tile shows <strong>Update available</strong> when its source has a new version.</p>
+<p><strong>Update</strong> shows each change before Opfold writes a file. It lists the files that change, the files that Opfold adds, and the files that stay as they are. A file that you changed stays as it is. An update that adds a resource with code asks for your confirmation again.</p>
+<p><strong>Remove</strong> deletes each file that you did not change, and it restores each setting. The message after the removal lists the files that stay in the vault, because you changed them.</p>
+<h2 id="your-bundles-stay-personal">Your bundles stay personal</h2>
+<p>Bundles are personal. A team shares the address of a bundle, not its files.</p>
+<ul>
+<li>Opfold writes the paths of a bundle into the file <code>.git/info/exclude</code> of your vault. Git ignores these paths, and the shared file <code>.gitignore</code> does not change.</li>
+<li>Opfold records each install in the file <code>.opfold/bundles.lock.json</code>. This file stays on your computer.</li>
+<li>A skill of a bundle is copied into the folders of your agents, for example <code>.claude/skills</code>. Those copies stay on your computer too.</li>
+</ul>
+<p>Each team member installs the bundles that they want.</p>
+<h2 id="make-a-bundle">Make a bundle</h2>
+<p>A bundle is a folder. The folder has a file <code>bundle.json</code> and the files that the bundle adds. Each path in the bundle uses a placeholder, for example <code>{{slot:templates}}</code>. The placeholder sends each file to the folder of the vault layout.</p>
+<pre><code>my-bundle/
+├── bundle.json
+├── files/
+│   ├── skills/credit-memo/SKILL.md
+│   └── {{slot:templates}}/Prompts/Assess the balance sheet.md
+├── en/
+└── de/
+</code></pre>
+<p>This is the file <code>bundle.json</code> of the bundle <strong>Learning</strong>:</p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;learning&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;kind&quot;: &quot;pack&quot;,
+  &quot;name&quot;: {
+    &quot;en&quot;: &quot;Learning&quot;,
+    &quot;de&quot;: &quot;Lernen&quot;
+  },
+  &quot;description&quot;: {
+    &quot;en&quot;: &quot;A tutor skill, prompt templates for study, flashcards, and a weekly review of the due cards.&quot;,
+    &quot;de&quot;: &quot;Ein Tutor-Skill, Prompt-Vorlagen zum Lernen, Lernkarten und eine wöchentliche Wiederholung der fälligen Karten.&quot;
+  },
+  &quot;languages&quot;: [&quot;en&quot;, &quot;de&quot;],
+  &quot;plugins&quot;: {
+    &quot;flashcards&quot;: true,
+    &quot;prompt-templates&quot;: true
+  },
+  &quot;schedules&quot;: [
+    {
+      &quot;name&quot;: {
+        &quot;en&quot;: &quot;Weekly card review&quot;,
+        &quot;de&quot;: &quot;Wöchentliche Kartenwiederholung&quot;
+      },
+      &quot;prompt&quot;: &quot;Show the decks with due cards. Then ask me the due cards one at a time with the skill tutor.&quot;,
+      &quot;crons&quot;: [&quot;0 18 * * 0&quot;]
+    }
+  ]
+}
+</code></pre>
+<p>Keep these rules in mind:</p>
+<ul>
+<li>The field <code>id</code> is a slug. It uses small letters, digits, and hyphens.</li>
+<li>A bundle holds no secret. A connection to an MCP server is a preset. Each user adds the server in the tab <strong>MCP servers</strong> and logs in there.</li>
+<li>The files in <code>en/</code> and <code>de/</code> hold the texts of each language. The folder <code>files/</code> holds the texts that both languages share.</li>
+</ul>
+<h2 id="the-command-line">The command line</h2>
+<p>The <a href="./command-line.html">command line</a> has the same functions:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>opfold bundle list</code></td>
+<td>Lists the bundles of the vault.</td>
+</tr>
+<tr>
+<td><code>opfold bundle catalog</code></td>
+<td>Lists the bundles and the starter packs of Opfold.</td>
+</tr>
+<tr>
+<td><code>opfold bundle presets</code></td>
+<td>Lists the MCP server presets of the bundles.</td>
+</tr>
+<tr>
+<td><code>opfold bundle check-updates</code></td>
+<td>Lists the bundles with a new version at their source.</td>
+</tr>
+<tr>
+<td><code>opfold bundle add &lt;opfold:id, git address, or folder&gt; [--ref &lt;tag&gt;] [--without &lt;kind:id,…&gt;] [--dry-run yes]</code></td>
+<td>Installs a bundle. <code>--without</code> leaves out resources. <code>--dry-run yes</code> shows the preview and writes no file.</td>
+</tr>
+<tr>
+<td><code>opfold bundle enable &lt;id&gt; &lt;kind:resource&gt;</code> and <code>opfold bundle disable &lt;id&gt; &lt;kind:resource&gt;</code></td>
+<td>Turns one resource on or off. Turn on a resource with code only with <code>--confirm-code yes</code>.</td>
+</tr>
+<tr>
+<td><code>opfold bundle update &lt;id&gt; [--dry-run yes]</code></td>
+<td>Shows the changes of an update, or applies them.</td>
+</tr>
+<tr>
+<td><code>opfold bundle remove &lt;id&gt;</code></td>
+<td>Removes the unchanged files and restores the settings.</td>
+</tr>
+</tbody></table></div>
+<p>For example, this command shows the preview of the bundle <strong>Learning</strong> from the catalog and writes no file:</p>
+<pre><code class="language-sh">opfold bundle add opfold:learning --dry-run yes
+</code></pre>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Page before and next page">
+          <a class="c-docs-pager__link" href="./vault.html"><span class="c-docs-pager__label">Before</span>The vault</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./chat.html"><span class="c-docs-pager__label">Next</span>Chat</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="On this page">
+          <p class="c-docs-nav__title">On this page</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#where-a-bundle-comes-from">Where a bundle comes from</a></li>
+            <li><a class="c-docs-nav__link" href="#install-a-bundle">Install a bundle</a></li>
+            <li><a class="c-docs-nav__link" href="#update-and-remove-a-bundle">Update and remove a bundle</a></li>
+            <li><a class="c-docs-nav__link" href="#your-bundles-stay-personal">Your bundles stay personal</a></li>
+            <li><a class="c-docs-nav__link" href="#make-a-bundle">Make a bundle</a></li>
+            <li><a class="c-docs-nav__link" href="#the-command-line">The command line</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Fold your work into one place. Unfold your potential.</p>
+        <a class="c-footer__link" href="../privacy.html">Privacy</a>
+        <a class="c-footer__link" href="../impressum.html">Legal notice</a>
+      </div>
+    </footer>
+  </body>
+</html>

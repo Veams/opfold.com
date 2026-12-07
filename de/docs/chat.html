@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chat · Opfold-Dokumentation</title>
+    <meta name="description" content="Chat: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-BDhHKNHB.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-CSN0i60K.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/chat.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./chat.html" aria-current="page">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./chat.html" aria-current="page">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Chat</h1>
+<p>Eine Session ist ein Gespräch mit einem Agenten. Der Agent arbeitet in deinem Vault: Er liest Dateien, ändert Dateien und führt Befehle aus.</p>
+<h2 id="eine-session-starten">Eine Session starten</h2>
+<ol>
+<li>Wähle das <strong>+</strong> neben dem Namen deines Vaults.</li>
+<li>Schreibe deine Nachricht. Drücke dann Enter. Mit Shift und Enter fügst du eine neue Zeile ein.</li>
+</ol>
+<p>Das leere Nachrichtenfeld zeigt in Grau einen vorgeschlagenen nächsten Schritt, zum Beispiel „Plane die Aufgabe …“. Drücke die Tab-Taste, um den Vorschlag zu übernehmen.</p>
+<h3 id="eine-session-aus-der-suche-starten">Eine Session aus der Suche starten</h3>
+<ol>
+<li>Öffne die Suche und wähle <strong>Neue Session</strong>.</li>
+<li>Wähle ein Projekt oder <strong>Diesen Schritt überspringen</strong>.</li>
+<li>Wähle eine Aufgabe oder <strong>Diesen Schritt überspringen</strong>. Ohne Projekt zeigt die Liste die offenen Aufgaben aller Projekte.</li>
+<li>Wenn deine Session-Liste Gruppen hat, wähle eine Gruppe oder <strong>Diesen Schritt überspringen</strong>. Mit der ersten Nachricht kommt die Session in diese Gruppe.</li>
+</ol>
+<p>Eine gewählte Aufgabe oder ein gewähltes Projekt hängt Opfold als Datei an die Nachricht an, genau wie eine Datei, die du mit dem <strong>+</strong> unter dem Nachrichtenfeld anhängst. Die Nachricht beginnt mit dem Namen der Aufgabe oder des Projekts und einem Doppelpunkt, zum Beispiel „task-12 · Login bug: “. Ohne Auswahl startet die Session wie mit dem <strong>+</strong>. Drücke Enter in einem leeren Feld, um einen Schritt zu überspringen.</p>
+<h2 id="den-agenten-waehlen">Den Agenten wählen</h2>
+<p>Die Schaltfläche links unter dem Nachrichtenfeld zeigt den Agenten, das Modell und den Aufwand. Über diese Schaltfläche änderst du die Werte. Eine Session behält ihren Agenten.</p>
+<p>Im Agentenmenü zeigen die Balken neben <strong>Default</strong> den Aufwand, den die CLI für das gewählte Modell nutzt. Opfold liest diesen Aufwand aus der Claude-CLI und der Codex-CLI, wenn es die Modelle erkennt. Bei einer anderen CLI bleiben die Balken leer.</p>
+<p>Fahre mit dem Zeiger über eine Schaltfläche unter dem Nachrichtenfeld, um ihren Hinweis zu sehen. Der Hinweis nennt die Funktion oder den Wert der Schaltfläche. In einem schmalen Chat-Fenster zeigen die Agenten-Schaltfläche und die Berechtigungs-Schaltfläche nur ihre Symbole, darum nennen ihre Hinweise den Agenten, das Modell, den Aufwand und den Berechtigungsmodus.</p>
+<h3 id="claude-in-chrome">Claude in Chrome</h3>
+<p>Mit Claude in Chrome kann ein Claude-Code-Agent die Seiten in deinem Chrome-Browser lesen und nutzen. Chrome braucht die Claude-Erweiterung.</p>
+<ul>
+<li>Die Einstellung <strong>Chrome standardmäßig nutzen</strong> in <strong>Einstellungen → Agenten</strong> schaltet Chrome für jeden Chat ein oder aus.</li>
+<li>Das Agentenmenü eines Chats hat den Eintrag <strong>Chrome</strong> unter <strong>Browser</strong>. Er schaltet Chrome nur für diesen Chat ein oder aus. Der Chat merkt sich die Wahl, und sie gilt ab dem nächsten Durchgang. Fahre mit dem Zeiger über den Eintrag, um den Zustand zu sehen.</li>
+<li>Wissensfragen und Workflow-Läufe starten ohne Chrome.</li>
+</ul>
+<h2 id="festlegen-was-der-agent-tun-darf">Festlegen, was der Agent tun darf</h2>
+<p>Die Schaltfläche rechts unter dem Nachrichtenfeld legt den Berechtigungsmodus fest.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Modus</th>
+<th>Der Agent</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nur lesen</td>
+<td>Liest Dateien und ändert nichts.</td>
+</tr>
+<tr>
+<td>Manuell</td>
+<td>Fragt vor jeder Änderung und vor jedem Befehl.</td>
+</tr>
+<tr>
+<td>Änderungen annehmen</td>
+<td>Ändert Dateien ohne Rückfrage und fragt vor einem Befehl.</td>
+</tr>
+<tr>
+<td>YOLO</td>
+<td>Führt jede Aktion ohne Rückfrage aus.</td>
+</tr>
+</tbody></table></div>
+<p>Wenn der Agent fragt, erscheint die Frage im Gespräch. Du kannst die Aktion einmal erlauben, für den Durchgang erlauben oder ablehnen.</p>
+<p>In jedem Modus, auch in YOLO, kann Claude dir eine Frage mit Optionen stellen, zum Beispiel welchen von zwei Entwürfen es bauen soll. Die Frage erscheint als Karte im Gespräch, und Claude arbeitet mit deiner Antwort weiter.</p>
+<h2 id="eine-nachricht-senden-waehrend-der-agent-arbeitet">Eine Nachricht senden, während der Agent arbeitet</h2>
+<p>Drücke Enter. Die Nachricht wartet in der Warteschlange über dem Nachrichtenfeld und startet, wenn der Agent seinen Durchgang beendet.</p>
+<p>Eine Nachricht in der Warteschlange hat die Schaltfläche <strong>Direkt einfügen</strong> und eine Schaltfläche zum Entfernen. Wähle <strong>Direkt einfügen</strong>, damit der Agent die Nachricht sofort bekommt, noch während seines Durchgangs. Wenn du den Agenten gestoppt hast, heißt die Schaltfläche <strong>Jetzt senden</strong>.</p>
+<h2 id="eine-nachricht-spaeter-senden">Eine Nachricht später senden</h2>
+<p>Die Uhr neben der Senden-Schaltfläche öffnet <strong>Später senden</strong>. Wähle eine Schnellauswahl, oder gib ein Datum und eine Uhrzeit ein und wähle <strong>Timer setzen</strong>. Zu dieser Zeit geht die Nachricht an die offene Session. Die Nachricht eines neuen Chats startet eine neue Session. Der Bereich „Zeitpläne“ zeigt alle Timer.</p>
+<p>Eine Nachricht, die du nicht gesendet hast, bleibt in ihrer Session erhalten. Wenn du die Session wieder öffnest, zeigt das Nachrichtenfeld den Text und die angehängten Dateien wieder.</p>
+<h2 id="den-agenten-stoppen">Den Agenten stoppen</h2>
+<p>Wähle die Stopp-Schaltfläche neben dem Nachrichtenfeld, oder drücke Escape im Chat. Opfold stoppt den Agenten und alle Prozesse, die der Agent gestartet hat. Die Antwort zeigt „Du hast den Agenten gestoppt.“ Deine nächste Nachricht setzt dieselbe Session fort.</p>
+<p>Mit dem Vim-Modus der Einstellungen wechselt das erste Escape im Nachrichtenfeld in den Normalmodus von vim. Ein zweites Escape stoppt den Agenten. Siehe <a href="./settings.html#vim-modus">Vim-Modus</a>.</p>
+<h2 id="eine-datei-anhaengen">Eine Datei anhängen</h2>
+<ul>
+<li>Das <strong>+</strong> links öffnet ein Menü. <strong>Geöffnete Datei anhängen</strong> hängt die Datei an, die im Dateibereich geöffnet ist. <strong>Datei auswählen …</strong> öffnet den Dateidialog. Du kannst mehrere Dateien auswählen.</li>
+<li>Du kannst auch eine Datei oder ein Bild einfügen oder in den Chat ziehen.</li>
+</ul>
+<h2 id="einen-slash-befehl-verwenden">Einen Slash-Befehl verwenden</h2>
+<p>Tippe <code>/</code> am Anfang des Nachrichtenfelds. Eine Liste über dem Nachrichtenfeld zeigt die Befehle, die zu deinem Text passen. Zum Beispiel zeigt <code>/goa</code> den Befehl <code>/goal</code>.</p>
+<ul>
+<li>Zuerst kommen die Skills des Vaults mit ihren Beschreibungen.</li>
+<li>Danach kommen die anderen Befehle der Agent-CLI, zum Beispiel ihre eingebauten Befehle und die Skills ihrer Plugins.</li>
+</ul>
+<p>Claude Code meldet seine Befehle am Anfang jedes Durchgangs. Opfold speichert für jeden Vault die letzte Liste. So ist die Liste auch nach einem Neustart der App vollständig. Für einen anderen Agenten zeigt die Liste nur die Skills des Vaults.</p>
+<p>Wähle einen Befehl mit den Pfeiltasten. Drücke Tab oder Enter, um den Befehl in das Nachrichtenfeld zu schreiben. Wenn die Nachricht den vollständigen Befehl enthält, sendet Enter die Nachricht. Drücke Escape, um die Liste zu schließen.</p>
+<h2 id="mit-einem-skill-an-einer-aufgabe-arbeiten">Mit einem Skill an einer Aufgabe arbeiten</h2>
+<p>Ein Skill mit einem Vertrag <code>opfold.yaml</code> arbeitet in Schritten an einer Aufgabe. Der Chat zeichnet diese Schritte in der Datei <code>timeline.json</code> der Aufgabe auf, genau wie ein Workflow-Lauf. Siehe <a href="./skills.html">Skills</a>.</p>
+<p><strong>Der Schrittkontext.</strong> Die erste Nachricht mit einer Aufgabe bekommt den Schrittkontext: die Pfade, den Status und die Prüfungen der Aufgabe. Eine Nachricht enthält eine Aufgabe, wenn du die Aufgabendatei anhängst, die Chat-Schaltfläche einer Karte nutzt oder einen Spalten-Prompt, den Vorschlag oder die Suche mit einer Aufgabe nutzt. Eine Nachricht, die mit dem Slash-Befehl eines solchen Skills beginnt, bekommt auch den Schrittkontext dieses Skills, zum Beispiel <code>/code-review [[task-012]]</code>. Der Schrittkontext geht mit der Nachricht an den Agenten. Die Session zeigt nur deine Nachricht.</p>
+<p><strong>Eine Prüfung vor dem Senden.</strong> Wenn die Nachricht mit einem solchen Skill beginnt und eine Prüfung des Skills fehlschlägt, geht die Nachricht nicht an den Agenten. Ein Hinweis über dem Nachrichtenfeld nennt jede fehlgeschlagene Prüfung:</p>
+<ul>
+<li><strong>Trotzdem senden</strong> sendet die Nachricht. Der Agent erfährt, dass eine Prüfung fehlgeschlagen ist und dass du trotzdem weitermachst.</li>
+<li>Mit <strong>Abbrechen</strong> bleibt die Nachricht im Feld.</li>
+</ul>
+<p><strong>Der Start und das Ende eines Schritts.</strong> Der Slash-Befehl startet den Schritt. Wenn Claude einen solchen Skill selbst lädt, startet der Schritt auch. Bei einem anderen Agenten startet nur der Slash-Befehl einen Schritt. Ein Skill kann dir über mehrere Durchgänge Fragen stellen, deshalb endet der Schritt nicht mit dem Ende eines Durchgangs. Der Agent schreibt eine kleine Ergebnisdatei, wenn die Arbeit des Skills fertig ist, und der Chat beendet dann den Schritt. Ohne diese Datei bleibt der Schritt offen.</p>
+<p><strong>Ein offener Schritt.</strong> Über dem Nachrichtenfeld zeigt die Session jeden offenen Schritt mit <strong>Als erledigt markieren</strong> und <strong>Als fehlgeschlagen markieren</strong>. Die Karte der Aufgabe zeigt dieselben Schaltflächen. Wenn du den Agenten stoppst, bleibt der Schritt offen, und deine nächste Nachricht setzt ihn fort. <strong>Mit Zusammenfassung fortsetzen</strong> und das automatische Fortsetzen übergeben die offenen Schritte an die neue Session.</p>
+<h2 id="die-fragen-des-agenten-beantworten">Die Fragen des Agenten beantworten</h2>
+<p>Ein Agent kann dir Fragen mit Antworten zur Auswahl stellen. Die Fragen erscheinen dann anstelle des Nachrichtenfelds, und der Agent wartet auf deine Antwort.</p>
+<ul>
+<li>Jede Frage hat einen Tab. Ein Häkchen markiert eine beantwortete Frage.</li>
+<li>Wähle eine Antwort. Bei einer Frage mit nur einer Antwort öffnet sich dann der nächste Tab. Bei einer Frage mit eckigen Markierungen kannst du mehr als eine Antwort wählen.</li>
+<li>Tippe deine eigene Antwort in die letzte Zeile.</li>
+<li>Der Tab <strong>Absenden</strong> zeigt deine Antworten. Wähle <strong>Antworten absenden</strong>, um sie an den Agenten zu senden.</li>
+</ul>
+<p>Wechsle mit den Pfeiltasten zwischen den Antworten und den Tabs. Drücke Enter, um eine Antwort zu wählen. Drücke Escape oder wähle <strong>Abbrechen</strong>, um die Fragen zu überspringen.</p>
+<h2 id="dateien-einer-session">Dateien einer Session</h2>
+<p>Die Zeile oben in einer Session zeigt ihre Dateien. Die Zeile bleibt sichtbar, während du scrollst.</p>
+<ul>
+<li><strong>Quellen:</strong> die Dateien, die du dem Agenten gegeben hast. Eine angehängte Datei, eine hineingezogene Datei und eine Aufgabendatei sind Quellen.</li>
+<li><strong>Artefakte:</strong> die Dateien, die der Agent in der Session erstellt hat. Artefakte erscheinen in der Akzentfarbe.</li>
+</ul>
+<p>Klicke auf eine Datei, um sie im Dateibereich zu öffnen. Die Zeile zeigt nur Dateien aus dem Vault.</p>
+<h2 id="sehen-was-der-agent-tut">Sehen, was der Agent tut</h2>
+<p>Während der Agent arbeitet, zeigt eine Zeile unter der Antwort, woran er gerade arbeitet:</p>
+<ul>
+<li>den letzten Gedanken des Agenten, wenn der Agent den Text seiner Gedanken sendet,</li>
+<li>den aktuellen Tool-Aufruf, zum Beispiel „Liest app.ts …“ oder „Führt npm test aus …“,</li>
+<li>den aktiven Schritt der Aufgabenliste des Agenten, zum Beispiel „Führt die Tests aus …“.</li>
+</ul>
+<p>Wenn der Agent nichts davon sendet, zeigt die Zeile ein verspieltes Wort, zum Beispiel „Grübelt …“. Claude sendet seine Gedanken oft ohne Text, deshalb kann die Zeile nicht immer einen Gedanken zeigen.</p>
+<h2 id="die-code-aenderungen-sehen">Die Code-Änderungen sehen</h2>
+<p>Die Schaltfläche <code>&lt;/&gt;</code> im Kopf einer Session zeigt die Code-Änderungen des Agenten. Jede Änderung einer Datei erscheint als Diff mit Code-Farben: Neue Zeilen sind grün, entfernte Zeilen sind rot. Neue Änderungen erscheinen schon, während der Agent arbeitet. Der Kopf einer Änderung zeigt den Pfad der Datei im Vault. Ein Klick auf den Pfad öffnet die Datei. Dieselbe Schaltfläche blendet die Änderungen wieder aus, und die App merkt sich deine Wahl. Codex nennt die geänderten Dateien ohne ihren Inhalt, deshalb zeigt eine Änderung von Codex nur den Pfad.</p>
+<p>Die Schaltfläche zeigt auch die Änderungen älterer Sessions. In einer Markdown-Notiz erscheinen Überschriften, Listen, fetter Text, Links und Code farbig. Normaler Text behält die Textfarbe.</p>
+<h2 id="mit-sessions-arbeiten">Mit Sessions arbeiten</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Aktion</th>
+<th>Vorgehen</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Umbenennen</td>
+<td>Doppelklick auf die Session oder Rechtsklick und <strong>Umbenennen</strong></td>
+</tr>
+<tr>
+<td>Löschen</td>
+<td>Rechtsklick und <strong>Löschen</strong></td>
+</tr>
+<tr>
+<td>Eine zweite Session aus einer Antwort starten</td>
+<td><strong>Ab hier abzweigen</strong> unter der Antwort</td>
+</tr>
+<tr>
+<td>In einer neuen Session fortsetzen</td>
+<td>Rechtsklick und <strong>Mit Zusammenfassung fortsetzen</strong> oder <strong>Mit letzter Antwort fortsetzen</strong></td>
+</tr>
+<tr>
+<td>Alle Sessions ansehen</td>
+<td>Das Uhrsymbol neben dem Namen des Vaults</td>
+</tr>
+</tbody></table></div>
+<p>Die Session-Liste markiert den Status jeder Session:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Markierung</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Punkt in der Akzentfarbe</td>
+<td>Ein Durchgang des Agenten läuft.</td>
+</tr>
+<tr>
+<td>Blauer Punkt und fetter Titel</td>
+<td>Ein Durchgang ist zu Ende, und du hast die Session seitdem nicht geöffnet.</td>
+</tr>
+</tbody></table></div>
+<p>Die Markierung einer ungelesenen Session verschwindet, wenn du die Session öffnest. Ein Durchgang, der endet, während du die Session ansiehst, bekommt keine Markierung.</p>
+<h2 id="gruppen">Gruppen</h2>
+<p>Eine Gruppe ist ein Ordner in der Session-Liste. Sie enthält zusammengehörige Chat-Sessions, zum Beispiel die Teile eines langen Themas.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Aktion</th>
+<th>Vorgehen</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Eine Gruppe erstellen</td>
+<td>Rechtsklick auf eine Session und <strong>In neue Gruppe verschieben</strong>. Die Gruppe bekommt den Titel der Session.</td>
+</tr>
+<tr>
+<td>Eine Session in eine Gruppe verschieben</td>
+<td>Rechtsklick auf die Session und <strong>Verschieben nach</strong> mit dem Namen der Gruppe</td>
+</tr>
+<tr>
+<td>Eine Session aus ihrer Gruppe nehmen</td>
+<td>Rechtsklick auf die Session und <strong>Aus Gruppe entfernen</strong></td>
+</tr>
+<tr>
+<td>Eine Gruppe öffnen oder schließen</td>
+<td>Klick auf die Gruppe</td>
+</tr>
+<tr>
+<td>Eine Gruppe umbenennen</td>
+<td>Doppelklick auf die Gruppe oder Rechtsklick und <strong>Gruppe umbenennen</strong></td>
+</tr>
+<tr>
+<td>Eine Gruppe entfernen</td>
+<td>Rechtsklick und <strong>Gruppe entfernen, Sessions behalten</strong>. Die Sessions bleiben in der Liste.</td>
+</tr>
+<tr>
+<td>Die Sessions einer Gruppe löschen</td>
+<td>Bewege den Zeiger auf die Gruppe und wähle das Papierkorbsymbol links neben der Zahl. Das Rechtsklickmenü hat auch <strong>Sessions löschen …</strong>. Opfold fragt vorher. Die Gruppe bleibt, und ein laufender Durchgang stoppt.</td>
+</tr>
+</tbody></table></div>
+<p>Bei einer geschlossenen Gruppe zeigt die Farbe des Ordnersymbols eine laufende Session an. Enthält die Gruppe eine ungelesene Session, erscheint ihr Titel fett.</p>
+<h2 id="der-kontextring">Der Kontextring</h2>
+<p>Der Ring unter dem Nachrichtenfeld zeigt, wie voll das Kontextfenster der Session ist. Eine neue Session beginnt bei 0 %. Ein volles Kontextfenster lässt dem Agenten wenig Raum für neue Arbeit. Starte deshalb für ein neues Thema eine neue Session.</p>
+<h2 id="eine-volle-session-fortsetzen">Eine volle Session fortsetzen</h2>
+<p>Wenn das Kontextfenster einer Chat-Session zu 80 % voll ist, erscheint ein Hinweis über dem Nachrichtenfeld. Der Hinweis hat zwei Schaltflächen:</p>
+<ul>
+<li><strong>Mit Zusammenfassung fortsetzen</strong>: Der Agent schreibt zuerst eine Zusammenfassung der Arbeit in der früheren Session. Für diese Zusammenfassung braucht der Agent einen weiteren Durchgang. Am Ende des Durchgangs öffnet sich die neue Session. Nach einem fehlgeschlagenen Durchgang oder einem Stopp öffnet sich keine neue Session.</li>
+<li><strong>Mit letzter Antwort fortsetzen</strong>: Die neue Session öffnet sich sofort. Sie bekommt die letzte Antwort der früheren Session.</li>
+</ul>
+<p>Fahre mit dem Zeiger über eine Schaltfläche, um ihren Hinweis zu sehen. Opfold führt dann diese Schritte aus:</p>
+<ol>
+<li>Opfold verschiebt die frühere Session in eine Gruppe. Eine Session ohne Gruppe bekommt eine neue Gruppe mit ihrem Titel.</li>
+<li>Opfold startet eine neue Session in derselben Gruppe, mit demselben Agenten, demselben Modell und demselben Aufwand. Der Titel bekommt eine Teilnummer, zum Beispiel „Login-Fehler · Teil 2“.</li>
+<li>Die erste Nachricht der neuen Session nennt die Datei der früheren Session. Sie enthält die Zusammenfassung oder die letzte Antwort. Der Agent bekommt diese Nachricht zusammen mit deiner ersten Nachricht.</li>
+</ol>
+<p>Die neue Session startet mit einem leeren Kontextfenster.</p>
+<h3 id="automatisch-fortsetzen">Automatisch fortsetzen</h3>
+<p>Die Schleifen-Schaltfläche neben dem Kontextring schaltet die automatische Fortsetzung für den offenen Chat ein. Du kannst sie vor der ersten Nachricht einer langen Aufgabe einschalten. In einem neuen Chat ist die Schaltfläche ausgeschaltet. Eine fortgesetzte Session übernimmt die Wahl der früheren Session.</p>
+<p>Wenn ein Durchgang endet und das Kontextfenster zu 80 % oder mehr voll ist, setzt Opfold die Session mit den Schritten oben fort und öffnet die neue Session. Die automatische Fortsetzung gibt der neuen Session die letzte Antwort, keine Zusammenfassung:</p>
+<ul>
+<li>Nach einem fertigen Durchgang wartet die neue Session auf deine nächste Nachricht.</li>
+<li>Nach einem Durchgang, der mit einem Fehler endete, zum Beispiel bei vollem Kontextfenster, setzt die neue Session die Arbeit sofort fort.</li>
+<li>Nach einem Stopp mit der Stopp-Schaltfläche setzt Opfold die Session nicht fort.</li>
+</ul>
+<h2 id="meldungen">Meldungen</h2>
+<p>Opfold informiert dich, wenn ein Agent seinen Durchgang beendet, während du in einer anderen App arbeitest. Siehe <a href="./inbox-and-notices.html">Eingang und Meldungen</a>.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./bundles.html"><span class="c-docs-pager__label">Zurück</span>Bundles</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./tasks-and-projects.html"><span class="c-docs-pager__label">Weiter</span>Aufgaben und Projekte</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#eine-session-starten">Eine Session starten</a></li>
+            <li><a class="c-docs-nav__link" href="#den-agenten-waehlen">Den Agenten wählen</a></li>
+            <li><a class="c-docs-nav__link" href="#festlegen-was-der-agent-tun-darf">Festlegen, was der Agent tun darf</a></li>
+            <li><a class="c-docs-nav__link" href="#eine-nachricht-senden-waehrend-der-agent-arbeitet">Eine Nachricht senden, während der Agent arbeitet</a></li>
+            <li><a class="c-docs-nav__link" href="#eine-nachricht-spaeter-senden">Eine Nachricht später senden</a></li>
+            <li><a class="c-docs-nav__link" href="#den-agenten-stoppen">Den Agenten stoppen</a></li>
+            <li><a class="c-docs-nav__link" href="#eine-datei-anhaengen">Eine Datei anhängen</a></li>
+            <li><a class="c-docs-nav__link" href="#einen-slash-befehl-verwenden">Einen Slash-Befehl verwenden</a></li>
+            <li><a class="c-docs-nav__link" href="#mit-einem-skill-an-einer-aufgabe-arbeiten">Mit einem Skill an einer Aufgabe arbeiten</a></li>
+            <li><a class="c-docs-nav__link" href="#die-fragen-des-agenten-beantworten">Die Fragen des Agenten beantworten</a></li>
+            <li><a class="c-docs-nav__link" href="#dateien-einer-session">Dateien einer Session</a></li>
+            <li><a class="c-docs-nav__link" href="#sehen-was-der-agent-tut">Sehen, was der Agent tut</a></li>
+            <li><a class="c-docs-nav__link" href="#die-code-aenderungen-sehen">Die Code-Änderungen sehen</a></li>
+            <li><a class="c-docs-nav__link" href="#mit-sessions-arbeiten">Mit Sessions arbeiten</a></li>
+            <li><a class="c-docs-nav__link" href="#gruppen">Gruppen</a></li>
+            <li><a class="c-docs-nav__link" href="#der-kontextring">Der Kontextring</a></li>
+            <li><a class="c-docs-nav__link" href="#eine-volle-session-fortsetzen">Eine volle Session fortsetzen</a></li>
+            <li><a class="c-docs-nav__link" href="#meldungen">Meldungen</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>
