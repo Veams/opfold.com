@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy policy · Opfold</title>
+    <meta name="description" content="Which data Opfold processes: the desktop app, the phone app, the relay, push notifications, the account, the subscription, and the website." />
+    <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="./icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <link rel="alternate" hreflang="de" href="https://opfold.com/de/privacy" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/site-BDhHKNHB.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/site-CSN0i60K.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Go to the content</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container">
+        <a class="c-logo" href="./index.html" aria-label="Opfold, start page">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="./index.html#why">Why Opfold</a>
+          <a class="c-nav__link" href="./index.html#features">Features</a>
+          <a class="c-nav__link c-nav__link--docs" href="./docs/index.html">Documentation</a>
+        </nav>
+        <a class="c-lang-switch" href="./de/privacy.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+        <button class="c-theme-switch" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="./icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="./icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="./index.html#download">Download</a>
+      </div>
+    </header>
+
+    <main class="c-legal r-container" id="main">
+      <article class="c-prose">
+        <h1>Privacy policy</h1>
+        <p>Last change: 5 December 2026</p>
+        <p>
+          This page tells you which personal data Opfold processes, why Opfold processes the data, and how long Opfold keeps it. Opfold
+          is local first. The desktop app keeps your files on your computer. Only the optional connection of the phone away from home
+          sends data to a server.
+        </p>
+
+        <h2 id="controller">1. Controller</h2>
+        <p>
+          Sebastian Paul Fitzner<br />
+          Email: <a href="mailto:privacy@veams.org">privacy@veams.org</a><br />
+          Postal address: see the <a href="./impressum.html">legal notice</a>
+        </p>
+        <p>Send each question about your data and each request about your rights to this address.</p>
+
+        <h2 id="desktop">2. The desktop app</h2>
+        <p>
+          The desktop app runs on your computer. Your vault, your tasks, your sessions, and your settings stay on your computer. The app
+          has no account, no analytics, and no tracking. The app sends no data about your use to us.
+        </p>
+        <p>
+          You can start AI agents from Opfold, for example Claude Code, Codex, or a local model. The agent sends your prompts and the
+          files that it reads to its provider. This happens under your contract with that provider, and the privacy policy of that
+          provider applies. Opfold does not receive this data.
+        </p>
+
+        <h2 id="phone-home">3. The phone app in the home network</h2>
+        <p>
+          In the home network, the phone app connects directly to the desktop app on your computer. The data goes only between your
+          phone and your computer. We receive no data.
+        </p>
+
+        <h2 id="relay">4. The connection away from home (relay)</h2>
+        <p>
+          When you connect your phone for the use away from home, the phone and the computer send their messages through the Opfold
+          relay. Amazon Web Services EMEA SARL operates the servers of the relay for us in Frankfurt am Main, Germany (AWS region
+          eu-central-1).
+        </p>
+        <p>
+          The phone and the computer encrypt each message end to end. Only your phone and your computer have the keys. The relay can
+          not read the content of a message, for example a file, a task, or an answer of an agent.
+        </p>
+        <p>The relay keeps these data:</p>
+        <ul>
+          <li>A random id of each computer and of each phone, and their public keys.</li>
+          <li>The name of a computer that you link to your account, for example "MacBook Pro".</li>
+          <li>The push token of each phone, and the push token of each Live Activity. See <a href="#push">section 5</a>.</li>
+          <li>The open connections. The relay deletes a connection item after 3 hours at the latest.</li>
+          <li>Link codes and one-time values of the sign-in of a device. The relay deletes them after 10 minutes.</li>
+        </ul>
+        <p>
+          The relay writes technical logs with the name of an action, a count, and an error code. The logs contain no content, no ids,
+          no tokens, and no keys. The relay deletes the logs after 14 days. AWS processes your IP address to send the data. The relay
+          does not keep the IP address.
+        </p>
+        <p>
+          Legal basis: Art. 6(1)(b) GDPR, because the relay is a part of the service that you use. For the logs: Art. 6(1)(f) GDPR. Our
+          legitimate interest is the safe and stable operation of the relay.
+        </p>
+
+        <h2 id="push">5. Push notifications and Live Activities</h2>
+        <p>
+          The phone app can show notifications, for example when a decision waits or when an agent ended its turn. Apple delivers the
+          notifications through the Apple Push Notification service (APNs). For this purpose, the relay keeps the push token of your
+          phone and sends each notification to Apple.
+        </p>
+        <p>A notification contains only these data:</p>
+        <ul>
+          <li>A general text, for example "A decision waits". The text never contains content of your vault.</li>
+          <li>The place in the app that the notification opens, with a technical id of a session, a run, or a decision.</li>
+          <li>The id of the computer, so the app opens the correct computer.</li>
+          <li>For a quick answer: the ids of the decision and of its options.</li>
+          <li>For the morning summary and the usage alert: counts and a percent value.</li>
+        </ul>
+        <p>
+          A Live Activity on the lock screen gets only a status, the number of the current step, the count of the steps, and the start
+          time. The title of a Live Activity stays on your phone. The relay deletes the token of a Live Activity after 12 hours at the
+          latest.
+        </p>
+        <p>
+          The phone asks for your consent before the first notification. You can turn off notifications at any time in the settings of
+          iOS, or in the settings of the desktop app. When you remove a phone in the desktop app, the relay deletes the phone and its
+          push token.
+        </p>
+        <p>Legal basis: Art. 6(1)(a) GDPR (your consent) and Art. 6(1)(b) GDPR.</p>
+
+        <h2 id="account">6. The Opfold account</h2>
+        <p>
+          The connection away from home needs an Opfold account. You sign in with Sign in with Apple. The relay keeps these data of the
+          account:
+        </p>
+        <ul>
+          <li>A random account id and the date of the creation.</li>
+          <li>The user id that Apple gives to Opfold. Apple makes this id only for Opfold.</li>
+          <li>A hash of each session token. The phone keeps the token in the Keychain. A session ends after 180 days.</li>
+          <li>The computers of the account, with their names and the date of the link.</li>
+        </ul>
+        <p>The relay does not keep your name or your email address.</p>
+        <p>
+          You can delete the account in the phone app: Settings, Account, Delete account. The relay then deletes the account, its
+          sessions, and the links of its computers at once.
+        </p>
+        <p>Legal basis: Art. 6(1)(b) GDPR.</p>
+
+        <h2 id="subscription">7. The subscription</h2>
+        <p>
+          You buy the subscription in the App Store. Apple processes the payment. We receive no payment data. The phone and Apple give
+          a signed transaction to the relay. The relay keeps the product, the end date, the environment, the status of the renewal,
+          and the transaction id of Apple. Apple also sends notifications about renewals, cancellations, and refunds to the relay.
+        </p>
+        <p>
+          Legal basis: Art. 6(1)(b) GDPR. For the time that tax and commercial law requires, we also keep the data of the transaction
+          (Art. 6(1)(c) GDPR).
+        </p>
+
+        <h2 id="website">8. This website</h2>
+        <p>
+          GitHub, Inc. hosts this website on GitHub Pages. When you open a page, GitHub processes your IP address and the data of the
+          request to deliver the page and to protect the service. This website sets no cookies and uses no analytics. The website keeps
+          your choice of the light or dark theme in the storage of your browser. This value stays in your browser.
+        </p>
+        <p>Legal basis: Art. 6(1)(f) GDPR. Our legitimate interest is the safe delivery of the website.</p>
+
+        <h2 id="recipients">9. Recipients and transfers outside the EU</h2>
+        <ul>
+          <li>Amazon Web Services EMEA SARL, Luxembourg: operation of the relay in Frankfurt am Main.</li>
+          <li>Apple Distribution International Ltd., Ireland, and Apple Inc., USA: Sign in with Apple, push notifications, the App Store.</li>
+          <li>GitHub, Inc., USA: hosting of the website.</li>
+        </ul>
+        <p>
+          A transfer to the USA can happen. Apple, Amazon, and GitHub are certified under the EU-U.S. Data Privacy Framework. The
+          transfer is therefore based on an adequacy decision of the European Commission (Art. 45 GDPR).
+        </p>
+
+        <h2 id="rights">10. Your rights</h2>
+        <p>You have these rights about your personal data:</p>
+        <ul>
+          <li>Access (Art. 15 GDPR)</li>
+          <li>Rectification (Art. 16 GDPR)</li>
+          <li>Erasure (Art. 17 GDPR)</li>
+          <li>Restriction of the processing (Art. 18 GDPR)</li>
+          <li>Data portability (Art. 20 GDPR)</li>
+          <li>Objection to a processing on the basis of Art. 6(1)(f) GDPR (Art. 21 GDPR)</li>
+          <li>Withdrawal of a consent for the future (Art. 7(3) GDPR)</li>
+        </ul>
+        <p>
+          You can also complain to a supervisory authority. The authority for us is the Berlin Commissioner for Data Protection and
+          Freedom of Information (Berliner Beauftragte für Datenschutz und Informationsfreiheit).
+        </p>
+
+        <h2 id="changes">11. Changes</h2>
+        <p>When Opfold changes the processing of data, we update this page. The date at the top shows the last change.</p>
+      </article>
+    </main>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container">
+        <p class="c-footer__text">Opfold · Fold your work into one place. Unfold your potential.</p>
+        <a class="c-footer__link" href="./docs/index.html">Documentation</a>
+        <a class="c-footer__link" href="./privacy.html">Privacy</a>
+        <a class="c-footer__link" href="./impressum.html">Legal notice</a>
+      </div>
+    </footer>
+  </body>
+</html>

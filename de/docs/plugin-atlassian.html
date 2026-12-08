@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atlassian · Opfold-Dokumentation</title>
+    <meta name="description" content="Atlassian: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-BDhHKNHB.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-CSN0i60K.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/plugin-atlassian.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-atlassian.html" aria-current="page">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-atlassian.html" aria-current="page">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Atlassian</h1>
+<p>Das Plugin verbindet einen Vault mit Jira und Confluence. Es macht den Jira-Schlüssel einer Datei zu einem Link, zeigt deine Atlassian-Seite in der App und synchronisiert ein Ticket oder eine Seite in ein Projekt.</p>
+<p>Ein Agent liest und schreibt die Atlassian-Inhalte mit dem Atlassian-MCP-Server. Das Plugin speichert kein Passwort und kein Token.</p>
+<h2 id="einrichten">Einrichten</h2>
+<ol>
+<li><p>Aktiviere das Plugin. Sein Symbol erscheint dann in der Symbolleiste.</p>
+</li>
+<li><p>Öffne die Plugin-Seite und trage die <strong>URL der Atlassian-Seite</strong> ein, zum Beispiel <code>https://example.atlassian.net</code>. Trage bei <strong>URL des Jira-Boards</strong> die Adresse deines Boards ein, wenn die Ansicht mit dem Board starten soll.</p>
+</li>
+<li><p>Füge den Atlassian-MCP-Server zu deiner Agent-CLI hinzu. Auf der Plugin-Seite findest du einen Befehl für Claude Code und einen für Codex.</p>
+</li>
+<li><p>Melde dich in der Agent-CLI beim MCP-Server an. In Claude Code tippst du <code>/mcp</code>. Für Codex führst du diesen Befehl aus:</p>
+<pre><code class="language-bash">codex mcp login atlassian
+</code></pre>
+</li>
+</ol>
+<p>Beim ersten Öffnen fragt die Ansicht nach deiner Atlassian-Anmeldung. Die App bewahrt diese Anmeldung in einem eigenen Speicher auf.</p>
+<h2 id="jira-links">Jira-Links</h2>
+<p>Eine Datei gibt ihr Ticket im Frontmatter an:</p>
+<pre><code class="language-yaml">jira: SHUB-12
+jiraUrl: https://other.atlassian.net/browse/SHUB-12
+</code></pre>
+<ul>
+<li><code>jira</code> ist der Schlüssel des Tickets. Die Aufgabenliste, das Aufgaben-Board und die Eigenschaften einer Notiz zeigen den Schlüssel als Link.</li>
+<li><code>jiraUrl</code> ist optional. Der Wert legt die Adresse des Tickets für diese Datei fest.</li>
+<li>Ohne <code>jiraUrl</code> setzt sich der Link aus der Atlassian-Seite in den Einstellungen und dem Schlüssel zusammen.</li>
+</ul>
+<p>Solange das Plugin aus ist, erscheint der Schlüssel als Text.</p>
+<h2 id="jira-und-confluence-ansehen">Jira und Confluence ansehen</h2>
+<p>Wähle das Plugin-Symbol in der Symbolleiste. Die Ansicht zeigt zuerst dein Jira-Board. Die Leiste über der Seite hat diese Schaltflächen:</p>
+<ul>
+<li><strong>Zurück</strong> und <strong>Seite neu laden</strong>.</li>
+<li><strong>Jira</strong> öffnet das Jira-Board aus den Einstellungen. Ohne Board öffnet die Schaltfläche die Jira-Startseite deiner Atlassian-Seite.</li>
+<li><strong>Atlassian</strong> öffnet die Startseite deiner Atlassian-Seite.</li>
+</ul>
+<p>Ein Link, der in einem Browser ein neues Fenster öffnet, öffnet sich in derselben Ansicht.</p>
+<h2 id="ein-jira-ticket-in-eine-aufgabe-synchronisieren">Ein Jira-Ticket in eine Aufgabe synchronisieren</h2>
+<p>Die Ansicht erkennt das Jira-Ticket der offenen Seite. Die Leiste zeigt dann den Schlüssel des Tickets, und die Schaltfläche ändert sich:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Die Leiste zeigt</th>
+<th>Die Schaltfläche</th>
+<th>Ergebnis</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Den Schlüssel und eine Aufgabe</td>
+<td><strong>In die Aufgabe synchronisieren</strong></td>
+<td>Eine Aufgabe hat diesen Schlüssel in <code>jira</code>. Der Agent schreibt das Ziel dieser Aufgabe anhand des Tickets. Die Schaltfläche nutzt das Projekt nicht.</td>
+</tr>
+<tr>
+<td>Nur den Schlüssel</td>
+<td><strong>Als Aufgabe in <em>Projekt</em> speichern</strong></td>
+<td>Keine Aufgabe hat diesen Schlüssel. Das Aufgabenformular öffnet sich mit dem Schlüssel, dem Titel und dem Projekt aus dem Feld <strong>Projekt</strong>. Lege den Branch, den Worktree und die Personas fest. Erstelle dann die Aufgabe. Danach schreibt der Agent ihr Ziel anhand des Tickets.</td>
+</tr>
+</tbody></table></div>
+<p>Wenn du das Aufgabenformular ohne Aufgabe schließt, erstellt das Plugin nichts, und die Ansicht zeigt wieder die Seite. Um den Branch, den Worktree oder die Personas einer Aufgabe später zu ändern, öffne die Aufgabe und wähle <strong>Ändern</strong> in ihrem Kopfbereich.</p>
+<p>Wähle die Aufgabe in der Leiste, um ihre Datei zu öffnen.</p>
+<p>Nach dem Klick auf die Schaltfläche öffnet sich eine Chat-Session mit dem Prompt für den Agenten. Sende den Prompt. Der Agent liest das Ticket mit dem MCP-Server. Er schreibt die Abschnitte <code>Goal</code> und <code>Acceptance Criteria</code> der Aufgabe. Wenn einer dieser Abschnitte deinen eigenen Text enthält, nennt der Agent zuerst jeden Unterschied.</p>
+<p>Die Ansicht erkennt ein Ticket auf seiner eigenen Seite und auf einem Board mit einem offenen Ticket.</p>
+<p>Eine Synchronisierung ändert nichts in Jira oder Confluence. Der Agent liest das Ticket oder die Seite nur.</p>
+<h2 id="eine-seite-in-ein-projekt-synchronisieren">Eine Seite in ein Projekt synchronisieren</h2>
+<p>Für eine Seite ohne Ticket, zum Beispiel eine Confluence-Seite:</p>
+<ol>
+<li>Öffne die Seite in der Ansicht.</li>
+<li>Wähle das Projekt im Feld <strong>Projekt</strong> der Leiste.</li>
+<li>Wähle <strong>Als Datei in <em>Projekt</em> speichern</strong>.</li>
+</ol>
+<p>Das Plugin erstellt zuerst die Datei im Sync-Ordner des Projekts. Dann öffnet sich eine Chat-Session mit dem Prompt für den Agenten. Sende den Prompt. Der Agent liest den Inhalt mit dem MCP-Server und schreibt ihn in die Datei.</p>
+<ul>
+<li>Die Datei hat den Titel der Seite als Namen.</li>
+<li>Die Datei ist eine Kopie. Eine Synchronisierung ersetzt ihren Text. Schreibe deshalb keine eigenen Notizen hinein.</li>
+</ul>
+<p>Du kannst jede Synchronisierung auch ohne die Ansicht starten: Gehe auf der Plugin-Seite zu <strong>Von Atlassian synchronisieren</strong> oder zu <strong>Ein Jira-Ticket in eine Aufgabe synchronisieren</strong>.</p>
+<h2 id="ein-ticket-oder-eine-seite-aus-einer-vorlage-erstellen">Ein Ticket oder eine Seite aus einer Vorlage erstellen</h2>
+<p>Die Ansicht hat die Schaltflächen <strong>Neues Ticket</strong> und <strong>Neue Seite</strong>.</p>
+<ol>
+<li>Wähle <strong>Neues Ticket</strong> für ein Jira-Ticket oder <strong>Neue Seite</strong> für eine Confluence-Seite.</li>
+<li>Wähle die Vorlage. Die Liste zeigt jeden Typ aus dem Vorlagenordner. <strong>Datei auswählen…</strong> öffnet den Dateidialog des Systems für eine Vorlage an einem anderen Ort im Vault.</li>
+<li>Wähle das Projekt und schreibe den Titel.</li>
+<li>Optional: Schreibe eine Anfrage. Der Agent schreibt den Entwurf dann auf Grundlage dieses Texts.</li>
+<li>Wähle <strong>Entwurf erstellen</strong>.</li>
+</ol>
+<p>Das Plugin erstellt den Entwurf aus der Vorlage und öffnet ihn im Dateibereich. Eine Chat-Session öffnet sich mit dem Prompt. Sende den Prompt, wenn der Entwurf fertig ist.</p>
+<p>Der Agent zeigt dir die Werte, die er sendet, und wartet auf deine Bestätigung. Nach dem Erstellen schreibt er <code>jira</code> und <code>jiraUrl</code> in das Frontmatter des Entwurfs. Bei einer Seite schreibt er <code>url</code>.</p>
+<p>Der Entwurf eines Tickets liegt in <code>outputs/jira-drafts</code> des Projekts, und der Entwurf einer Seite liegt in <code>outputs/confluence-drafts</code>.</p>
+<h2 id="ein-ticket-aus-einem-vorschlag-im-chat-erstellen">Ein Ticket aus einem Vorschlag im Chat erstellen</h2>
+<p>Wenn eine Antwort des Agenten ein neues Ticket vorschlägt, bekommt die Antwort eine Schaltfläche <strong>Jira-Ticket: …</strong> mit dem Titel des Vorschlags. Bei einer Liste nach einer Zeile wie „Folge-Tickets:“ bekommt jeder Eintrag eine Schaltfläche. Eine Antwort bekommt höchstens drei Schaltflächen.</p>
+<ol>
+<li>Wähle die Schaltfläche. Der Dialog <strong>Jira-Ticket erstellen</strong> öffnet sich mit dem Titel und der Anfrage des Vorschlags.</li>
+<li>Wähle die Vorlage und prüfe das Projekt. Der Dialog wählt das Projekt vor, das in der Chat-Session genannt ist.</li>
+<li>Wähle <strong>Entwurf erstellen</strong>.</li>
+</ol>
+<p>Die neue Chat-Session öffnet sich in der Gruppe <strong>Atlassian</strong>. Ihr Prompt enthält einen Abschnitt mit den Fakten aus der früheren Session: deine erste Anfrage, die Jira-Schlüssel, die in der Session vorkommen, die Antwort mit dem Vorschlag und die Datei mit allen Nachrichten der Session. Prüfe den Prompt und sende ihn dann.</p>
+<p>Die App findet einen Vorschlag mit einer Textsuche, deshalb verbrauchen die Schaltflächen keine Tokens. Der Prompt der neuen Session verbraucht Tokens, wenn du ihn sendest. Die Einstellung <strong>Jira-Schaltflächen im Chat</strong> schaltet die Schaltflächen aus.</p>
+<h2 id="vorlagen">Vorlagen</h2>
+<p>Eine Vorlage ist eine Markdown-Datei. Der Name der Datei ist der Typ, zum Beispiel <code>Bug.md</code>, <code>Story.md</code>, <code>Epic.md</code> oder <code>Employee Goal.md</code>. Du legst die Typen fest: Jede Datei ist ein Typ.</p>
+<p>Der Vorlagenordner hat einen Ordner für jede Art:</p>
+<pre><code class="language-text">08 Templates/atlassian/
+  jira/
+    Bug.md
+    Story.md
+  confluence/
+    Meeting Notes.md
+</code></pre>
+<p>Das Frontmatter einer Vorlage enthält die Werte, die der Agent für das Erstellen nutzt:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Art</th>
+<th>Wert</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Jira-Ticket</td>
+<td><code>issueType</code></td>
+<td>Der Ticket-Typ in Jira, zum Beispiel <code>Bug</code></td>
+</tr>
+<tr>
+<td>Jira-Ticket</td>
+<td><code>jiraProject</code></td>
+<td>Der Schlüssel des Jira-Projekts, zum Beispiel <code>SHUB</code></td>
+</tr>
+<tr>
+<td>Jira-Ticket</td>
+<td><code>labels</code></td>
+<td>Die Labels des Tickets</td>
+</tr>
+<tr>
+<td>Confluence-Seite</td>
+<td><code>space</code></td>
+<td>Der Schlüssel des Bereichs</td>
+</tr>
+<tr>
+<td>Confluence-Seite</td>
+<td><code>parent</code></td>
+<td>Der Titel oder die Adresse der übergeordneten Seite</td>
+</tr>
+</tbody></table></div>
+<p>Der Agent fragt dich nach einem Wert, den der Entwurf nicht hat. Der Text <code>{{input.title}}</code> in einer Vorlage wird zum Titel des Entwurfs.</p>
+<p>Um eine Vorlage zu speichern, wähle <strong>Vorlage speichern</strong> in der Ansicht:</p>
+<ol>
+<li>Wähle die Art und schreibe den Typ.</li>
+<li>Wähle den Text der Vorlage: die geöffnete Datei im Dateibereich oder die Basisvorlage.</li>
+<li>Wähle <strong>Speicherort auswählen…</strong>. Der Speichern-Dialog des Systems öffnet sich im Vorlagenordner. Du kannst einen anderen Ort im Vault wählen.</li>
+</ol>
+<p>Eine Vorlage an einem anderen Ort steht nicht in der Liste der Typen. Wähle sie mit <strong>Datei auswählen…</strong>.</p>
+<h2 id="das-jira-ticket-mit-dem-aufgaben-board-verschieben">Das Jira-Ticket mit dem Aufgaben-Board verschieben</h2>
+<p>Für eine Spalte im Aufgaben-Board kannst du einen Jira-Status festlegen. Wenn du eine Aufgabe in dieser Spalte ablegst, verschiebt das Plugin das Jira-Ticket der Aufgabe.</p>
+<ol>
+<li>Öffne <strong>Aufgaben</strong>, wähle <strong>Board</strong> und wähle <strong>Spalten des Boards</strong>.</li>
+<li>Trage den Status in das Feld <strong>Jira-Status</strong> einer Spalte ein, zum Beispiel <code>In Review</code>. Nutze den Namen des Status in deinem Jira-Workflow.</li>
+<li>Wähle <strong>Spalten speichern</strong>.</li>
+</ol>
+<p>Wenn du eine Aufgabe mit <code>jira</code> im Frontmatter in der Spalte ablegst, fragt Opfold dich, ob es das Jira-Ticket in diesen Status verschieben soll.</p>
+<ul>
+<li><strong>Ticket verschieben:</strong> Eine Session verschiebt das Ticket im Hintergrund. Du bleibst auf dem Board, und ein Hinweis auf dem Board zeigt die Session.</li>
+<li><strong>Jetzt nicht:</strong> Das Ticket bleibt, wie es ist.</li>
+</ul>
+<p>Nach deiner Antwort führt die Spalte ihre eigene Aktion aus: Sie öffnet zum Beispiel ihre Session oder startet ihren Workflow.</p>
+<p>Die Hintergrund-Session nutzt den Agenten, das Modell und den Berechtigungsmodus des Chats. Wenn der Agent nach einer Berechtigung fragt, wartet die Frage in dieser Session.</p>
+<p>Der Agent liest zuerst die möglichen Übergänge des Tickets. Wenn kein Übergang zu dem Status führt, ändert der Agent nichts und nennt die möglichen Status.</p>
+<p>Die Synchronisierung läuft nur in eine Richtung: vom Aufgaben-Board nach Jira. Eine Änderung in Jira verschiebt keine Karte. Ein Status, den ein Workflow ohne Ablegen setzt, verschiebt das Ticket nicht.</p>
+<h3 id="die-sync-schaltflaeche-auf-einer-karte">Die Sync-Schaltfläche auf einer Karte</h3>
+<p>Eine Karte in einer Spalte mit Jira-Status hat eine Sync-Schaltfläche, wenn ihre Aufgabe <code>jira</code> im Frontmatter hat. Die Schaltfläche macht dasselbe wie das Ablegen der Karte in ihrer Spalte: Eine Session verschiebt das Jira-Ticket im Hintergrund in den Jira-Status der Spalte. Die Schaltfläche fragt nicht vorher, und sie startet nicht den Auslöser der Spalte. Nutze die Schaltfläche, wenn ein Workflow die Karte verschoben hat oder wenn sich das Ticket in Jira geändert hat.</p>
+<p>Der Tooltip der Schaltfläche zeigt den Status. Nach einem Klick zeigt der Tooltip für einige Sekunden die neue Session. Die Einstellung <strong>Jira-Sync-Schaltflächen im Aufgaben-Board</strong> schaltet die Schaltflächen aus.</p>
+<h2 id="die-session-gruppe">Die Session-Gruppe</h2>
+<p>Jede Chat-Session, die das Plugin startet, kommt in der Session-Liste in die Gruppe <strong>Atlassian</strong>. Das Plugin erstellt die Gruppe mit seiner ersten Session. Die Session einer Spalte mit eigenem Prompt ist keine Session des Plugins und bleibt deshalb außerhalb der Gruppe.</p>
+<h2 id="einen-entwurf-nach-atlassian-schreiben">Einen Entwurf nach Atlassian schreiben</h2>
+<p>Gehe auf der Plugin-Seite zu <strong>Einen Entwurf nach Atlassian schreiben</strong> und gib die Datei des Entwurfs an. Eine Chat-Session öffnet sich. Der Agent zeigt zuerst das Ziel und die Felder, und er schreibt erst nach deiner Bestätigung.</p>
+<ul>
+<li>Ein Entwurf mit <code>jira</code> oder <code>jiraUrl</code> im Frontmatter aktualisiert dieses Ticket.</li>
+<li>Ein Entwurf mit <code>url</code> einer Confluence-Seite aktualisiert diese Seite.</li>
+<li>Jeder andere Entwurf erstellt ein neues Ticket oder eine neue Seite. Der Agent schreibt dann den Schlüssel und die Adresse in das Frontmatter des Entwurfs.</li>
+</ul>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Einstellung</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>URL der Atlassian-Seite</td>
+<td>Die Adresse deiner Atlassian-Seite. Die Schaltfläche <strong>Atlassian</strong> öffnet sie, und ein Jira-Schlüssel verlinkt dorthin.</td>
+</tr>
+<tr>
+<td>URL des Jira-Boards</td>
+<td>Optional. Mit dieser Adresse startet die Ansicht, und die Schaltfläche <strong>Jira</strong> öffnet sie.</td>
+</tr>
+<tr>
+<td>Sync-Ordner</td>
+<td>Der Vault-Ordner für die synchronisierten Inhalte. Der Standard ist <code>inputs/atlassian</code> im Ordner des Projekts.</td>
+</tr>
+<tr>
+<td>Vorlagenordner</td>
+<td>Der Vault-Ordner mit den Vorlagen. Ohne Wert ist es der Ordner <code>atlassian</code> im Vorlagenordner des Vaults.</td>
+</tr>
+<tr>
+<td>Entwurfsordner</td>
+<td>Der Vault-Ordner für die Entwürfe eines neuen Tickets und einer neuen Seite. Der Standard ist <code>outputs</code> im Ordner des Projekts.</td>
+</tr>
+<tr>
+<td>Name des MCP-Servers</td>
+<td>Der Name des Atlassian-MCP-Servers in der Agent-CLI. Der Standard ist <code>atlassian</code>.</td>
+</tr>
+<tr>
+<td>Adresse des MCP-Servers</td>
+<td>Die beiden Befehle fügen diese Adresse zu einer Agent-CLI hinzu.</td>
+</tr>
+</tbody></table></div>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./plugin-pr-reviews.html"><span class="c-docs-pager__label">Zurück</span>PR-Reviews</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./plugin-git.html"><span class="c-docs-pager__label">Weiter</span>Git</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#einrichten">Einrichten</a></li>
+            <li><a class="c-docs-nav__link" href="#jira-links">Jira-Links</a></li>
+            <li><a class="c-docs-nav__link" href="#jira-und-confluence-ansehen">Jira und Confluence ansehen</a></li>
+            <li><a class="c-docs-nav__link" href="#ein-jira-ticket-in-eine-aufgabe-synchronisieren">Ein Jira-Ticket in eine Aufgabe synchronisieren</a></li>
+            <li><a class="c-docs-nav__link" href="#eine-seite-in-ein-projekt-synchronisieren">Eine Seite in ein Projekt synchronisieren</a></li>
+            <li><a class="c-docs-nav__link" href="#ein-ticket-oder-eine-seite-aus-einer-vorlage-erstellen">Ein Ticket oder eine Seite aus einer Vorlage erstellen</a></li>
+            <li><a class="c-docs-nav__link" href="#ein-ticket-aus-einem-vorschlag-im-chat-erstellen">Ein Ticket aus einem Vorschlag im Chat erstellen</a></li>
+            <li><a class="c-docs-nav__link" href="#vorlagen">Vorlagen</a></li>
+            <li><a class="c-docs-nav__link" href="#das-jira-ticket-mit-dem-aufgaben-board-verschieben">Das Jira-Ticket mit dem Aufgaben-Board verschieben</a></li>
+            <li><a class="c-docs-nav__link" href="#die-session-gruppe">Die Session-Gruppe</a></li>
+            <li><a class="c-docs-nav__link" href="#einen-entwurf-nach-atlassian-schreiben">Einen Entwurf nach Atlassian schreiben</a></li>
+            <li><a class="c-docs-nav__link" href="#einstellungen">Einstellungen</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>
