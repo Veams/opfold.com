@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Workflow file · Opfold documentation</title>
+    <meta name="description" content="Workflow file: documentation of Opfold, the app that folds your work into one place." />
+    <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/site-BDhHKNHB.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-CSN0i60K.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Go to the content</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, start page">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Why Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Tour</a>
+          <a class="c-nav__link" href="../index.html#features">Features</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Documentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../de/docs/workflow-file.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+        <button class="c-theme-switch" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Pages of the documentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./workflow-file.html" aria-current="page">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Documentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./workflow-file.html" aria-current="page">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Workflow file</h1>
+<p>A workflow is a YAML file in the workflows folder of the vault, by default <code>00 Context/workflows</code>. This page lists its keys.</p>
+<h2 id="example">Example</h2>
+<pre><code class="language-yaml">description: &quot;Plan, approve, and implement a task&quot;
+
+agents:
+  claude:
+    command: claude
+    args: [--print, &quot;{{promptFile}}&quot;]
+    models:
+      opus: { args: [--model, opus] }
+
+steps:
+  - id: planning
+    agent: claude
+    model: opus
+    skill: /task-planning/SKILL.md
+  - id: plan-approval
+    gate:
+      title: Is the plan final?
+  - id: implementing
+    agent: claude
+    skillPrompt: Implement the plan.
+
+limits:
+  maxReviewFixCycles: 2
+</code></pre>
+<h2 id="top-level">Top level</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>description</code></td>
+<td>One sentence about the workflow</td>
+</tr>
+<tr>
+<td><code>agents</code></td>
+<td>The agents that the steps can use</td>
+</tr>
+<tr>
+<td><code>steps</code></td>
+<td>The steps in their order</td>
+</tr>
+<tr>
+<td><code>defaults</code></td>
+<td>Values for each step: <code>cwd</code>, <code>timeoutMs</code>, <code>model</code></td>
+</tr>
+<tr>
+<td><code>limits.maxReviewFixCycles</code></td>
+<td>How many times a review step and its fix step can repeat</td>
+</tr>
+<tr>
+<td><code>checks</code></td>
+<td>Commands that run after the steps. Each has an <code>id</code> and a <code>command</code>.</td>
+</tr>
+<tr>
+<td><code>completion.requireOutcome</code></td>
+<td><code>false</code> turns off the result file of the agent. Without this key, an agent must write a result file.</td>
+</tr>
+</tbody></table></div>
+<h2 id="an-agent">An agent</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>command</code></td>
+<td>The program of the agent</td>
+</tr>
+<tr>
+<td><code>args</code></td>
+<td>The arguments. <code>{{promptFile}}</code> is the file with the instruction of the step. <code>{{model}}</code> and <code>{{effort}}</code> are the model and the effort of the step.</td>
+</tr>
+<tr>
+<td><code>models</code></td>
+<td>Named models with their own arguments</td>
+</tr>
+</tbody></table></div>
+<h2 id="an-agent-step">An agent step</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>id</code></td>
+<td>The unique name of the step</td>
+</tr>
+<tr>
+<td><code>agent</code></td>
+<td>An agent of the <code>agents</code> list, <code>llama-cpp</code> for a local model, or <code>litellm</code> for a model of a LiteLLM proxy. See the sections <strong>A local model</strong> and <strong>A model of a LiteLLM proxy</strong> below.</td>
+</tr>
+<tr>
+<td><code>model</code>, <code>effort</code></td>
+<td>The model and the effort of the step</td>
+</tr>
+<tr>
+<td><code>skill</code></td>
+<td>A skill file, relative to the skills folder</td>
+</tr>
+<tr>
+<td><code>skillPrompt</code></td>
+<td>The instruction as text. It wins over <code>skill</code>.</td>
+</tr>
+<tr>
+<td><code>when</code></td>
+<td><code>always</code> or <code>review-has-findings</code></td>
+</tr>
+<tr>
+<td><code>cyclesWith</code></td>
+<td>The review step that this fix step repeats with</td>
+</tr>
+<tr>
+<td><code>on</code></td>
+<td>The branch of the step. See <a href="./gates-and-branches.html">Gates and branches</a>.</td>
+</tr>
+<tr>
+<td><code>hooks.pre</code></td>
+<td>A command before the prompt. Its output goes into the step context of the agent. A failed command stops the step.</td>
+</tr>
+<tr>
+<td><code>hooks.post</code></td>
+<td>A command after the step</td>
+</tr>
+<tr>
+<td><code>workflowStatus.start</code>, <code>workflowStatus.success</code></td>
+<td>The workflow state that the task gets at the start and at the end of the step</td>
+</tr>
+<tr>
+<td><code>taskStatus.start</code>, <code>taskStatus.success</code></td>
+<td>The task state that the task gets at the start and at the end of the step. Only a task step has it.</td>
+</tr>
+<tr>
+<td><code>expects</code></td>
+<td>The files that the step must write beside the task file</td>
+</tr>
+</tbody></table></div>
+<p>The keys <code>workflowStatus</code>, <code>taskStatus</code>, and <code>expects</code> are optional. Without them, the step uses the values of the contract <code>opfold.yaml</code> of its skill. A value in the workflow file wins over the contract, so one skill can be a task step in one workflow and a sub step in another. See <a href="./skills.html">Skills</a>.</p>
+<h2 id="before-the-agent-starts">Before the agent starts</h2>
+<p>For each agent step, Opfold does these things before the agent starts:</p>
+<ol>
+<li>It runs <code>hooks.pre</code>.</li>
+<li>It computes the step context: the task, the project, the personas, and the blocks of the skill contract.</li>
+<li>It checks the preconditions of the contract. A failed check stops the step, and no agent starts. The run shows the reason. <strong>Run again</strong> continues at this step after you fix the cause.</li>
+<li>It writes the start values of the step into the task file and an open entry into <code>timeline.json</code>.</li>
+</ol>
+<p>After the agent, Opfold ends the entry. For a successful step, Opfold writes the success values. For a step that does not succeed, Opfold writes the values from before the step again, so <strong>Run again</strong> passes the checks of the step. No agent writes a status field or a timeline.</p>
+<h2 id="a-gate">A gate</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>gate.title</code></td>
+<td>The question for you</td>
+</tr>
+<tr>
+<td><code>gate.show</code></td>
+<td>Files that you read before the decision</td>
+</tr>
+<tr>
+<td><code>gate.options</code></td>
+<td>Your decisions. Each has <code>id</code>, <code>label</code>, and <code>then</code>.</td>
+</tr>
+</tbody></table></div>
+<p>The value of <code>then</code> is <code>continue</code>, <code>stop</code>, or <code>{ rerun: &lt;step id&gt; }</code>. An option with <code>comment: required</code> needs a comment from you.</p>
+<h2 id="a-workflow-step">A workflow step</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>workflow</code></td>
+<td>The file name of another workflow in the same folder</td>
+</tr>
+<tr>
+<td><code>overrides</code></td>
+<td>Changes for steps of that workflow: <code>agent</code>, <code>model</code>, <code>effort</code>, or <code>skip: true</code></td>
+</tr>
+</tbody></table></div>
+<p>The steps of the other workflow get the id of this step in front, for example <code>planning.review</code>.</p>
+<h2 id="a-local-model">A local model</h2>
+<p>The agent <code>llama-cpp</code> runs a step with a local model of llama.cpp. The workflow file needs no entry for this agent in the <code>agents</code> list. The plugin <strong>Local LLM</strong> must be on.</p>
+<pre><code class="language-yaml">steps:
+  - id: drafting
+    agent: llama-cpp
+    model: Qwen3-8B-Q8_0
+    skill: drafting/SKILL.md
+</code></pre>
+<ul>
+<li>The step needs its own <code>model</code>. The model of <code>defaults</code> names a model of another agent, so it does not apply.</li>
+<li>The Opfold app starts the llama.cpp server and loads the model. Thus a run with a local model must start in the app. A run from a terminal fails with a message.</li>
+<li>The step runs without a person, so the agent can change files and run commands without a question.</li>
+<li>The agent works in the vault folder. Its file tools read and change only the files of the vault.</li>
+<li>The time limit of the step is <code>defaults.timeoutMs</code>. Without it, the limit is 30 minutes.</li>
+<li>An entry <code>llama-cpp</code> in the <code>agents</code> list replaces this agent.</li>
+</ul>
+<h2 id="a-model-of-a-litellm-proxy">A model of a LiteLLM proxy</h2>
+<p>The agent <code>litellm</code> runs a step with a model of a <a href="./plugin-litellm.html">LiteLLM</a> proxy. The workflow file needs no entry for this agent in the <code>agents</code> list. The plugin <strong>LiteLLM</strong> must be on, and <strong>Settings &gt; Providers &gt; LiteLLM</strong> must have the address of the proxy.</p>
+<pre><code class="language-yaml">steps:
+  - id: drafting
+    agent: litellm
+    model: gpt-5
+    skill: drafting/SKILL.md
+</code></pre>
+<ul>
+<li>The step needs its own <code>model</code>. The model of <code>defaults</code> names a model of another agent, so it does not apply.</li>
+<li>The CLI reads the address of the proxy from the vault config and the key from the keychain. Thus a run with LiteLLM can also start from a terminal.</li>
+<li>The step sends the prompt and the files that the agent reads to the proxy.</li>
+<li>The step runs without a person, so the agent can change files and run commands without a question.</li>
+<li>The agent works in the vault folder. Its file tools read and change only the files of the vault.</li>
+<li>The time limit of the step is <code>defaults.timeoutMs</code>. Without it, the limit is 30 minutes.</li>
+<li>An entry <code>litellm</code> in the <code>agents</code> list replaces this agent.</li>
+</ul>
+<h2 id="variables">Variables</h2>
+<p>A text such as <code>${TARGET}</code> in the file is a variable. The run bar asks for its value before a run.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Page before and next page">
+          <a class="c-docs-pager__link" href="./skills.html"><span class="c-docs-pager__label">Before</span>Skills</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./inbox-and-notices.html"><span class="c-docs-pager__label">Next</span>Inbox and notices</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="On this page">
+          <p class="c-docs-nav__title">On this page</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#example">Example</a></li>
+            <li><a class="c-docs-nav__link" href="#top-level">Top level</a></li>
+            <li><a class="c-docs-nav__link" href="#an-agent">An agent</a></li>
+            <li><a class="c-docs-nav__link" href="#an-agent-step">An agent step</a></li>
+            <li><a class="c-docs-nav__link" href="#before-the-agent-starts">Before the agent starts</a></li>
+            <li><a class="c-docs-nav__link" href="#a-gate">A gate</a></li>
+            <li><a class="c-docs-nav__link" href="#a-workflow-step">A workflow step</a></li>
+            <li><a class="c-docs-nav__link" href="#a-local-model">A local model</a></li>
+            <li><a class="c-docs-nav__link" href="#a-model-of-a-litellm-proxy">A model of a LiteLLM proxy</a></li>
+            <li><a class="c-docs-nav__link" href="#variables">Variables</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Fold your work into one place. Unfold your potential.</p>
+        <a class="c-footer__link" href="../privacy.html">Privacy</a>
+        <a class="c-footer__link" href="../impressum.html">Legal notice</a>
+      </div>
+    </footer>
+  </body>
+</html>
