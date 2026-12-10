@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agent-CLIs · Opfold-Dokumentation</title>
+    <meta name="description" content="Agent-CLIs: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-De4BO49l.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-MBnpleba.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/plugin-agent-clis.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-agent-clis.html" aria-current="page">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-agent-clis.html" aria-current="page">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Agent-CLIs</h1>
+<p>Das Plugin fügt die Chat-Agenten <strong>Claude</strong>, <strong>Codex</strong>, <strong>Gemini</strong>, <strong>Grok</strong>, <strong>Kimi</strong>, <strong>OpenCode</strong> und <strong>Rovo Dev</strong> hinzu. Jeder Agent läuft über sein Kommandozeilenwerkzeug auf deinem Computer. Darum nutzt die App die Anmeldung und das Abonnement, die das Werkzeug schon hat.</p>
+<h2 id="was-du-bekommst">Was du bekommst</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Agent</th>
+<th>Werkzeug</th>
+<th>Modelle</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Claude</td>
+<td><code>claude</code> (Claude Code)</td>
+<td>Standard, Sonnet, Opus, Haiku</td>
+</tr>
+<tr>
+<td>Codex</td>
+<td><code>codex</code> (Codex CLI)</td>
+<td>Standard</td>
+</tr>
+<tr>
+<td>Gemini</td>
+<td><code>gemini</code> (Gemini CLI)</td>
+<td>Standard, Auto, Pro, Flash, Flash Lite</td>
+</tr>
+<tr>
+<td>Grok</td>
+<td><code>grok</code> (Grok-CLI von xAI)</td>
+<td>Standard</td>
+</tr>
+<tr>
+<td>Kimi</td>
+<td><code>kimi</code> (Kimi-Code-CLI von Moonshot AI)</td>
+<td>Standard</td>
+</tr>
+<tr>
+<td>OpenCode</td>
+<td><code>opencode</code> (OpenCode-CLI)</td>
+<td>Standard</td>
+</tr>
+<tr>
+<td>Rovo Dev</td>
+<td><code>acli rovodev</code> (Atlassian-CLI)</td>
+<td>Standard</td>
+</tr>
+</tbody></table></div>
+<p>Claude und Codex haben die Aufwandsstufen Low, Medium, High, xHigh und Max. Die Gemini-CLI hat keine Aufwandsstufe.</p>
+<h2 id="so-nutzt-du-das-plugin">So nutzt du das Plugin</h2>
+<ol>
+<li>Öffne eine Chat-Session.</li>
+<li>Wähle den Agenten, das Modell und den Aufwand in der Auswahl unter dem Nachrichtenfeld.</li>
+<li>Wähle den Berechtigungsmodus. Der Modus legt fest, was der Agent ohne Rückfrage bei dir tun darf.</li>
+</ol>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Berechtigungsmodus</th>
+<th>Der Agent</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nur lesen</td>
+<td>Liest nur und ändert nichts.</td>
+</tr>
+<tr>
+<td>Manuell</td>
+<td>Fragt vor jeder Änderung und vor jedem Befehl.</td>
+</tr>
+<tr>
+<td>Änderungen annehmen</td>
+<td>Ändert Dateien und fragt vor jedem Befehl.</td>
+</tr>
+<tr>
+<td>YOLO</td>
+<td>Fragt nichts.</td>
+</tr>
+</tbody></table></div>
+<p>Codex und Gemini können während eines Durchgangs keine Frage stellen. Im Modus „Manuell“ arbeitet Codex in der Sandbox des Arbeitsbereichs, und Gemini nutzt nur die Werkzeuge, die keine Freigabe brauchen.</p>
+<p>Die neueren CLIs haben weitere Grenzen:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Agent</th>
+<th>Berechtigungsmodi</th>
+<th>Grenzen</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Grok</td>
+<td>Manuell, Änderungen annehmen, YOLO</td>
+<td>Kein Nur-lesen-Modus. In „Manuell“ und „Änderungen annehmen“ nutzt Grok nur die Werkzeuge, die keine Freigabe brauchen.</td>
+</tr>
+<tr>
+<td>Kimi</td>
+<td>Nur YOLO</td>
+<td>Kimi führt im Einmal-Modus jedes Werkzeug ohne Rückfrage aus.</td>
+</tr>
+<tr>
+<td>OpenCode</td>
+<td>Jeder Modus</td>
+<td>„Nur lesen“ nutzt den Nur-lesen-Agenten <code>plan</code> von OpenCode. YOLO gibt jedes Werkzeug frei, das keine Regel verbietet.</td>
+</tr>
+<tr>
+<td>Rovo Dev</td>
+<td>Nur YOLO</td>
+<td>Der Chat zeigt nur den Text der Antwort, ohne die Werkzeuge. Jeder Durchgang schickt die früheren Durchgänge noch einmal, weil die CLI keine Session-ID gibt.</td>
+</tr>
+</tbody></table></div>
+<p>Ein Chat-Durchgang mit einem Modus, den der Agent nicht unterstützt, stoppt mit einer Meldung. Eine Wissensfrage nutzt den Modus „Nur lesen“, also können Grok, Kimi und Rovo Dev sie nicht beantworten.</p>
+<p>Dieselbe Auswahl gibt es auf jeder Schrittkarte eines Workflows.</p>
+<p>In einem Team kann jeder dieser Agenten Mitglied sein. Gemini und OpenCode lesen nur, bis das Mitglied Dateizugriff bekommt. Grok, Kimi und Rovo Dev haben keinen Nur-lesen-Modus. Darum gibt der Raum ihrem Mitglied beim Start Dateizugriff. Wenn du diesen Zugriff wegnimmst, stoppt der nächste Durchgang des Mitglieds mit einer Meldung. Nur Claude und Codex bekommen die Team-Werkzeuge, zum Beispiel das Whiteboard. Ein Rovo-Dev-Mitglied startet jeden Durchgang ohne die früheren Durchgänge.</p>
+<h2 id="was-das-plugin-braucht">Was das Plugin braucht</h2>
+<p>Installiere eine der CLIs und melde dich einmal in einem Terminal an: <code>claude</code>, <code>codex</code>, <code>gemini</code>, <code>grok login</code>, <code>kimi login</code>, <code>opencode auth login</code> oder <code>acli rovodev auth login</code>. Rovo Dev braucht eine Site mit Rovo-Dev-Guthaben. Ein Agent, dessen Werkzeug nicht in deinem PATH liegt, erscheint als nicht verfügbar.</p>
+<h2 id="wenn-das-plugin-ausgeschaltet-ist">Wenn das Plugin ausgeschaltet ist</h2>
+<p>Der Chat hat keinen dieser Agenten. Die Agenten des Vaults (<code>.opfold/agents.json</code>) bleiben erhalten.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./plugin-workflow-orchestrator.html"><span class="c-docs-pager__label">Zurück</span>Workflow-Orchestrator</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./plugin-knowledge-search.html"><span class="c-docs-pager__label">Weiter</span>Wissenssuche</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#was-du-bekommst">Was du bekommst</a></li>
+            <li><a class="c-docs-nav__link" href="#so-nutzt-du-das-plugin">So nutzt du das Plugin</a></li>
+            <li><a class="c-docs-nav__link" href="#was-das-plugin-braucht">Was das Plugin braucht</a></li>
+            <li><a class="c-docs-nav__link" href="#wenn-das-plugin-ausgeschaltet-ist">Wenn das Plugin ausgeschaltet ist</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ein Plugin schreiben · Opfold-Dokumentation</title>
+    <meta name="description" content="Ein Plugin schreiben: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-De4BO49l.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-MBnpleba.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/plugin-development.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-development.html" aria-current="page">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-development.html" aria-current="page">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Ein Plugin schreiben</h1>
+<p>Ein Plugin in deinem Vault kann Code ausführen. Es kann einen Dienst haben, der im Hintergrund läuft, eine Ansicht im Hauptbereich oder beides. Ein Plugin ohne Code ändert nur die Einstellungen von Opfold. Diese Seite beschreibt die Dateien eines Plugins mit Code und die Regeln, die Opfold für es anwendet.</p>
+<p>Der Ordner <code>examples/plugins/hello-service</code> im Repository von Opfold enthält ein vollständiges Beispiel.</p>
+<h2 id="der-ordner-eines-plugins">Der Ordner eines Plugins</h2>
+<p>Ein Plugin ist ein Ordner mit der Datei <code>plugin.json</code> in seinem obersten Ordner. Ein Plugin mit Code hat zwei weitere Dateien:</p>
+<pre><code>mein-plugin/
+├── plugin.json
+├── service.js
+└── ui/
+    └── index.html
+</code></pre>
+<p>So sieht die Datei <code>plugin.json</code> des Beispiels aus:</p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;hello-service&quot;,
+  &quot;name&quot;: &quot;Hello Service&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;description&quot;: &quot;An example of a plugin with code.&quot;,
+  &quot;enabledByDefault&quot;: false,
+  &quot;icon&quot;: &quot;bolt&quot;,
+  &quot;service&quot;: &quot;service.js&quot;,
+  &quot;ui&quot;: { &quot;title&quot;: &quot;Hello Service&quot;, &quot;entry&quot;: &quot;ui/index.html&quot; },
+  &quot;permissions&quot;: [&quot;vault.read:01 Inbox&quot;, &quot;events:files:changed&quot;, &quot;notify&quot;],
+  &quot;contributes&quot;: {}
+}
+</code></pre>
+<h3 id="felder-des-manifests">Felder des Manifests</h3>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Feld</th>
+<th>Inhalt</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>service</code></td>
+<td>Die JavaScript-Datei des Dienstes, relativ zum Ordner des Plugins, zum Beispiel <code>service.js</code>.</td>
+</tr>
+<tr>
+<td><code>ui</code></td>
+<td>Die Ansicht: <code>{ &quot;title&quot;: &quot;...&quot;, &quot;entry&quot;: &quot;ui/index.html&quot; }</code>. <code>entry</code> ist eine HTML-Datei, relativ zum Ordner des Plugins.</td>
+</tr>
+<tr>
+<td><code>permissions</code></td>
+<td>Eine Liste von Texten. Die nächste Tabelle zeigt sie.</td>
+</tr>
+<tr>
+<td><code>icon</code></td>
+<td>Optional. Ein Symbol der App. Das Symbol in der Symbolleiste öffnet die Ansicht.</td>
+</tr>
+</tbody></table></div>
+<p>Opfold prüft die Felder, wenn es das Plugin liest und wenn es das Plugin installiert. Opfold schaltet das Plugin aus und zeigt einen Fehler in diesen Fällen:</p>
+<ul>
+<li>Ein Dateipfad ist absolut oder hat einen Teil <code>..</code>.</li>
+<li>Eine Berechtigung ist unbekannt.</li>
+<li>Die <code>id</code> hat andere Zeichen als kleine Buchstaben, Ziffern und Bindestriche.</li>
+</ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Berechtigung</th>
+<th>Wirkung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>vault.read:&lt;Ordner&gt;</code></td>
+<td>Das Plugin liest die Dateien eines Ordners des Vaults, zum Beispiel <code>vault.read:01 Eingang</code>.</td>
+</tr>
+<tr>
+<td><code>vault.write:&lt;Ordner&gt;</code></td>
+<td>Das Plugin liest und schreibt die Dateien eines Ordners des Vaults.</td>
+</tr>
+<tr>
+<td><code>events:&lt;Name&gt;</code></td>
+<td>Das Plugin erhält ein Kernereignis. Die Namen sind <code>files:changed</code>, <code>chat:session-changed</code> und <code>inbox:changed</code>.</td>
+</tr>
+<tr>
+<td><code>notify</code></td>
+<td>Das Plugin zeigt eine Benachrichtigung.</td>
+</tr>
+</tbody></table></div>
+<p>Ein Ordner ist relativ zum Vault. Ein versteckter Ordner, zum Beispiel <code>.opfold</code> oder <code>.git</code>, kann kein erlaubter Ordner sein. Das Ereignis <code>files:changed</code> gibt nur die geänderten Dateien der erlaubten Ordner weiter.</p>
+<h2 id="ein-plugin-installieren-und-testen">Ein Plugin installieren und testen</h2>
+<p>Während du ein Plugin schreibst, installierst du seinen Ordner. Ein Git-Repository brauchst du dafür nicht.</p>
+<ol>
+<li>Führe <code>opfold plugin install &lt;Ordner&gt;</code> aus, oder öffne die Ansicht <strong>Plugins</strong> und wähle <strong>Aus einem Ordner installieren…</strong>.</li>
+<li>Schalte das Plugin ein. Lies vorher die Berechtigungen im Dialog zur Freigabe.</li>
+<li>Ändere die Dateien des Ordners.</li>
+<li>Führe <code>opfold plugin update &lt;id&gt;</code> aus, oder wähle <strong>Aktualisieren</strong> auf der Seite des Plugins, um die Änderungen zu laden.</li>
+<li>Führe <code>opfold plugin remove &lt;id&gt;</code> aus, oder wähle <strong>Entfernen</strong> auf der Seite des Plugins, um die Kopie im Vault zu löschen.</li>
+</ol>
+<p>Die App kopiert den Ordner nach <code>.opfold/plugins</code> des Vaults. Der Quellordner bleibt, wie er ist.</p>
+<h2 id="vertrauen">Vertrauen</h2>
+<p>Der Code eines Plugins läuft nur, wenn jeder Schritt erledigt ist:</p>
+<ol>
+<li>Du schaltest das Plugin ein.</li>
+<li>Du schaltest <strong>Plugins mit Code in diesem Vault erlauben</strong> in der Ansicht <strong>Plugins</strong> ein. Opfold speichert diese Wahl außerhalb des Vaults. Ein neuer Vault oder ein geklonter Vault erlaubt keinen Code.</li>
+<li>Du gibst die Berechtigungen des Plugins frei. Der Dialog zeigt jede Berechtigung. Eine neue Version mit einer zusätzlichen Berechtigung braucht eine neue Freigabe.</li>
+</ol>
+<p>Die Seite des Plugins zeigt den Status des Codes, den letzten Fehler und die Berechtigungen. Du kannst die Freigabe auf dieser Seite widerrufen.</p>
+<h2 id="der-dienst">Der Dienst</h2>
+<p>Opfold startet den Dienst in einem eigenen Node-Prozess. Der Prozess hat diese Grenzen:</p>
+<ul>
+<li>Er liest den Ordner des Plugins, seinen Datenordner und die Ordner seiner Berechtigungen <code>vault.read</code> und <code>vault.write</code>.</li>
+<li>Er schreibt in seinen Datenordner, <code>&lt;vault&gt;/.opfold/plugin-data/&lt;id&gt;/</code>, und in die Ordner seiner Berechtigungen <code>vault.write</code>.</li>
+<li>Er kann keinen Kindprozess und keinen Worker starten, und er kann kein natives Addon laden.</li>
+<li>Seine Umgebung enthält <code>OPFOLD_PLUGIN_ID</code>, <code>OPFOLD_PLUGIN_DATA</code> und <code>ELECTRON_RUN_AS_NODE</code>. Er erhält keine Tokens der App.</li>
+</ul>
+<p>Wenn der Dienst mit einem Fehler stoppt, startet Opfold ihn nach 2 Sekunden neu. Nach dem zweiten Fehler wartet Opfold 5 Sekunden. Nach drei Fehlern in Folge stoppt Opfold den Dienst und zeigt das Ende seiner Fehlerausgabe auf der Seite des Plugins. Ein Dienst, der mit dem Exit-Code 0 endet, bleibt gestoppt.</p>
+<p>Der Dienst und die App tauschen Nachrichten über den IPC-Kanal von Node aus. Nutze <code>process.send</code> und <code>process.on(&#39;message&#39;)</code>:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Richtung</th>
+<th>Nachricht</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Dienst zur App</td>
+<td><code>{ type: &#39;call&#39;, id, method, params }</code></td>
+</tr>
+<tr>
+<td>App zum Dienst</td>
+<td><code>{ type: &#39;result&#39;, id, result }</code> oder <code>{ type: &#39;error&#39;, id, message }</code></td>
+</tr>
+<tr>
+<td>App zum Dienst</td>
+<td><code>{ type: &#39;event&#39;, name, payload }</code> für jedes Ereignis seiner Berechtigungen</td>
+</tr>
+<tr>
+<td>App zum Dienst</td>
+<td><code>{ type: &#39;ui-message&#39;, payload }</code> aus der Ansicht</td>
+</tr>
+</tbody></table></div>
+<h3 id="die-host-api">Die Host-API</h3>
+<p>Der Dienst ruft die Host-API mit einer Nachricht <code>call</code> auf. Jede Methode prüft die Berechtigungen des Plugins.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Methode</th>
+<th>Parameter</th>
+<th>Ergebnis</th>
+<th>Berechtigung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>vault.read</code></td>
+<td><code>{ path }</code></td>
+<td>Der Text der Datei.</td>
+<td><code>vault.read</code> oder <code>vault.write</code> für den Ordner</td>
+</tr>
+<tr>
+<td><code>vault.write</code></td>
+<td><code>{ path, text }</code></td>
+<td><code>null</code></td>
+<td><code>vault.write</code> für den Ordner</td>
+</tr>
+<tr>
+<td><code>vault.list</code></td>
+<td><code>{ folder }</code></td>
+<td>Eine Liste aus <code>{ name, path, isDirectory }</code></td>
+<td><code>vault.read</code> oder <code>vault.write</code> für den Ordner</td>
+</tr>
+<tr>
+<td><code>settings.get</code></td>
+<td>keine</td>
+<td>Die Einstellungen des Plugins</td>
+<td>keine</td>
+</tr>
+<tr>
+<td><code>notify</code></td>
+<td><code>{ title, body }</code></td>
+<td><code>null</code></td>
+<td><code>notify</code></td>
+</tr>
+<tr>
+<td><code>log</code></td>
+<td><code>{ text }</code></td>
+<td><code>null</code>. Die Ausgabe der App zeigt den Text.</td>
+<td>keine</td>
+</tr>
+<tr>
+<td><code>ui.post</code></td>
+<td>Die Nachricht</td>
+<td><code>null</code>. Die Ansicht erhält die Nachricht. Nur der Dienst kann sie aufrufen.</td>
+<td>keine</td>
+</tr>
+<tr>
+<td><code>service.post</code></td>
+<td>Die Nachricht</td>
+<td><code>null</code>. Der Dienst erhält die Nachricht. Nur die Ansicht kann sie aufrufen.</td>
+<td>keine</td>
+</tr>
+</tbody></table></div>
+<p>Ein Pfad ist relativ zum Vault. Opfold prüft den echten Pfad jeder Datei. Ein symbolischer Link kann also nicht auf einen Ort außerhalb eines erlaubten Ordners zeigen.</p>
+<h2 id="die-ansicht">Die Ansicht</h2>
+<p>Die Ansicht läuft in einem abgeschotteten Rahmen. Der Rahmen hat keinen Zugriff auf das Preload-Skript der App. Er kann keine Datei laden und keinen Server erreichen. Opfold fügt der Ansicht das Objekt <code>window.opfold</code> hinzu:</p>
+<ul>
+<li><code>opfold.call(method, params)</code> ruft eine Methode der Host-API auf. Es gibt ein Promise zurück.</li>
+<li><code>opfold.onMessage(callback)</code> erhält jede Nachricht des Dienstes.</li>
+<li><code>opfold.onEvent(callback)</code> erhält jedes Ereignis der Berechtigungen des Plugins mit seinem Namen und seinem Inhalt.</li>
+</ul>
+<p>Das Attribut <code>data-theme</code> des Dokuments ist <code>light</code> oder <code>dark</code>. Es zeigt das Design der App.</p>
+<h2 id="grenzen">Grenzen</h2>
+<ul>
+<li><strong>Das Netzwerk ist nicht begrenzt.</strong> Der Code eines Plugins kann die Daten, die er lesen kann, an jeden Server senden. Der Dialog zur Freigabe sagt das.</li>
+<li><strong>Dienste und Dateizugriff funktionieren unter macOS und Windows.</strong> Unter macOS nutzt Opfold die Sandbox von macOS, <code>/usr/bin/sandbox-exec</code>. Unter Windows nutzt Opfold eine AppContainer-Sandbox. Unter Linux startet Opfold keinen Dienst, und die Host-API gibt keinen Dateizugriff.</li>
+<li><strong>Die Sandbox prüft den Dateizugriff unter den Berechtigungen von Node.</strong> Ein symbolischer Link kann keinen Zugriff außerhalb der erlaubten Ordner gewähren.</li>
+<li><strong>Opfold lehnt einen Ordner des Plugins, einen Datenordner oder einen erlaubten Ordner ab, dessen symbolische Links seinen Platz im Vault ändern.</strong></li>
+</ul>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./plugins.html"><span class="c-docs-pager__label">Zurück</span>Plugins</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./plugin-workflow-orchestrator.html"><span class="c-docs-pager__label">Weiter</span>Workflow-Orchestrator</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#der-ordner-eines-plugins">Der Ordner eines Plugins</a></li>
+            <li><a class="c-docs-nav__link" href="#berechtigungen">Berechtigungen</a></li>
+            <li><a class="c-docs-nav__link" href="#ein-plugin-installieren-und-testen">Ein Plugin installieren und testen</a></li>
+            <li><a class="c-docs-nav__link" href="#vertrauen">Vertrauen</a></li>
+            <li><a class="c-docs-nav__link" href="#der-dienst">Der Dienst</a></li>
+            <li><a class="c-docs-nav__link" href="#die-ansicht">Die Ansicht</a></li>
+            <li><a class="c-docs-nav__link" href="#grenzen">Grenzen</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>
