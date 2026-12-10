@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Teams · Opfold-Dokumentation</title>
+    <meta name="description" content="Teams: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-De4BO49l.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-MBnpleba.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/teams.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./teams.html" aria-current="page">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./teams.html" aria-current="page">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Teams</h1>
+<p>Ein Team ist eine Gruppe von Agenten, die eine Aufgabe oder ein Ziel diskutieren. Jedes Mitglied hat eine eigene Persona, einen eigenen Agenten und ein eigenes Modell. Die Mitglieder diskutieren in einem Raum, und der Lead entscheidet. Du verfolgst die Diskussion, beantwortest die Fragen der Mitglieder und liest den Grund jeder Entscheidung.</p>
+<p>Nutze ein Team für eine Frage mit mehr als einer guten Antwort, zum Beispiel „Welches Zahlungsformular nutzt der Checkout?“. Für eine feste Folge von Schritten nutze einen <a href="./workflows.html">Workflow</a>.</p>
+<h2 id="die-teile-eines-teams">Die Teile eines Teams</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Teil</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mitglied</td>
+<td>Ein Agent mit einer Persona, einer Agent-CLI, einem Modell und einem Aufwand. Der Vault hält die Liste der Mitglieder. Jedes Team kann ein Mitglied nutzen.</td>
+</tr>
+<tr>
+<td>Lead</td>
+<td>Das Mitglied, das das Briefing schreibt und die Entscheidung trifft</td>
+</tr>
+<tr>
+<td>Scout</td>
+<td>Optional. Das Mitglied, das die Fakten für die anderen Mitglieder sammelt.</td>
+</tr>
+<tr>
+<td>Stimme</td>
+<td>Jedes andere Mitglied. Eine Stimme schreibt eine Position und eine Kritik.</td>
+</tr>
+<tr>
+<td>Raum</td>
+<td>Ein Lauf eines Teams. Der Raum hält die Nachrichten, die Fragen und das Whiteboard des Laufs.</td>
+</tr>
+<tr>
+<td>Whiteboard</td>
+<td>Eine Markdown-Datei des Raums mit den Ideen, den Diagrammen, den offenen Fragen und den Entscheidungen des Teams</td>
+</tr>
+</tbody></table></div>
+<h2 id="ein-team-erstellen">Ein Team erstellen</h2>
+<ol>
+<li>Öffne den Bereich <strong>Teams</strong> in der Seitenleiste.</li>
+<li>Wähle im Tab <strong>Mitglieder</strong> die Schaltfläche <strong>Neues Mitglied</strong>. Schreibe die <strong>Id</strong>, wähle die <strong>Persona</strong>, und wähle den Agenten, das Modell und den Aufwand. Die Id hat kleine Buchstaben, Ziffern und Bindestriche.</li>
+<li>Füge ein Mitglied für jede Rolle hinzu, die die Diskussion braucht.</li>
+<li>Wähle im Tab <strong>Teams</strong> die Schaltfläche <strong>Neues Team</strong>.</li>
+<li>Schreibe den <strong>Namen</strong>, und wähle die <strong>Mitglieder</strong>, den <strong>Lead</strong> und optional den <strong>Scout</strong>.</li>
+<li>Wähle unter <strong>Umfang</strong> die Option <strong>Alle Projekte</strong> oder ein Projekt.</li>
+<li>Lege das Budget fest:<ul>
+<li><strong>Runden</strong>: die größte Zahl der Kritikrunden.</li>
+<li><strong>Token-Budget</strong>: Der Lauf stoppt bei dieser Zahl von Tokens. 0 setzt kein Limit.</li>
+<li><strong>Consult-Aufrufe</strong>: die Zahl der Fragen zwischen den Mitgliedern in einem Lauf.</li>
+</ul>
+</li>
+<li>Wähle <strong>Team speichern</strong>.</li>
+</ol>
+<p>Ein Team für alle Projekte ist eine Datei im Team-Ordner der Einstellungen, standardmäßig <code>.opfold/teams</code>. Ein Projektteam ist eine Datei im Ordner <code>teams</code> seines Projekts. Die Mitglieder stehen in <code>.opfold/members.json</code>. Eine Änderung eines Mitglieds ändert jedes Team, das das Mitglied nutzt.</p>
+<pre><code class="language-yaml">name: Checkout Team
+lead: architect
+scout: scout
+budget:
+  maxRounds: 2
+  maxTokens: 400000
+  maxConsults: 6
+members:
+  - architect
+  - frontend
+  - payments
+  - ux
+  - scout
+</code></pre>
+<h2 id="einem-team-arbeit-geben">Einem Team Arbeit geben</h2>
+<ol>
+<li>Wähle im Tab <strong>Teams</strong> die Play-Schaltfläche eines Teams. Der Dialog <strong>Arbeit geben</strong> öffnet sich.</li>
+<li>Wähle unter <strong>Arbeit an</strong> die Option <strong>Einer Aufgabe</strong> oder <strong>Einem Ziel</strong>.</li>
+<li>Wähle für eine Aufgabe die <strong>Aufgabe</strong> und die <strong>Art der Arbeit</strong>:<ul>
+<li><strong>Eine Frage entscheiden</strong>: Das Team wählt eine Lösung für die Aufgabe.</li>
+<li><strong>Die Aufgabe planen</strong>: Das Team schreibt den Plan als geordnete Schritte in <code>concept.md</code> und <code>instructions.md</code> der Aufgabe.</li>
+</ul>
+</li>
+<li>Schreibe die <strong>Frage</strong> oder das <strong>Ziel</strong>. Ohne Frage nutzt das Team die Standardfrage der Art der Arbeit.</li>
+<li>Wähle <strong>Team starten</strong>. Der Raum öffnet sich.</li>
+</ol>
+<p>Du kannst einen Raum auch auf zwei andere Arten starten:</p>
+<ul>
+<li><strong>Aus der Suche:</strong> Die Aktion <strong>Neuer Raum</strong> fragt nach dem Team, der Aufgabe, der Art der Arbeit und der Frage oder dem Ziel.</li>
+<li><strong>Mit einem Zeitplan:</strong> Ein Zeitplan der Art <strong>Team-Raum</strong> startet ein Team zu seiner Zeit. Siehe <a href="./schedules.html">Zeitpläne</a>.</li>
+</ul>
+<h2 id="so-laeuft-ein-team">So läuft ein Team</h2>
+<ol>
+<li><strong>Briefing:</strong> Der Lead schreibt die Frage und den Rahmen der Arbeit.</li>
+<li><strong>Belege:</strong> Der Scout sammelt die Fakten. Ein Team ohne Scout überspringt diesen Schritt.</li>
+<li><strong>Positionen:</strong> Jede Stimme schreibt eine Position. Keine Stimme sieht vorher die anderen Positionen.</li>
+<li><strong>Kritik:</strong> Jede Stimme liest die Positionen und schreibt einen Einwand, ein Veto oder „Kein Einwand“.</li>
+<li><strong>Entscheidung:</strong> Der Lead entscheidet. Der Lead nimmt jedes Veto an oder weist es zurück, und nennt den Grund.</li>
+</ol>
+<p>Wenn der Lead ein Veto annimmt, bekommen die Mitglieder eine weitere Kritikrunde, bis zur Zahl der <strong>Runden</strong>. Die Entscheidung eines Aufgabenraums kommt in die Datei <code>decisions.md</code> der Aufgabe. Ein Zielraum behält seine Entscheidung auf dem Whiteboard.</p>
+<p>Während des Laufs kann ein Mitglied einem anderen Mitglied eine Frage stellen, bis zur Zahl der <strong>Consult-Aufrufe</strong>. Ein Mitglied kann auch dich fragen. Dann zeigt der Raum die Frage, und der <a href="./inbox-and-notices.html">Eingang</a> zeigt sie unter <strong>Teammitglieder fragen dich</strong>. Das Mitglied wartet auf deine Antwort.</p>
+<h2 id="der-raum">Der Raum</h2>
+<p>Der Raum zeigt oben die Mitglieder. Jedes Mitglied hat einen Avatar mit seinen Initialen und seiner eigenen Farbe. Der Chat darunter zeigt die Beiträge der Mitglieder. Ein Badge nennt die Art jedes Beitrags, zum Beispiel <strong>Position</strong>, <strong>Einwand</strong>, <strong>Veto</strong> oder <strong>Entscheidung</strong>.</p>
+<ul>
+<li><strong>Nachricht:</strong> Schreibe in das Feld unter dem Chat. Eine Nachricht ohne Adresse geht an den Lead. Tippe <code>@</code>, um ein Mitglied anzusprechen. Das Mitglied liest die Nachricht zu Beginn seines nächsten Beitrags.</li>
+<li><strong>Dateien:</strong> Jedes Mitglied startet mit <strong>Nur lesen</strong>. Wähle den Schalter eines Mitglieds, damit es Dateien ändern kann. Der Lauf liest den Schalter vor jedem Beitrag neu.</li>
+<li><strong>Whiteboard:</strong> Der Raum öffnet das Whiteboard im Dateibereich. Die Mitglieder schreiben dort die Ideen, die offenen Fragen und die Entscheidungen. Ein Diagramm ist ein Mermaid-Flowchart.</li>
+<li><strong>In … speichern:</strong> Speichert eine Kopie des Whiteboards im Ordner <code>outputs/whiteboards</code> des Projekts.</li>
+<li><strong>Lauf stoppen:</strong> Stoppt die Mitglieder. Der Raum behält den Status „stopped“.</li>
+</ul>
+<p>Der Tab <strong>Räume</strong> listet jeden Raum mit seinem Team, seiner Zeit und seinen Tokens. Der Tab <strong>Teamräume</strong> der Seitenleiste zeigt die Räume auch.</p>
+<h2 id="ende-eines-laufs">Ende eines Laufs</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>done</td>
+<td>Der Lead hat entschieden.</td>
+</tr>
+<tr>
+<td>stopped</td>
+<td>Du hast den Lauf gestoppt, oder der Lauf hat das Token-Budget erreicht.</td>
+</tr>
+<tr>
+<td>failed</td>
+<td>Ein Agent ist fehlgeschlagen. Der Raum zeigt den Fehler.</td>
+</tr>
+</tbody></table></div>
+<h2 id="einstellungen">Einstellungen</h2>
+<p>Der Tab <strong>Teams</strong> der <a href="./settings.html">Einstellungen</a> hat zwei Teile:</p>
+<ul>
+<li><strong>Ordner:</strong> der Ordner der Teams für alle Projekte. Wenn git den Ordner ignoriert, zeigen die Einstellungen einen Hinweis, denn seine Teams sind nicht im Verlauf des Vaults. Wähle einen anderen Ordner, um die Teams über git zu teilen.</li>
+<li><strong>Leitfaden:</strong> die Regeln für das Whiteboard. Das Team nutzt einen neuen Leitfaden ab seinem nächsten Lauf.</li>
+</ul>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./schedules.html"><span class="c-docs-pager__label">Zurück</span>Zeitpläne</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./skills.html"><span class="c-docs-pager__label">Weiter</span>Skills</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#die-teile-eines-teams">Die Teile eines Teams</a></li>
+            <li><a class="c-docs-nav__link" href="#ein-team-erstellen">Ein Team erstellen</a></li>
+            <li><a class="c-docs-nav__link" href="#einem-team-arbeit-geben">Einem Team Arbeit geben</a></li>
+            <li><a class="c-docs-nav__link" href="#so-laeuft-ein-team">So läuft ein Team</a></li>
+            <li><a class="c-docs-nav__link" href="#der-raum">Der Raum</a></li>
+            <li><a class="c-docs-nav__link" href="#ende-eines-laufs">Ende eines Laufs</a></li>
+            <li><a class="c-docs-nav__link" href="#einstellungen">Einstellungen</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>
