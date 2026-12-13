@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Einstellungen · Opfold-Dokumentation</title>
+    <meta name="description" content="Einstellungen: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-De4BO49l.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-MBnpleba.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/settings.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./settings.html" aria-current="page">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pages.html">Interaktive Seiten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./settings.html" aria-current="page">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pr-reviews.html">PR-Reviews</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-worktrees.html">Worktrees</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pages.html">Interaktive Seiten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Einstellungen</h1>
+<p>Öffne die Einstellungen mit dem Zahnradsymbol am unteren Ende der Seitenleiste, mit ⌘, (Strg+, unter Windows und Linux) oder mit der Suche. Die Einstellungen öffnen sich über der App. Die Navigation links zeigt die Seiten in drei Gruppen, und die gewählte Seite erscheint rechts. Escape oder die Schaltfläche zum Schließen schließt die Einstellungen. Escape in einem Feld einer Seite verlässt zuerst das Feld.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Gruppe</th>
+<th>Seite</th>
+<th>Inhalt</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>App</td>
+<td>Allgemein</td>
+<td>Die Sprache der App-Texte und die Teile der Seitenleiste. Ein Text ohne Übersetzung erscheint auf Englisch.</td>
+</tr>
+<tr>
+<td>App</td>
+<td>Mitteilungen</td>
+<td>Die Meldungen, das Symbol in der Menüleiste, „Computer wach halten“ und „Lauf nach einem Nutzungslimit fortsetzen“. Siehe <a href="./inbox-and-notices.html">Eingang und Meldungen</a>.</td>
+</tr>
+<tr>
+<td>App</td>
+<td>Editor</td>
+<td><strong>Vim-Modus</strong> gibt dem Dateieditor, den Nachrichtenfeldern und den Listen die Tasten von vim. Siehe <a href="#vim-modus">Vim-Modus</a>.</td>
+</tr>
+<tr>
+<td>App</td>
+<td>Tastenkürzel</td>
+<td>Die Tasten der Befehle der App. Siehe <a href="#tastenkuerzel">Tastenkürzel</a>.</td>
+</tr>
+<tr>
+<td>App</td>
+<td>Layouts</td>
+<td>Speichert die Breiten und die geöffneten Teile des Fensters als Vorlage</td>
+</tr>
+<tr>
+<td>Agenten</td>
+<td>Anbieter, Agenten, Skills, Teams</td>
+<td>Siehe die Abschnitte unten</td>
+</tr>
+<tr>
+<td>Vault und System</td>
+<td>Vault</td>
+<td>Die Ordnernamen deines Vaults, zum Beispiel der Ordner der Projekte und der Ordner der Tagesnotizen, und die Konfigurationsdatei</td>
+</tr>
+<tr>
+<td>Vault und System</td>
+<td>Verbindungen</td>
+<td>Zwei Tabs. <strong>Fernzugriff</strong> verbindet dein Handy, damit du Opfold unterwegs nutzen kannst und Benachrichtigungen bekommst. Installiere vorher die Opfold-App auf deinem Handy. <strong>Lokale API</strong> erlaubt deinen Skripten auf diesem Computer und Geräten in deinem Heimnetz, Opfold zu nutzen. Die lokale API ist aus, bis du sie einschaltest.</td>
+</tr>
+<tr>
+<td>Vault und System</td>
+<td>System</td>
+<td>Installiert den Befehl <code>opfold</code> für das Terminal und listet die CLIs, die Opfold gefunden hat.</td>
+</tr>
+</tbody></table></div>
+<h2 id="tastenkuerzel">Tastenkürzel</h2>
+<p>Die Seite <strong>Tastenkürzel</strong> listet die globalen Tastenkürzel der App. So änderst du ein Tastenkürzel:</p>
+<ol>
+<li>Wähle <strong>Aufnehmen</strong> in der Zeile des Befehls.</li>
+<li>Drücke die neuen Tasten. Escape beendet die Aufnahme.</li>
+</ol>
+<p>Ein Tastenkürzel braucht ⌘, ⌃ oder ⌥. Wenn die Tasten schon zu einem anderen Befehl gehören, nennt die Zeile diesen Befehl, und das Tastenkürzel ändert sich nicht. <strong>Zurücksetzen</strong> stellt die Standardtaste eines Befehls wieder her. <strong>Alle zurücksetzen</strong> stellt alle Standardtasten wieder her. Opfold speichert nur die geänderten Tasten, auf diesem Computer.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Befehl</th>
+<th>Standardtaste</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Suche öffnen</td>
+<td>⌘K</td>
+</tr>
+<tr>
+<td>Einstellungen öffnen oder schließen</td>
+<td>⌘,</td>
+</tr>
+<tr>
+<td>Seitenleiste ein- oder ausblenden</td>
+<td>⌘B</td>
+</tr>
+<tr>
+<td>Dateibereich ein- oder ausblenden</td>
+<td>⌘J</td>
+</tr>
+<tr>
+<td>Hauptbereich ein- oder ausblenden</td>
+<td>⇧⌘M</td>
+</tr>
+<tr>
+<td>Zurück zur vorherigen Ansicht</td>
+<td>⌘[</td>
+</tr>
+<tr>
+<td>Vorherige Datei zeigen</td>
+<td>⌥⌫</td>
+</tr>
+<tr>
+<td>Datei speichern</td>
+<td>⌘S</td>
+</tr>
+<tr>
+<td>Datei zwischen Vorschau und Bearbeitungsmodus wechseln</td>
+<td>⌘E</td>
+</tr>
+<tr>
+<td>In der Datei suchen</td>
+<td>⌘F</td>
+</tr>
+<tr>
+<td>Gewählten Eintrag im Dateibaum in den Papierkorb legen</td>
+<td>⌘⌫</td>
+</tr>
+<tr>
+<td>Schnelle Notiz im Eingang speichern</td>
+<td>⌘↩</td>
+</tr>
+<tr>
+<td>Session mit der schnellen Notiz starten</td>
+<td>⇧⌘↩</td>
+</tr>
+</tbody></table></div>
+<p>Ein Tastenkürzel ohne ⌘ oder ⌃ wirkt nicht in einem Textfeld, denn dort löscht ⌥⌫ ein Wort. Ctrl+Tab zeigt außerdem die Datei, die davor aktiv war.</p>
+<h2 id="vim-modus">Vim-Modus</h2>
+<p>Der Schalter <strong>Tasten von vim nutzen</strong> auf der Seite <strong>Editor</strong> gibt der App die Tasten von vim. Opfold speichert den Wert auf diesem Computer.</p>
+<p>Solange der Schalter an ist, zeigt die Seite einen Schalter für jeden Bereich: <strong>Dateieditor</strong>, <strong>Nachrichtenfelder</strong> und <strong>Navigation der App</strong>. Schalte einen Bereich aus, damit er seine normalen Tasten behält. Nutze zum Beispiel vim in der Seitenleiste, aber nicht im Dateieditor. Ein neuer Start des Vim-Modus schaltet jeden Bereich wieder an. Die Seite zeigt eine Tabelle der Tasten für jeden Bereich, der an ist.</p>
+<ul>
+<li><strong>Dateieditor:</strong> Der Editor nutzt vim, mit einem Status unter dem Text. ⌘E wechselt die offene Datei zwischen Vorschau und Bearbeitungsmodus. Der Editor startet im Normalmodus. <code>:w</code> speichert die Datei, <code>:q</code> geht zurück zur Vorschau, und <code>:wq</code> macht beides. Siehe <a href="./vault.html">Der Vault</a>.</li>
+<li><strong>Nachrichtenfelder:</strong> Das Nachrichtenfeld des Chats und eines Team-Raums startet im Einfügemodus. Escape wechselt in den Normalmodus, und ein Badge in der Leiste des Felds zeigt den Modus. Der Normalmodus hat die Bewegungen <code>h j k l w b e 0 ^ $ gg G</code>, die Operatoren <code>d c y</code> mit einer Bewegung, <code>dd cc yy</code>, <code>x D C r p P</code>, die visuellen Modi <code>v</code> und <code>V</code> sowie <code>u</code> und Ctrl+R. Enter sendet die Nachricht in jedem Modus. Im Normalmodus verlassen <code>gs gf ga ] [ :</code> das Nachrichtenfeld und tun dasselbe wie in der App.</li>
+<li><strong>Navigation der App:</strong> Außerhalb eines Textfelds funktionieren diese Tasten in jedem Bereich der App. Mit ihnen braucht Opfold keine Maus:</li>
+</ul>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Taste</th>
+<th>Was sie tut</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>f</code></td>
+<td>Zeigt eine kurze Marke auf jeder Schaltfläche, jedem Link und jedem Feld. Tippe die Marke, um das Element zu wählen. Die Taste funktioniert auch in einem Dialog und in einem Menü.</td>
+</tr>
+<tr>
+<td><code>gs</code> / <code>gf</code> / <code>ga</code></td>
+<td>Geht zu den Sessions, zum Dateibaum oder zu den Bereichen. Die Seitenleiste öffnet sich, wenn sie geschlossen ist.</td>
+</tr>
+<tr>
+<td><code>gi</code></td>
+<td>Geht zum Nachrichtenfeld. Der Chat öffnet sich zuerst, wenn der Hauptbereich einen anderen Bereich zeigt.</td>
+</tr>
+<tr>
+<td><code>]</code> / <code>[</code></td>
+<td>Geht zur nächsten Liste oder zur Liste davor, zum Beispiel von den Sessions zu den Nachrichten des Chats</td>
+</tr>
+<tr>
+<td><code>j</code> / <code>k</code></td>
+<td>Geht zum nächsten Eintrag oder zum Eintrag davor. In einem Scrollbereich, zum Beispiel den Nachrichten, scrollen die Tasten.</td>
+</tr>
+<tr>
+<td><code>gg</code> / <code>G</code></td>
+<td>Geht zum ersten oder zum letzten Eintrag, oder zum Anfang oder zum Ende eines Scrollbereichs</td>
+</tr>
+<tr>
+<td>Ctrl+D / Ctrl+U</td>
+<td>Scrollt eine halbe Seite nach unten oder nach oben</td>
+</tr>
+<tr>
+<td><code>l</code> / <code>h</code></td>
+<td>Öffnet oder schließt einen Ordner. Bei einem offenen Ordner geht <code>l</code> zu seinem ersten Eintrag.</td>
+</tr>
+<tr>
+<td>Enter</td>
+<td>Wählt den Eintrag</td>
+</tr>
+<tr>
+<td><code>m</code></td>
+<td>Öffnet das Menü des Eintrags, wie ein Rechtsklick. Die Menütaste und Shift+F10 tun dasselbe. Im Menü funktionieren <code>j</code>, <code>k</code>, Enter und Escape.</td>
+</tr>
+<tr>
+<td><code>r</code> / F2</td>
+<td>Startet das Umbenennen oder Bearbeiten des Eintrags, wie ein Doppelklick</td>
+</tr>
+<tr>
+<td>Shift+J / Shift+K</td>
+<td>Verschiebt einen Bereich der Seitenleiste oder ein Plugin-Symbol nach unten oder nach oben. Alt+Pfeil nach unten und Alt+Pfeil nach oben tun dasselbe.</td>
+</tr>
+<tr>
+<td><code>h</code> / <code>l</code> auf einem Größengriff</td>
+<td>Macht einen Bereich schmaler oder breiter. Wähle den Griff mit <code>f</code>.</td>
+</tr>
+<tr>
+<td><code>/</code></td>
+<td>Setzt den Cursor in das Filterfeld der Liste. Escape im Feld geht zurück zum ersten Eintrag der Liste.</td>
+</tr>
+<tr>
+<td>Escape</td>
+<td>Verlässt ein Textfeld eines Formulars, zum Beispiel ein Feld der Einstellungen</td>
+</tr>
+<tr>
+<td><code>:</code></td>
+<td>Öffnet die Suche. Die Suche findet auch die Chat-Sessions.</td>
+</tr>
+<tr>
+<td><code>gt</code> / <code>gT</code></td>
+<td>Zeigt den nächsten Datei-Tab oder den Datei-Tab davor</td>
+</tr>
+<tr>
+<td><code>i</code></td>
+<td>Startet den Bearbeitungsmodus der offenen Datei</td>
+</tr>
+</tbody></table></div>
+<p>Das Menü einer Aufgabe hat einen Eintrag für jede Spalte des Boards, so kommt eine Aufgabe ohne Ziehen in eine andere Spalte. Im Agentenmenü und im Berechtigungsmenü des Chats funktionieren <code>j</code>, <code>k</code>, Enter und Escape auch.</p>
+<p>In einem Textfeld geht eine Taste mit Ctrl an vim, zum Beispiel Ctrl+R für Wiederholen. Die Tastenkürzel der App funktionieren mit ⌘.</p>
+<h2 id="anbieter">Anbieter</h2>
+<p>Ein Anbieter ist eine Firma oder ein Programm, das dir Modelle gibt, zum Beispiel Claude, Codex oder Gemini. Dieser Tab zeigt die Anbieter, die Opfold gefunden hat, und die Modelle, die du verwenden willst.</p>
+<p>Die Anbieter stehen in einer Spalte links. Ein grüner Punkt markiert einen Anbieter, den Opfold gefunden hat und der eingeschaltet ist. Wähle einen Anbieter, um rechts seine Einstellungen zu sehen. <strong>Modelle erkennen</strong> unter der Spalte fragt jeden Anbieter nach seinen Modellen.</p>
+<p>Die Gemini-CLI hat keine Aufwandsstufe und meldet keine Limits. Der KI-Monitor zeigt ihre Tokens der letzten fünf Stunden und der letzten sieben Tage.</p>
+<h3 id="api-schluessel">API-Schlüssel</h3>
+<p>Standardmäßig nutzt eine Agenten-CLI ihre eigene Anmeldung, zum Beispiel ein Abo. So nutzt du stattdessen einen API-Schlüssel:</p>
+<ol>
+<li>Wähle den Anbieter.</li>
+<li>Prüfe unter <strong>API-Schlüssel</strong> die <strong>Umgebungsvariable</strong>. Opfold füllt sie für Claude (<code>ANTHROPIC_API_KEY</code>), Codex (<code>CODEX_API_KEY</code>), Gemini (<code>GEMINI_API_KEY</code>) und Grok (<code>XAI_API_KEY</code>).</li>
+<li>Füge den Schlüssel ein und wähle <strong>Schlüssel speichern</strong>.</li>
+<li>Schalte <strong>API-Schlüssel nutzen</strong> ein.</li>
+</ol>
+<p>Opfold speichert den Schlüssel im Schlüsselbund des Systems: im Schlüsselbund von macOS, im Secret Service von Linux (<code>secret-tool</code>) oder in einer Datei, die DPAPI von Windows schützt. Kein Schlüssel kommt in den Vault, in eine Session, in einen Lauf-Ordner oder in ein Log. Die Einstellungen zeigen nur die letzten vier Zeichen.</p>
+<p>Mit dem Schalter startet jeder Chat und jeder Workflow-Schritt die CLI mit dem Schlüssel in ihrer Variable. Dann bezahlt das API-Konto des Schlüssels, nicht das Abo. Fehlt der Schlüssel im Schlüsselbund, stoppt der Turn oder der Schritt mit einer Meldung, damit die CLI nicht versehentlich ihre Anmeldung nutzt. <strong>Schlüssel entfernen</strong> löscht den Schlüssel und schaltet den Schalter aus.</p>
+<h3 id="ein-lokales-modell-mit-llama-cpp-ausfuehren">Ein lokales Modell mit llama.cpp ausführen</h3>
+<p>Der Anbieter <strong>llama.cpp</strong> führt ein lokales Modell mit dem llama.cpp-Server aus. Opfold führt den Agenten aus, sodass das Modell die Dateien des Vaults lesen, durchsuchen und ändern kann. Es kann auch Befehle ausführen. Kein Text verlässt den Computer.</p>
+<p>Installiere zuerst llama.cpp, zum Beispiel mit <code>brew install llama.cpp</code>. Installiere danach ein Modell:</p>
+<ol>
+<li>Wähle <strong>llama.cpp</strong>.</li>
+<li>Gib unter <strong>Modell installieren</strong> ein Hugging-Face-Repository mit GGUF-Dateien ein. Gib die Quantisierung nach einem Doppelpunkt ein, zum Beispiel <code>ggml-org/Qwen3-8B-GGUF:Q8_0</code>.</li>
+<li>Wähle <strong>Installieren</strong>.</li>
+</ol>
+<p>Opfold lädt die GGUF-Datei in den Ordner <code>.opfold/models</code> deines Home-Ordners. Die Aktivitätsanzeige unten rechts zeigt den Fortschritt. Wenn ein Download abbricht, setzt die nächste Installation desselben Modells ihn fort. Ohne Quantisierung wählt Opfold <code>Q4_K_M</code>, <code>Q4_0</code> oder <code>Q8_0</code>, in dieser Reihenfolge. Opfold lädt nur ein öffentliches Modell mit einer einzigen GGUF-Datei.</p>
+<p>Der Abschnitt <strong>Server</strong> zeigt den Zustand des Servers, seine Adresse und das geladene Modell. Der erste Chat-Durchgang mit einem llama.cpp-Modell startet den Server und lädt das Modell. Die Aktivitätsanzeige zeigt den Start und das Laden. Du kannst den Server auch in diesem Abschnitt starten und stoppen. Der Server ist nur auf diesem Computer erreichbar. Jede Anfrage braucht einen Schlüssel, den Opfold bei jedem Start des Servers erzeugt.</p>
+<p>Der Berechtigungsmodus des Chats legt die Werkzeuge des Modells fest:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Modus</th>
+<th>Das Modell</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nur lesen</td>
+<td>Liest und durchsucht Dateien. Es bekommt kein Werkzeug, das eine Datei ändert oder einen Befehl ausführt.</td>
+</tr>
+<tr>
+<td>Manuell</td>
+<td>Fragt vor jeder Änderung einer Datei und vor jedem Befehl.</td>
+</tr>
+<tr>
+<td>Änderungen annehmen</td>
+<td>Ändert Dateien ohne Rückfrage und fragt vor einem Befehl.</td>
+</tr>
+<tr>
+<td>YOLO</td>
+<td>Führt jede Aktion ohne Rückfrage aus.</td>
+</tr>
+</tbody></table></div>
+<p>Die Datei-Werkzeuge arbeiten nur im Vault. Ein kleines Modell kann ein falsches Werkzeug aufrufen oder zu früh aufhören. Ein Modell mit Werkzeug-Unterstützung und 8 Milliarden Parametern oder mehr liefert bessere Ergebnisse.</p>
+<p>Um einen Text zu finden, durchsucht das Modell zuerst die Dateien. Dann liest es nur die Zeilen, die es braucht. Ein Lesevorgang liefert 400 Zeilen, höchstens 2000 Zeilen. Ein kleiner Ausschnitt einer Datei belegt weniger Platz im Kontextfenster. Das Modell liest keine Dateien mit einem Befehl.</p>
+<p>Ein Modell mit Reasoning bekommt bei jeder Anfrage sein bisheriges Reasoning aus dem Durchgang zurück. So setzt das Modell seinen Plan nach einem Werkzeugergebnis fort und macht keinen neuen Plan. Opfold speichert das Reasoning nach dem Durchgang nicht.</p>
+<p>Im Agentenmenü des Chats stellst du den Aufwand eines llama.cpp-Modells ein. Ein kleinerer Aufwand ergibt ein kürzeres Reasoning, so kommt die Antwort schneller. <strong>Default</strong> nutzt den Aufwand des Modells. Ein Modell ohne Aufwand-Einstellung in seiner Chat-Vorlage ignoriert den Aufwand.</p>
+<p>Ein Durchgang endet, wenn das Modell ohne Werkzeugaufruf antwortet. In zwei Fällen stoppt Opfold die Werkzeugaufrufe früher:</p>
+<ul>
+<li>Das Modell sendet dreimal hintereinander denselben Werkzeugaufruf mit derselben Eingabe.</li>
+<li>Der Durchgang erreicht das Sicherheitslimit von 300 Anfragen.</li>
+</ul>
+<p>Die Antwort nennt dann den Grund, und das Modell schreibt eine Zusammenfassung seiner Arbeit und des nächsten Schritts. Sende „weiter“, damit das Modell weiterarbeitet. Opfold speichert das Gespräch des Modells mit jedem Werkzeugergebnis im Ordner <code>.opfold/agent-sessions</code> deines Home-Ordners. So arbeitet die nächste Nachricht mit den Dateien weiter, die das Modell schon gelesen hat. Wenn du eine Session löschst, löscht Opfold auch ihr gespeichertes Gespräch.</p>
+<p>Der llama.cpp-Server kann ein Modell mit einem kleineren Kontextfenster laden, als das Modell unterstützt, damit das Modell in den freien Speicher passt. Der Kontextring zeigt das Fenster des geladenen Modells. Wenn eine Anfrage 75 % dieses Fensters erreicht, bittet Opfold das Modell um eine Zusammenfassung seiner Arbeit. Die Zusammenfassung behält die Aufgabe, die Dateien mit ihren Fakten, die Änderungen und die nächsten Schritte. Die Zusammenfassung ersetzt die früheren Nachrichten des Gesprächs, so liest das Modell dieselben Dateien nicht noch einmal. Wenn das Modell keine Zusammenfassung liefert, kürzt Opfold die ältesten Werkzeugergebnisse auf je eine Zeile. Die sechs neuesten Werkzeugergebnisse bleiben vollständig. Wenn das Fenster trotzdem voll ist, endet der Durchgang mit einer Meldung, die das volle Fenster nennt. Setze dann in einer neuen Session fort. Die Schleifen-Schaltfläche neben dem Kontextring macht diesen Schritt automatisch. Siehe <a href="./chat.html#automatisch-fortsetzen">Automatisch fortsetzen</a>.</p>
+<h3 id="einen-litellm-proxy-nutzen">Einen LiteLLM-Proxy nutzen</h3>
+<p>Der Anbieter <strong>LiteLLM</strong> nutzt die Modelle eines <a href="https://docs.litellm.ai/">LiteLLM</a>-Proxys. Opfold führt den Agenten aus, wie bei llama.cpp. Das Modell kann deshalb die Dateien des Vaults lesen, durchsuchen und ändern.</p>
+<ol>
+<li>Wähle <strong>LiteLLM</strong>.</li>
+<li>Gib unter <strong>Server</strong> die Adresse des Proxys ein, zum Beispiel <code>http://localhost:4000</code>, und den API-Schlüssel des Proxys.</li>
+<li>Wähle <strong>Speichern</strong>. Opfold liest die Modelle des Proxys aus <code>/v1/models</code>.</li>
+</ol>
+<p>Die Adresse steht in der Konfigurationsdatei des Vaults. Der Schlüssel liegt im Schlüsselbund des Systems. Jeder Chat-Durchgang sendet den Prompt und die Dateien, die der Agent liest, an den Proxy. Ein Prompt, der eine Datei eines privaten Ordners nennt, startet deshalb nicht. Auch ein Workflow-Schritt kann LiteLLM nutzen, siehe <a href="./workflow-file.html">Workflow-Datei</a>. Siehe <a href="./plugin-litellm.html">LiteLLM</a>.</p>
+<h3 id="eine-weitere-agent-cli-hinzufuegen">Eine weitere Agent-CLI hinzufügen</h3>
+<p>Opfold liest vier Ausgabeformate: <code>claude</code>, <code>codex</code>, <code>gemini</code> und <code>text</code>. Jede CLI, die eines dieser Formate schreibt, kann ein Agent sein, auch eine CLI, die kein Plugin kennt. Füge die CLI in die Datei <code>.opfold/agents.json</code> des Vaults ein:</p>
+<pre><code class="language-json">{
+  &quot;agents&quot;: [
+    { &quot;id&quot;: &quot;my-agent&quot;, &quot;name&quot;: &quot;My agent&quot;, &quot;runtime&quot;: &quot;gemini&quot;, &quot;binary&quot;: &quot;my-agent-cli&quot; }
+  ]
+}
+</code></pre>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Schlüssel</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>runtime</code></td>
+<td>Das Ausgabeformat der CLI</td>
+</tr>
+<tr>
+<td><code>binary</code></td>
+<td>Der Befehl der CLI auf deinem Computer</td>
+</tr>
+<tr>
+<td><code>extraArgs</code></td>
+<td>Weitere Argumente für die CLI. Beim Format <code>text</code> steht <code>{{model}}</code> in einem Argument für das gewählte Modell.</td>
+</tr>
+<tr>
+<td><code>modelListArgs</code></td>
+<td>Die Argumente, mit denen die CLI ihre Modelle auflistet, zum Beispiel <code>[&quot;list&quot;]</code></td>
+</tr>
+</tbody></table></div>
+<p>Das Format <code>text</code> sendet den Prompt an die Eingabe der CLI und zeigt jede Zeile ihrer Ausgabe als Antwort.</p>
+<h2 id="agenten">Agenten</h2>
+<p>Ein Agent ist ein Anbieter mit einem Modell, einem Aufwand und einer optionalen Persona. Eine Session und ein Workflow-Schritt wählen einen Agenten aus dieser Liste.
+Die Schaltfläche neben dem Anbieter eines Agenten öffnet diesen Anbieter im Tab „Anbieter“. Du findest die Schaltfläche im Agentenformular und in der Agentenliste.</p>
+<p><strong>Chrome standardmäßig nutzen</strong> schaltet Claude in Chrome für jeden Claude-Code-Chat auf diesem Computer ein. Ein Chat kann das in seinem Agentenmenü ändern. Siehe <a href="./chat.html#claude-in-chrome">Claude in Chrome</a>.</p>
+<h2 id="skills">Skills</h2>
+<p>Die Skills deines Vaults und die geteilten Skills. Jeder Skill ist ein Ordner mit einer Datei <code>SKILL.md</code>. Ein Vault-Skill kann einen geteilten Skill erweitern. Siehe <a href="./skills.html">Skills</a>.</p>
+<h2 id="teams">Teams</h2>
+<p>Der Ordner der Teams für alle Projekte und der Leitfaden für das Whiteboard der Teams. Siehe <a href="./teams.html">Teams</a>.</p>
+<h2 id="design">Design</h2>
+<p>Die drei Symbole am unteren Ende der Seitenleiste wechseln zwischen dem Systemdesign, dem hellen Design und dem dunklen Design. Das Systemdesign folgt jeder Änderung des Systems sofort, zum Beispiel dem dunklen Modus am Abend.</p>
+<h2 id="wo-die-einstellungen-gespeichert-sind">Wo die Einstellungen gespeichert sind</h2>
+<p>Die Einstellungen eines Vaults liegen in <code>.opfold/config.json</code> im Vault. Die Einstellungen der App, zum Beispiel die Meldungen und das Design, liegen im Ordner <code>.opfold</code> deines Benutzerordners.</p>
+<h2 id="uebersetzungen">Übersetzungen</h2>
+<p>Die deutschen Texte der App liegen in der Datei <code>packages/desktop/locales/de.po</code> des Repositorys. Die Datei hat das gettext-PO-Format, deshalb kann jeder PO-Editor sie öffnen. Wenn du einen Text im Code änderst, führe danach <code>npm run i18n:extract</code> in <code>packages/desktop</code> aus. Das Skript fügt jeden neuen Text mit einer leeren Übersetzung hinzu und behält jede vorhandene Übersetzung.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./ai-monitor.html"><span class="c-docs-pager__label">Zurück</span>KI-Monitor</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./plugins.html"><span class="c-docs-pager__label">Weiter</span>Plugins</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#tastenkuerzel">Tastenkürzel</a></li>
+            <li><a class="c-docs-nav__link" href="#vim-modus">Vim-Modus</a></li>
+            <li><a class="c-docs-nav__link" href="#anbieter">Anbieter</a></li>
+            <li><a class="c-docs-nav__link" href="#agenten">Agenten</a></li>
+            <li><a class="c-docs-nav__link" href="#skills">Skills</a></li>
+            <li><a class="c-docs-nav__link" href="#teams">Teams</a></li>
+            <li><a class="c-docs-nav__link" href="#design">Design</a></li>
+            <li><a class="c-docs-nav__link" href="#wo-die-einstellungen-gespeichert-sind">Wo die Einstellungen gespeichert sind</a></li>
+            <li><a class="c-docs-nav__link" href="#uebersetzungen">Übersetzungen</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>

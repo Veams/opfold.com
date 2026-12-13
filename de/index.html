@@ -1,0 +1,1135 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Opfold: Bündle deine Arbeit an einem Ort, entfalte dein Potenzial</title>
+    <meta
+      name="description"
+      content="Opfold ist die All-in-one-Lösung für deine tägliche Arbeit. Lokal, privat und offen: dein Wissen, deine Aufgaben und beliebige KI-Agenten in einem Ordner auf deinem Computer. Kein Konto, keine Cloud, kein Lock-in."
+    />
+    <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/site-De4BO49l.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-MBnpleba.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container">
+        <a class="c-logo" href="#top" aria-label="Opfold, Anfang der Seite">
+          <span aria-hidden="true">[op]</span>
+          <span class="c-logo__name">fold</span>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="#why">Warum Opfold</a>
+          <a class="c-nav__link" href="#tour">Rundgang</a>
+          <a class="c-nav__link" href="#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs" href="./docs/index.html">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../index.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="#download">Download</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="c-hero" id="top">
+        <div class="c-hero__banner">
+          <div class="c-hero__inner r-container">
+            <p class="c-hero__eyebrow">All-in-one-Lösung für deine tägliche Arbeit</p>
+            <h1 class="c-hero__title">Bündle deine&nbsp;Arbeit an&nbsp;einem&nbsp;Ort. <span class="c-hero__accent">Entfalte dein&nbsp;Potenzial.</span></h1>
+            <p class="c-hero__text">
+              Deine Wissensbasis, dein Agenten-Chat, dein Workflow-Editor und deine Agenten-Teams in einer Desktop-App. Die Agenten erledigen die Arbeit.
+              Du triffst die Entscheidungen. Jedes Ergebnis ist eine Datei auf deinem Computer.
+            </p>
+            <ul class="c-facts" aria-label="Opfold in Kürze">
+              <li class="c-facts__item">
+                <span class="c-facts__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#monitor" /></svg></span>Lokal statt Cloud
+              </li>
+              <li class="c-facts__item">
+                <span class="c-facts__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#shield" /></svg></span>Von Haus aus privat
+              </li>
+              <li class="c-facts__item">
+                <span class="c-facts__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#agent" /></svg></span>Freie Agentenwahl
+              </li>
+              <li class="c-facts__item">
+                <span class="c-facts__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#unlock" /></svg></span>Kein Lock-in
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="why" aria-labelledby="why-title">
+        <div class="c-statement c-statement--overlap">
+          <div class="r-container">
+            <p class="c-statement__eyebrow">Warum Opfold</p>
+            <h2 class="c-statement__text" id="why-title">Deine Arbeit <span class="c-statement__accent">bleibt bei dir.</span></h2>
+            <p class="c-statement__lead">
+              Opfold verbindet dein Wissen, deine Aufgaben und deine Agenten auf deinem eigenen Computer. Opfold braucht keinen Cloud-Dienst
+              und kein Konto. Jede Datei hat ein offenes Format, das jeder Editor lesen kann.
+            </p>
+          </div>
+        </div>
+        <div class="c-section c-section--overlap r-container">
+          <ul class="c-benefits">
+            <li class="c-benefit">
+              <span class="c-benefit__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#monitor" /></svg></span>
+              <h3 class="c-benefit__title">Lokal statt Cloud</h3>
+              <p class="c-benefit__text">Opfold läuft auf deinem Computer und arbeitet mit einem Ordner, der dir gehört. Die App braucht keinen Server.</p>
+            </li>
+            <li class="c-benefit">
+              <span class="c-benefit__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#shield" /></svg></span>
+              <h3 class="c-benefit__title">Von Haus aus privat</h3>
+              <p class="c-benefit__text">
+                Kein Konto, keine Cloud, kein Tracking. Nur der Agent, den du auswählst, kommuniziert mit seinem Anbieter. Mit einem lokalen
+                Modell verlässt kein Text deinen Computer.
+              </p>
+            </li>
+            <li class="c-benefit">
+              <span class="c-benefit__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#agent" /></svg></span>
+              <h3 class="c-benefit__title">Freie Agentenwahl</h3>
+              <p class="c-benefit__text">Claude Code, Codex, ein lokales Modell oder eine Agent-CLI, die du hinzufügst. Wähle den besten Agenten für jeden Schritt.</p>
+            </li>
+            <li class="c-benefit">
+              <span class="c-benefit__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#file" /></svg></span>
+              <h3 class="c-benefit__title">Offene Dateien</h3>
+              <p class="c-benefit__text">Markdown, YAML und JSON in deinem Ordner. Lies und ändere jede Datei mit einem beliebigen Editor. Jede Änderung behält ihren Verlauf.</p>
+            </li>
+            <li class="c-benefit">
+              <span class="c-benefit__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#unlock" /></svg></span>
+              <h3 class="c-benefit__title">Kein Lock-in</h3>
+              <p class="c-benefit__text">
+                Nutze die Abos, die du schon hast. Wechsle den Agenten jederzeit. Deinstallierst du Opfold, bleibt deine
+                Arbeit, wo sie ist.
+              </p>
+            </li>
+            <li class="c-benefit">
+              <span class="c-benefit__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#link" /></svg></span>
+              <h3 class="c-benefit__title">Offen für deine Tools</h3>
+              <p class="c-benefit__text">Eine Kommandozeile und eine lokale API. Mit deinen Skripten startest du Workflows, liest Ergebnisse und sendest Ereignisse.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="c-section c-section--continued c-section--centered r-container" id="tour" aria-labelledby="tour-title">
+        <p class="c-section__eyebrow">Ein Rundgang</p>
+        <h2 class="c-section__title" id="tour-title">Ein normaler Tag mit Opfold</h2>
+        <div class="c-carousel" role="region" aria-roledescription="Karussell" aria-label="Ansichten von Opfold">
+          <div class="c-carousel__stage">
+          <div class="c-carousel__track">
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="1 von 11">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/today.webp" alt="Die Ansicht „Heute“ von Opfold: die Tagesnotiz, die Workflow-Läufe des Tages mit einem Lauf eines Zeitplans und die Sessions." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/today.webp" alt="Die Ansicht „Heute“ von Opfold: die Tagesnotiz, die Workflow-Läufe des Tages mit einem Lauf eines Zeitplans und die Sessions." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Beginne mit den Fakten.</strong> Die Tagesnotiz, die Läufe der Nacht und jede Session des Tages in einer Ansicht.</figcaption>
+            </figure>
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="2 von 11">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/inbox.webp" alt="Der Eingang von Opfold: die Frage „Is the plan final?“ mit den Schaltflächen „Approve“, „Rework“ und „Stop“ sowie zwei beendete Läufe." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/inbox.webp" alt="Der Eingang von Opfold: die Frage „Is the plan final?“ mit den Schaltflächen „Approve“, „Rework“ und „Stop“ sowie zwei beendete Läufe." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Entscheide mit einem Klick.</strong> Der Eingang zeigt jede Entscheidung, die auf dich wartet, mit der Zusammenfassung des Agenten.</figcaption>
+            </figure>
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="3 von 11">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/tasks.webp" alt="Das Aufgaben-Board von Opfold: die Spalten „Planning“, „Implementation“ und „Review“ mit Gruppen für die Workflow-Status sowie eine laufende Aufgabe mit den Schritten ihres Workflows." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/tasks.webp" alt="Das Aufgaben-Board von Opfold: die Spalten „Planning“, „Implementation“ und „Review“ mit Gruppen für die Workflow-Status sowie eine laufende Aufgabe mit den Schritten ihres Workflows." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Verfolge jede Aufgabe.</strong> Das Board zeigt jede Aufgabe in ihrer Spalte. Eine laufende Aufgabe zeigt die Schritte ihres Workflows.</figcaption>
+            </figure>
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="4 von 11">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/workflows.webp" alt="Der Workflow-Editor von Opfold: ein Gate mit den Entscheidungen „Approve“, „Rework“ und „Stop“, ein Weg für jede Entscheidung und ein laufender Schritt." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/workflows.webp" alt="Der Workflow-Editor von Opfold: ein Gate mit den Entscheidungen „Approve“, „Rework“ und „Stop“, ein Weg für jede Entscheidung und ein laufender Schritt." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Baue den Ablauf.</strong> Schritte, Gates und Wege in einem visuellen Editor. Jeder Workflow ist eine Datei in deinem Ordner.</figcaption>
+            </figure>
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="5 von 11">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/schedules.webp" alt="Die Zeitpläne von Opfold: eine Chat-Session jeden Werktag um 08:30, ein nächtliches Review, ein wöchentlicher Statusbericht und eine Session, die einmal läuft." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/schedules.webp" alt="Die Zeitpläne von Opfold: eine Chat-Session jeden Werktag um 08:30, ein nächtliches Review, ein wöchentlicher Statusbericht und eine Session, die einmal läuft." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Richte es einmal ein.</strong> Ein Prompt jeden Werktag um 08:30, ein Review jede Nacht. Opfold startet die Arbeit pünktlich.</figcaption>
+            </figure>
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="6 von 11">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/knowledge.webp" alt="Eine Frage an die Wissensbasis in Opfold mit einer Antwort und ihren Quellen." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/knowledge.webp" alt="Eine Frage an die Wissensbasis in Opfold mit einer Antwort und ihren Quellen." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Befrage deine Notizen.</strong> Jede Antwort nennt ihre Quellen, damit du sie prüfen kannst.</figcaption>
+            </figure>
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="7 von 11">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/session.webp" alt="Eine Chat-Session in Opfold: Der Agent liest eine Datei, ändert den Code, führt die Tests aus und schreibt seine Antwort mit einer Tabelle. Die Session ist in der Gruppe „Checkout“." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/session.webp" alt="Eine Chat-Session in Opfold: Der Agent liest eine Datei, ändert den Code, führt die Tests aus und schreibt seine Antwort mit einer Tabelle. Die Session ist in der Gruppe „Checkout“." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Arbeite mit dem Agenten deiner Wahl.</strong> Eine Session zeigt jeden Schritt des Agenten: die Dateien, die er liest, die Änderungen, die er macht, und die Tests, die er ausführt.</figcaption>
+            </figure>
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="8 von 11">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/room.webp" alt="Ein Teamraum in Opfold: Die Mitglieder des Checkout Teams diskutieren das Zahlungsformular einer Aufgabe. Ein Mitglied schreibt einen Einwand, ein anderes Mitglied ein Veto. Das Whiteboard rechts zeigt die Ideen und ein Diagramm." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/room.webp" alt="Ein Teamraum in Opfold: Die Mitglieder des Checkout Teams diskutieren das Zahlungsformular einer Aufgabe. Ein Mitglied schreibt einen Einwand, ein anderes Mitglied ein Veto. Das Whiteboard rechts zeigt die Ideen und ein Diagramm." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Lass ein Team entscheiden.</strong> Agenten mit verschiedenen Personas diskutieren eine Aufgabe in einem Raum. Der Lead entscheidet, und das Whiteboard hält die Ideen fest.</figcaption>
+            </figure>
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="9 von 11">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/atlassian.webp" alt="Eine Chat-Session des Atlassian-Plugins in Opfold: Der Agent zeigt die Werte eines neuen Jira-Tickets, legt das Ticket nach der Bestätigung an und trägt den Schlüssel in den Entwurf ein. Der Entwurf zeigt den Schlüssel WEB-160 als Link." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/atlassian.webp" alt="Eine Chat-Session des Atlassian-Plugins in Opfold: Der Agent zeigt die Werte eines neuen Jira-Tickets, legt das Ticket nach der Bestätigung an und trägt den Schlüssel in den Entwurf ein. Der Entwurf zeigt den Schlüssel WEB-160 als Link." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Bring das Ergebnis nach Jira.</strong> Schlägt eine Antwort ein Ticket vor, bekommt sie eine Schaltfläche. Der Agent schreibt den Entwurf und legt das Ticket nach deiner Bestätigung an.</figcaption>
+            </figure>
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="10 von 11">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/monitor.webp" alt="Der KI-Monitor von Opfold: die Limits von zwei Agenten mit einer Farbe für jede Session." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/monitor.webp" alt="Der KI-Monitor von Opfold: die Limits von zwei Agenten mit einer Farbe für jede Session." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Behalte deine Limits im Blick.</strong> Die Nutzung jedes Abos, der Zeitpunkt des nächsten Resets und die Session, die am meisten verbraucht hat.</figcaption>
+            </figure>
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="11 von 11">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/git.webp" alt="Das Git-Plugin von Opfold: drei geänderte Dateien, der Diff einer Datei und eine Commit-Nachricht." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/git.webp" alt="Das Git-Plugin von Opfold: drei geänderte Dateien, der Diff einer Datei und eine Commit-Nachricht." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Committe das Ergebnis.</strong> Sieh dir jede geänderte Datei und ihren Diff an. Schreibe die Nachricht und committe, ohne die App zu wechseln.</figcaption>
+            </figure>
+          </div>
+            <!-- The arrows at the sides repeat the arrows below the carousel for a pointer. The keyboard and a screen reader use the arrows below. -->
+            <div class="c-carousel__sides">
+              <button class="c-carousel__arrow is-previous" type="button" data-carousel-action="previous" aria-hidden="true" tabindex="-1">
+                <svg class="c-icon" aria-hidden="true"><use href="../icons.svg#chevron-left" /></svg>
+              </button>
+              <button class="c-carousel__arrow is-next" type="button" data-carousel-action="next" aria-hidden="true" tabindex="-1">
+                <svg class="c-icon" aria-hidden="true"><use href="../icons.svg#chevron-right" /></svg>
+              </button>
+            </div>
+          </div>
+          <div class="c-carousel__controls">
+            <button class="c-carousel__button" type="button" data-carousel-action="previous" aria-label="Vorherige Ansicht">
+              <svg class="c-icon c-carousel__icon" aria-hidden="true"><use href="../icons.svg#chevron-left" /></svg>
+            </button>
+            <div class="c-carousel__dots" role="group" aria-label="Ansicht auswählen">
+              <button class="c-carousel__dot is-active" type="button" aria-label="Heute" aria-current="true"></button>
+              <button class="c-carousel__dot" type="button" aria-label="Eingang" aria-current="false"></button>
+              <button class="c-carousel__dot" type="button" aria-label="Aufgaben-Board" aria-current="false"></button>
+              <button class="c-carousel__dot" type="button" aria-label="Workflows" aria-current="false"></button>
+              <button class="c-carousel__dot" type="button" aria-label="Zeitpläne" aria-current="false"></button>
+              <button class="c-carousel__dot" type="button" aria-label="Wissenssuche" aria-current="false"></button>
+              <button class="c-carousel__dot" type="button" aria-label="Session" aria-current="false"></button>
+              <button class="c-carousel__dot" type="button" aria-label="Teamraum" aria-current="false"></button>
+              <button class="c-carousel__dot" type="button" aria-label="Jira" aria-current="false"></button>
+              <button class="c-carousel__dot" type="button" aria-label="KI-Monitor" aria-current="false"></button>
+              <button class="c-carousel__dot" type="button" aria-label="Git" aria-current="false"></button>
+            </div>
+            <button class="c-carousel__button" type="button" data-carousel-action="next" aria-label="Nächste Ansicht">
+              <svg class="c-icon c-carousel__icon" aria-hidden="true"><use href="../icons.svg#chevron-right" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="c-section c-section--centered r-container" id="start" aria-labelledby="start-title">
+        <p class="c-section__eyebrow">Vault-Starter</p>
+        <h2 class="c-section__title" id="start-title">Starte mit einem Vault, der zu deiner Arbeit passt</h2>
+        <p class="c-section__text">
+          Wähle einen Starter für deine Art der Arbeit. Opfold legt die Ordner, Skills und Plugins des Vaults an. Du beantwortest
+          ein paar Fragen und prüfst die Einrichtung, bevor der Vault entsteht.
+        </p>
+        <div class="c-carousel" role="region" aria-roledescription="Karussell" aria-label="Vault erstellen">
+          <div class="c-carousel__stage">
+          <div class="c-carousel__track">
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="1 von 2">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/starter-choose.webp" alt="Der Start eines neuen Vaults in Opfold: vier Starter als Karten, und die Karte „Student“ ist gewählt." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/starter-choose.webp" alt="Der Start eines neuen Vaults in Opfold: vier Starter als Karten, und die Karte „Student“ ist gewählt." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Wähle einen Starter.</strong> Entwicklung, Produktmanagement, Studium oder Privatleben. Jeder Starter passt zu einer Art der Arbeit.</figcaption>
+            </figure>
+            <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="2 von 2">
+              <div class="c-carousel__frame">
+                <img class="c-carousel__image is-app-dark" src="../images/dark/starter-setup.webp" alt="Der Schritt „Folder and name“ eines neuen Vaults in Opfold: der Ordner, der Name und das Panel „Your setup“ mit den Ordnern des Starters." width="2360" height="1480" loading="lazy" />
+                <img class="c-carousel__image is-app-light" src="../images/light/starter-setup.webp" alt="Der Schritt „Folder and name“ eines neuen Vaults in Opfold: der Ordner, der Name und das Panel „Your setup“ mit den Ordnern des Starters." width="2360" height="1480" loading="lazy" />
+              </div>
+              <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Benenne den Vault.</strong> Wähle einen leeren Ordner. Das Panel zeigt die Ordner, die der Vault bekommt, bevor du ihn anlegst.</figcaption>
+            </figure>
+          </div>
+            <div class="c-carousel__sides">
+              <button class="c-carousel__arrow is-previous" type="button" data-carousel-action="previous" aria-hidden="true" tabindex="-1">
+                <svg class="c-icon" aria-hidden="true"><use href="../icons.svg#chevron-left" /></svg>
+              </button>
+              <button class="c-carousel__arrow is-next" type="button" data-carousel-action="next" aria-hidden="true" tabindex="-1">
+                <svg class="c-icon" aria-hidden="true"><use href="../icons.svg#chevron-right" /></svg>
+              </button>
+            </div>
+          </div>
+          <div class="c-carousel__controls">
+            <button class="c-carousel__button" type="button" data-carousel-action="previous" aria-label="Vorherige Ansicht">
+              <svg class="c-icon c-carousel__icon" aria-hidden="true"><use href="../icons.svg#chevron-left" /></svg>
+            </button>
+            <div class="c-carousel__dots" role="group" aria-label="Ansicht auswählen">
+              <button class="c-carousel__dot is-active" type="button" aria-label="Starter wählen" aria-current="true"></button>
+              <button class="c-carousel__dot" type="button" aria-label="Vault benennen" aria-current="false"></button>
+            </div>
+            <button class="c-carousel__button" type="button" data-carousel-action="next" aria-label="Nächste Ansicht">
+              <svg class="c-icon c-carousel__icon" aria-hidden="true"><use href="../icons.svg#chevron-right" /></svg>
+            </button>
+          </div>
+        </div>
+        <ul class="c-checks c-checks--row">
+          <li class="c-checks__item">Vier Starter, auf Englisch und auf Deutsch</li>
+          <li class="c-checks__item">Ordner, Skills und Plugins für jede Art der Arbeit</li>
+          <li class="c-checks__item">Ein paar Fragen, und jede Frage hat eine Standardantwort</li>
+          <li class="c-checks__item">Eine Prüfung jeder Wahl, bevor du den Vault anlegst</li>
+        </ul>
+      </section>
+
+      <section class="c-section c-section--split r-container" id="bundles" aria-labelledby="bundles-title">
+        <div class="c-section__column">
+          <p class="c-section__eyebrow">Bundles</p>
+          <h2 class="c-section__title" id="bundles-title">Füge in einem Schritt eine Gruppe von Skills hinzu</h2>
+          <p class="c-section__text">
+            Ein Bundle fügt Skills, Prompt-Vorlagen, Workflows, Plugin-Einstellungen und Zeitpläne in deinen Vault. Du siehst jedes
+            Element, bevor die Installation beginnt.
+          </p>
+          <ul class="c-checks">
+            <li class="c-checks__item">Nimm ein Bundle aus dem Katalog, aus einer Repository-Adresse oder aus einem Ordner</li>
+            <li class="c-checks__item">Jedes Element zeigt seine Risikostufe, bevor du installierst</li>
+            <li class="c-checks__item">Schalte jedes Element aus, das du nicht brauchst</li>
+            <li class="c-checks__item">Ein Bundle mit Code braucht deine Bestätigung</li>
+            <li class="c-checks__item">Eine Datei, die du geändert hast, bleibt beim Update, wie sie ist</li>
+          </ul>
+        </div>
+        <div class="c-section__column">
+          <figure class="c-shot">
+            <img class="c-shot__image is-app-dark" src="../images/dark/bundle-preview.webp" alt="Die Vorschau des Bundles „Learning“ in Opfold: der Skill tutor, zwei Prompt-Vorlagen, zwei Plugins, die sich einschalten, und ein Zeitplan mit einer Warnung zu Code." width="2360" height="1760" loading="lazy" />
+            <img class="c-shot__image is-app-light" src="../images/light/bundle-preview.webp" alt="Die Vorschau des Bundles „Learning“ in Opfold: der Skill tutor, zwei Prompt-Vorlagen, zwei Plugins, die sich einschalten, und ein Zeitplan mit einer Warnung zu Code." width="2360" height="1760" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="c-statement" aria-label="Slogan">
+        <p class="c-statement__text r-container">Dein Agent. Deine Dateien. <span class="c-statement__accent">Deine Regeln.</span></p>
+      </section>
+
+      <section class="c-section r-container" id="features" aria-labelledby="features-title">
+        <p class="c-section__eyebrow">Funktionen</p>
+        <h2 class="c-section__title" id="features-title">Alles für deinen Tag. In einer App.</h2>
+        <p class="c-section__text">
+          Notizen, Aufgaben, Chats und Automatisierungen arbeiten mit denselben Dateien. So kennen deine Agenten deine Notizen, und deine
+          Automatisierungen nutzen deine Agenten.
+        </p>
+        <ul class="c-features">
+          <li class="c-feature c-feature--visual">
+            <div class="c-feature__visual" aria-hidden="true">
+              <svg class="c-feature__art" viewBox="0 0 360 216">
+                <path class="c-feature__line" d="M110 108 H150" />
+                <path class="c-feature__line is-accent" d="M206 108 C232 108 230 52 256 52" />
+                <path class="c-feature__line" d="M206 108 H256" />
+                <path class="c-feature__line" d="M206 108 C232 108 230 164 256 164" />
+                <rect class="c-feature__shape" x="30" y="86" width="80" height="44" rx="8" />
+                <text class="c-feature__label" x="70" y="112" text-anchor="middle">PLAN</text>
+                <path class="c-feature__shape is-accent" d="M178 80 L206 108 L178 136 L150 108 Z" />
+                <text class="c-feature__label is-accent" x="178" y="158" text-anchor="middle">GATE</text>
+                <rect class="c-feature__shape is-accent" x="256" y="34" width="84" height="36" rx="8" />
+                <text class="c-feature__label is-accent" x="298" y="56" text-anchor="middle">FREIGABE</text>
+                <rect class="c-feature__shape" x="256" y="90" width="84" height="36" rx="8" />
+                <text class="c-feature__label" x="298" y="112" text-anchor="middle">NACHARBEIT</text>
+                <rect class="c-feature__shape" x="256" y="146" width="84" height="36" rx="8" />
+                <text class="c-feature__label" x="298" y="168" text-anchor="middle">STOPP</text>
+              </svg>
+            </div>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/workflows.html">Workflows mit Gates<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Planen, umsetzen, prüfen und korrigieren in einem Lauf. An einem Gate wartet der Lauf auf deine Entscheidung.</p>
+          </li>
+          <li class="c-feature c-feature--visual">
+            <div class="c-feature__visual" aria-hidden="true">
+              <svg class="c-feature__art" viewBox="0 0 360 216">
+                <rect class="c-feature__shape" x="40" y="30" width="96" height="120" rx="8" />
+                <rect class="c-feature__shape" x="54" y="44" width="96" height="120" rx="8" />
+                <rect class="c-feature__shape" x="68" y="58" width="96" height="120" rx="8" />
+                <path class="c-feature__line" d="M82 82 H150 M82 96 H140 M82 110 H146 M82 124 H130" />
+                <path class="c-feature__line is-accent" d="M82 146 H150" />
+                <path class="c-feature__line is-accent is-dashed" d="M164 146 C188 146 196 132 216 132" />
+                <rect class="c-feature__shape" x="204" y="52" width="128" height="104" rx="10" />
+                <path class="c-feature__line" d="M218 76 H318 M218 90 H300 M218 104 H312" />
+                <rect class="c-feature__shape is-accent" x="216" y="122" width="34" height="20" rx="10" />
+                <text class="c-feature__label is-accent" x="233" y="136" text-anchor="middle">[1]</text>
+                <rect class="c-feature__shape is-accent" x="256" y="122" width="34" height="20" rx="10" />
+                <text class="c-feature__label is-accent" x="273" y="136" text-anchor="middle">[2]</text>
+                <text class="c-feature__label" x="268" y="42" text-anchor="middle">ANTWORT</text>
+                <text class="c-feature__label" x="102" y="200" text-anchor="middle">DEINE NOTIZEN</text>
+              </svg>
+            </div>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/knowledge-base.html">Wissen mit Quellen<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Befrage deine Notizen mit deinen eigenen Worten. Jede Antwort nennt ihre Quellen, damit du sie prüfen kannst.</p>
+          </li>
+          <li class="c-feature c-feature--visual">
+            <div class="c-feature__visual" aria-hidden="true">
+              <svg class="c-feature__art" viewBox="0 0 360 216">
+                <path class="c-feature__line" d="M96 62 C106 62 104 74 112 74" />
+                <path class="c-feature__line" d="M96 154 C106 154 104 142 112 142" />
+                <path class="c-feature__line is-accent" d="M264 108 H248" />
+                <rect class="c-feature__shape" x="112" y="30" width="136" height="156" rx="10" />
+                <circle class="c-feature__dot" cx="126" cy="44" r="3" />
+                <circle class="c-feature__dot" cx="136" cy="44" r="3" />
+                <circle class="c-feature__dot" cx="146" cy="44" r="3" />
+                <rect class="c-feature__shape is-accent" x="168" y="60" width="66" height="22" rx="11" />
+                <rect class="c-feature__shape" x="126" y="92" width="88" height="36" rx="12" />
+                <rect class="c-feature__shape is-accent" x="180" y="138" width="54" height="22" rx="11" />
+                <rect class="c-feature__shape" x="12" y="48" width="84" height="28" rx="14" />
+                <text class="c-feature__label" x="54" y="66" text-anchor="middle">CLAUDE</text>
+                <rect class="c-feature__shape" x="12" y="140" width="84" height="28" rx="14" />
+                <text class="c-feature__label" x="54" y="158" text-anchor="middle">CODEX</text>
+                <rect class="c-feature__shape is-accent" x="264" y="94" width="86" height="28" rx="14" />
+                <text class="c-feature__label is-accent" x="307" y="112" text-anchor="middle">LOKALES LLM</text>
+              </svg>
+            </div>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/chat.html">Ein Chat für jeden Agenten<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">
+              Wechsle Agent und Modell bei jeder Nachricht. Gruppiere die Sessions eines Themas und setze eine volle Session
+              in einer neuen fort.
+            </p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#tool" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/plugin-local-llm.html">Lokaler Agent mit Werkzeugen<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Installiere ein Modell für llama.cpp in den Einstellungen. Opfold gibt ihm die Werkzeuge, um deine Dateien zu lesen, zu durchsuchen und zu ändern. Kein Text verlässt deinen Computer.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#loop" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/chat.html">Sessions, die weiterlaufen<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Ist das Kontextfenster zu 80 % voll, setzt du die Session in einem neuen Teil fort, mit einer Zusammenfassung oder der letzten Antwort. Mit der Schleifen-Schaltfläche macht Opfold das automatisch.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#eye" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/chat.html">Kontext im Griff<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Ein Ring zeigt, wie voll das Kontextfenster ist. Die erste Nachricht zu einer Aufgabe bekommt ihre Pfade, ihren Status und ihre Prüfungen mit.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#schedulers" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/schedules.html">Geplante Sessions<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Lege Uhrzeit, Prompt und Modell fest. Die Session startet pünktlich und wartet in der Seitenleiste auf dich.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#tasks" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/tasks-and-projects.html">Aufgaben-Board<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Eine Spalte für jeden Aufgabenstatus, eine Gruppe für jeden Workflow-Status. Ziehst du eine Aufgabe in eine Spalte, kann das einen Workflow starten.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#calendar" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/today.html">Heute und der Morgenbericht<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Die Tagesnotiz, die Läufe der Nacht und jede Session des Tages. Eine gelöschte Session bleibt im Verlauf.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#bell" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/inbox-and-notices.html">Eingang und Meldungen<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Offene Entscheidungen, fehlgeschlagene und beendete Läufe. Die Menüleiste zeigt sie dir, auch wenn du in einer anderen App arbeitest.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#gauge" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/ai-monitor.html">KI-Monitor<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Die Limits jedes Abos und die Session, die am meisten verbraucht hat. Ein Lauf, der an einem Limit stoppt, geht später weiter.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#skills" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/skills.html">Skills mit Versionen<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Erweitere einen geteilten Skill mit den Regeln deines Vaults. Sieh dir jede Änderung des geteilten Skills Zeile für Zeile an.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#branch" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/plugin-git.html">Code-Änderungen<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Sieh jede geänderte Datei, schreibe die Nachricht und committe in der App. Jede Aufgabe kann eine eigene Kopie des Codes haben.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#atlassian" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/plugin-atlassian.html">Jira und Confluence<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Übernimm ein Jira-Ticket in eine Aufgabe, mach aus einem Vorschlag des Agenten ein neues Ticket und verschiebe das Ticket über das Aufgaben-Board.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#team" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/teams.html">Agenten-Teams<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Mitglieder mit verschiedenen Personas und Modellen diskutieren eine Aufgabe in einem Raum. Der Lead entscheidet und beantwortet jedes Veto.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#file" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/vault.html#dateien-in-der-app">Aktionen für jede Datei<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Starte eine Session oder einen Workflow aus einer offenen Datei, exportiere sie als PDF, benenne sie um oder lege sie in den Papierkorb.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#settings" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="./docs/settings.html#tastenkuerzel">Deine Tastenkürzel<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Nimm für jedes globale Tastenkürzel eine neue Taste auf. ⌥⌫ und Ctrl+Tab zeigen die Datei, die davor offen war.</p>
+          </li>
+          <li class="c-feature">
+            <span class="c-feature__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#plugins" /></svg></span>
+            <h3 class="c-feature__title">
+              <a class="c-feature__link" href="#plugins">Plugins<svg class="c-icon c-feature__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></a>
+            </h3>
+            <p class="c-feature__text">Reviews von Pull Requests, das Gedächtnis deiner Agenten, PDF-Export und mehr. Füge dein eigenes Plugin über eine Repository-Adresse oder aus einem Ordner hinzu.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="c-statement" aria-label="Slogan">
+        <p class="c-statement__text r-container">Automatisiere die Routine. <span class="c-statement__accent">Behalte die Entscheidungen.</span></p>
+      </section>
+
+      <div class="c-spotlight" id="teams">
+        <section class="c-spotlight__inner c-section r-container" aria-labelledby="teams-title">
+          <p class="c-section__eyebrow"><span class="c-badge">Neu</span>Teams</p>
+          <h2 class="c-section__title" id="teams-title">Gib eine schwere Frage an ein Team von Agenten</h2>
+          <p class="c-section__text">
+            Ein Team hat Mitglieder mit verschiedenen Personas und Modellen. Die Mitglieder diskutieren eine Aufgabe in
+            einem Raum, und der Lead entscheidet. Du verfolgst die Diskussion, du beantwortest die Fragen der Mitglieder,
+            und du liest den Grund jeder Entscheidung.
+          </p>
+          <ul class="c-members" aria-label="Die Mitglieder eines Teams">
+            <li class="c-member">
+              <span class="c-member__avatar is-tone-accent" aria-hidden="true">AR</span>
+              <span class="c-member__role">Lead</span>
+              <h3 class="c-member__name">architect</h3>
+              <p class="c-member__persona">Principal Architect</p>
+              <p class="c-member__agent">claude · opus</p>
+            </li>
+            <li class="c-member">
+              <span class="c-member__avatar is-tone-info" aria-hidden="true">FR</span>
+              <h3 class="c-member__name">frontend</h3>
+              <p class="c-member__persona">React Expert</p>
+              <p class="c-member__agent">codex · Standardmodell</p>
+            </li>
+            <li class="c-member">
+              <span class="c-member__avatar is-tone-special" aria-hidden="true">PA</span>
+              <h3 class="c-member__name">payments</h3>
+              <p class="c-member__persona">Backend Expert</p>
+              <p class="c-member__agent">claude · sonnet</p>
+            </li>
+            <li class="c-member">
+              <span class="c-member__avatar is-tone-success" aria-hidden="true">UX</span>
+              <h3 class="c-member__name">ux</h3>
+              <p class="c-member__persona">UX Writer</p>
+              <p class="c-member__agent">claude · sonnet</p>
+            </li>
+            <li class="c-member">
+              <span class="c-member__avatar is-tone-warning" aria-hidden="true">SC</span>
+              <span class="c-member__role">Scout</span>
+              <h3 class="c-member__name">scout</h3>
+              <p class="c-member__persona">Sammelt die Fakten</p>
+              <p class="c-member__agent">claude · haiku</p>
+            </li>
+          </ul>
+          <ol class="c-phases" aria-label="Die Runden eines Teamlaufs">
+            <li class="c-phases__item">
+              <h3 class="c-phases__title">Briefing</h3>
+              <p class="c-phases__text">Der Lead schreibt die Frage und den Rahmen der Arbeit.</p>
+            </li>
+            <li class="c-phases__item">
+              <h3 class="c-phases__title">Belege</h3>
+              <p class="c-phases__text">Der Scout sammelt die Fakten, bevor die Diskussion beginnt.</p>
+            </li>
+            <li class="c-phases__item">
+              <h3 class="c-phases__title">Positionen</h3>
+              <p class="c-phases__text">Jedes Mitglied schreibt eine Position. Kein Mitglied sieht vorher die anderen Positionen.</p>
+            </li>
+            <li class="c-phases__item">
+              <h3 class="c-phases__title">Kritik</h3>
+              <p class="c-phases__text">Jedes Mitglied liest die Positionen und schreibt einen Einwand, ein Veto oder „Kein Einwand“.</p>
+            </li>
+            <li class="c-phases__item is-accent">
+              <h3 class="c-phases__title">Entscheidung</h3>
+              <p class="c-phases__text">Der Lead entscheidet und beantwortet jedes Veto. Die Aufgabe behält die Entscheidung.</p>
+            </li>
+          </ol>
+          <div class="c-compare c-compare--wide">
+            <img class="c-compare__visual is-app-dark" src="../images/dark/room.webp" alt="Ein Teamraum in Opfold: Die Mitglieder diskutieren das Zahlungsformular einer Aufgabe, mit einem Einwand und einem Veto. Das Whiteboard rechts zeigt die Ideen und ein Diagramm." width="2360" height="1480" loading="lazy" />
+            <img class="c-compare__visual is-app-light" src="../images/light/room.webp" alt="Ein Teamraum in Opfold: Die Mitglieder diskutieren das Zahlungsformular einer Aufgabe, mit einem Einwand und einem Veto. Das Whiteboard rechts zeigt die Ideen und ein Diagramm." width="2360" height="1480" loading="lazy" />
+            <span class="c-compare__label">Teamraum</span>
+            <div class="c-compare__code">
+              <pre class="c-code" aria-label="Das Team als Datei und die Dateien eines Raums"><code>.opfold/teams/checkout-team.yaml
+────────────────────────────────
+name: Checkout Team
+lead: architect
+scout: scout
+budget:
+  maxRounds: 2
+  maxTokens: 400000
+members:
+  - architect
+  - frontend
+  - payments
+  - ux
+  - scout
+
+.opfold/rooms/task-015-…/
+├── room.jsonl
+└── whiteboard.md</code></pre>
+              <span class="c-compare__label">Teamdatei</span>
+            </div>
+          </div>
+          <p class="c-section__caption">Ein Team, zwei Ansichten: eine Datei in deinem Ordner und ein Raum mit der Diskussion und dem Whiteboard.</p>
+          <ul class="c-checks c-checks--row">
+            <li class="c-checks__item">Jedes Mitglied hat eine eigene Persona, einen eigenen Agenten und ein eigenes Modell</li>
+            <li class="c-checks__item">Ein Whiteboard mit den Ideen, den Diagrammen und den Entscheidungen</li>
+            <li class="c-checks__item">Die Mitglieder fragen einander, und sie fragen dich, wenn sie eine Antwort brauchen</li>
+            <li class="c-checks__item">Eine Nachricht an den Lead oder mit @ an ein Mitglied</li>
+            <li class="c-checks__item">Die Mitglieder lesen nur, bis du einem Mitglied erlaubst, Dateien zu ändern</li>
+            <li class="c-checks__item">Starte einen Raum aus dem Team, aus der Suche oder mit einem Zeitplan</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="c-section r-container" id="knowledge" aria-labelledby="knowledge-title">
+        <p class="c-section__eyebrow">Wissensbasis</p>
+        <h2 class="c-section__title" id="knowledge-title">Befrage deine Notizen. Erhalte Antworten mit Quellen.</h2>
+        <p class="c-section__text">
+          Deine Notizen, deine Entscheidungen und deine Projektdokumente sind eine Wissensbasis. Stelle eine Frage mit deinen eigenen
+          Worten. Die Antwort nennt jede Quelle, damit du sie prüfen kannst.
+        </p>
+        <div class="c-compare c-compare--wide">
+          <img class="c-compare__visual is-app-dark" src="../images/dark/knowledge.webp" alt="Eine Frage an die Wissensbasis in Opfold mit einer Antwort und ihren Quellen." width="2360" height="1480" loading="lazy" />
+          <img class="c-compare__visual is-app-light" src="../images/light/knowledge.webp" alt="Eine Frage an die Wissensbasis in Opfold mit einer Antwort und ihren Quellen." width="2360" height="1480" loading="lazy" />
+          <span class="c-compare__label">Wissenssuche</span>
+          <div class="c-compare__code">
+            <pre class="c-code" aria-label="Die Dateien der Wissensbasis in einem Ordner"><code>Website Relaunch/
+├── Website Relaunch.md
+├── tasks/
+│   ├── task-012 - New pricing page.md
+│   └── task-015 - Faster checkout.md
+└── llm-wiki/wiki/
+    ├── index.md
+    └── topics/
+        ├── checkout.md
+        ├── customer-interviews.md
+        └── pricing.md
+
+topics/checkout.md
+──────────────────
+# Checkout
+
+The checkout has two steps: the cart and the payment.
+The team removed the account step on 2026-11-04,
+because 38 % of the visitors left the page there.</code></pre>
+            <span class="c-compare__label">Dein Ordner</span>
+          </div>
+        </div>
+        <p class="c-section__caption">Eine Wissensbasis, zwei Ansichten: einfache Textdateien in deinem Ordner und eine Antwort mit ihren Quellen.</p>
+        <ul class="c-checks c-checks--row">
+          <li class="c-checks__item">Eine Wissensbasis für jedes Projekt und eine für den ganzen Vault</li>
+          <li class="c-checks__item">Antworten mit Verweisen auf die genauen Notizen</li>
+          <li class="c-checks__item">Ein Graph deiner Notizen und der Links zwischen ihnen</li>
+          <li class="c-checks__item">Eine Schaltfläche speichert eine gute Antwort als neuen Artikel</li>
+          <li class="c-checks__item">Deine Agenten lesen vor einer Aufgabe dasselbe Wissen</li>
+          <li class="c-checks__item">Jeder Artikel ist eine Datei, die du lesen und ändern kannst</li>
+        </ul>
+      </section>
+
+      <section class="c-section c-section--split r-container" id="workflows" aria-labelledby="workflows-title">
+        <div class="c-section__column">
+          <p class="c-section__eyebrow">Workflows mit Human in the Loop</p>
+          <h2 class="c-section__title" id="workflows-title">Die Agenten arbeiten. Du behältst die Kontrolle.</h2>
+          <p class="c-section__text">
+            Ein Workflow lässt deine Agenten Schritt für Schritt arbeiten: planen, umsetzen, prüfen und korrigieren. An einem Gate hält der Lauf an und wartet
+            auf dich. Deine Entscheidung bestimmt, welchen Weg der Lauf als Nächstes nimmt.
+          </p>
+          <ol class="c-steps">
+            <li class="c-steps__item">
+              <strong>Kenne den Plan vor dem Start.</strong> Opfold zeigt jeden Schritt, jeden Agenten und die Kosten des
+              letzten Laufs. Opfold prüft deine Einrichtung, bevor der Lauf startet. Entferne den Haken eines Schritts, und der Lauf überspringt ihn.
+            </li>
+            <li class="c-steps__item">
+              <strong>Entscheide am Gate.</strong> Du bekommst eine Meldung und liest das Ergebnis. Dann gibst du frei,
+              forderst Änderungen an oder triffst eine eigene Entscheidung.
+            </li>
+            <li class="c-steps__item">
+              <strong>Sieh dir jeden Schritt an.</strong> Du siehst das Ergebnis, die Dauer und die Kosten jedes Schritts. Du kannst einen Lauf
+              jederzeit stoppen und einen fehlgeschlagenen Lauf ab dem fehlgeschlagenen Schritt neu starten.
+            </li>
+          </ol>
+        </div>
+        <div class="c-section__column">
+          <div class="c-compare">
+            <img class="c-compare__visual is-app-dark" src="../images/dark/flow.webp" alt="Derselbe Workflow im visuellen Editor: ein Planungsschritt, ein Gate mit den Entscheidungen „Approve“, „Rework“ und „Stop“ sowie ein Weg für jede Entscheidung." width="1576" height="1450" loading="lazy" />
+            <img class="c-compare__visual is-app-light" src="../images/light/flow.webp" alt="Derselbe Workflow im visuellen Editor: ein Planungsschritt, ein Gate mit den Entscheidungen „Approve“, „Rework“ und „Stop“ sowie ein Weg für jede Entscheidung." width="1576" height="1450" loading="lazy" />
+            <span class="c-compare__label">Visueller Editor</span>
+            <div class="c-compare__code">
+              <pre class="c-code" aria-label="Der Workflow als Datei"><code>steps:
+  - id: planning
+    agent: claude
+    skillPrompt: Write the plan of the task.
+
+  - id: plan-approval
+    gate:
+      title: Is the plan final?
+      options:
+        - { id: approved, label: Approve, then: continue }
+        - { id: rework, label: Rework, then: continue }
+        - { id: stop, label: Stop, then: stop }
+
+  - id: implementing
+    agent: codex
+    skillPrompt: Implement the plan.
+    on: { plan-approval: approved }
+
+  - id: replanning
+    agent: claude
+    skillPrompt: Write the plan again.
+    on: { plan-approval: rework }
+
+  - id: reviewing
+    agent: claude
+    skillPrompt: Review the result.</code></pre>
+              <span class="c-compare__label">Workflow-Datei</span>
+            </div>
+          </div>
+          <p class="c-section__caption">Ein Workflow, zwei Ansichten: eine Datei, die du lesen kannst, und ein visueller Editor.</p>
+        </div>
+      </section>
+
+      <section class="c-section r-container" id="tasks" aria-labelledby="tasks-title">
+        <p class="c-section__eyebrow">Aufgaben und Zeitpläne</p>
+        <h2 class="c-section__title" id="tasks-title">Aufgaben, die fertig werden, während du weg bist</h2>
+        <p class="c-section__text">
+          Erstelle eine Aufgabe mit einem Formular und verfolge sie auf dem Board. Wechselt eine Aufgabe ihren Status, kann das einen Workflow
+          starten. Ein Zeitplan startet einen Workflow oder eine Chat-Session mit deinem Prompt zur festgelegten Uhrzeit.
+        </p>
+        <div class="c-compare c-compare--wide">
+          <img class="c-compare__visual is-app-dark" src="../images/dark/tasks.webp" alt="Das Aufgaben-Board von Opfold mit einer Spalte für jede Gruppe von Aufgabenstatus und dem Fortschritt eines Workflow-Laufs auf einer Aufgabenkarte." width="2360" height="1480" loading="lazy" />
+          <img class="c-compare__visual is-app-light" src="../images/light/tasks.webp" alt="Das Aufgaben-Board von Opfold mit einer Spalte für jede Gruppe von Aufgabenstatus und dem Fortschritt eines Workflow-Laufs auf einer Aufgabenkarte." width="2360" height="1480" loading="lazy" />
+          <span class="c-compare__label">Aufgaben-Board</span>
+          <div class="c-compare__code">
+            <pre class="c-code" aria-label="Eine Aufgabe als Datei"><code>---
+tags: [task]
+taskStatus: in-review
+id: task-012
+project: Website Relaunch
+created: 2026-11-10
+---
+
+# New pricing page
+
+## Goal
+
+The website shows three plans on one page.
+Each plan has a price per month and a price per year.
+
+## Acceptance criteria
+
+- [x] A visitor can compare the three plans.
+- [x] A visitor can change between month and year.
+- [ ] Each plan links to the checkout.</code></pre>
+            <span class="c-compare__label">Aufgabendatei</span>
+          </div>
+        </div>
+        <p class="c-section__caption">Eine Aufgabe, zwei Ansichten: eine Datei in deinem Ordner und eine Karte auf dem Board.</p>
+        <ul class="c-checks c-checks--row">
+          <li class="c-checks__item">Eine Spalte für jeden Aufgabenstatus und Gruppen für die Workflow-Status</li>
+          <li class="c-checks__item">Automatische Abläufe: Ein Status startet den passenden Workflow</li>
+          <li class="c-checks__item">Zeitpläne für einen Prompt jeden Morgen oder einen Workflow jede Nacht</li>
+          <li class="c-checks__item">Ein Morgenbericht mit den Läufen der Nacht</li>
+          <li class="c-checks__item">Der Fortschritt eines Laufs auf jeder Aufgabenkarte</li>
+          <li class="c-checks__item">Die Kosten jeder Aufgabe</li>
+        </ul>
+      </section>
+
+      <section class="c-section c-section--split r-container" id="limits" aria-labelledby="limits-title">
+        <div class="c-section__column">
+          <p class="c-section__eyebrow">KI-Monitor</p>
+          <h2 class="c-section__title" id="limits-title">Behalte deine Limits im Blick</h2>
+          <p class="c-section__text">
+            Jedes KI-Abo hat ein Limit. Der KI-Monitor zeigt, wie viel von jedem Limit übrig ist, wann es zurückgesetzt
+            wird und welche Session am meisten verbraucht hat.
+          </p>
+          <ul class="c-checks">
+            <li class="c-checks__item">Die Limits jedes Agenten in einer Ansicht</li>
+            <li class="c-checks__item">Eine Farbe für jede Session, damit du siehst, wo die Nutzung entsteht</li>
+            <li class="c-checks__item">Eine Warnung vor einem Lauf, wenn ein Limit fast erreicht ist</li>
+            <li class="c-checks__item">Ein Lauf, der an einem Limit gestoppt hat, läuft nach dem Zurücksetzen weiter</li>
+            <li class="c-checks__item">Der Wert deiner Wahl, immer in der Menüleiste</li>
+          </ul>
+        </div>
+        <div class="c-section__column">
+          <figure class="c-shot">
+            <img class="c-shot__image is-app-dark" src="../images/dark/usage.webp" alt="Der KI-Monitor von Opfold: die Limits von zwei Agenten als Balken mit einer Farbe für jede Session." width="1326" height="1320" loading="lazy" />
+            <img class="c-shot__image is-app-light" src="../images/light/usage.webp" alt="Der KI-Monitor von Opfold: die Limits von zwei Agenten als Balken mit einer Farbe für jede Session." width="1326" height="1320" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="c-section r-container" id="plugins" aria-labelledby="plugins-title">
+        <p class="c-section__eyebrow">Plugins</p>
+        <h2 class="c-section__title" id="plugins-title">Schalte ein, was du brauchst</h2>
+        <p class="c-section__text">
+          Jedes Plugin bringt eine Ansicht, einen Agenten oder ein Werkzeug. Schalte ein Plugin ein oder aus, und ändere
+          die Reihenfolge der Symbole per Drag.
+        </p>
+        <ul class="c-plugins">
+            <li>
+              <a class="c-plugin" href="./docs/plugin-workflow-orchestrator.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#workflows" /></svg></span>
+                <span class="c-plugin__name">Workflow-Orchestrator<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Führt eine Workflow-Datei Schritt für Schritt aus, mit Gates, Verzweigungen und einem Verlauf der Läufe.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugin-agent-clis.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#terminal" /></svg></span>
+                <span class="c-plugin__name">Agent-CLIs<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Claude, Codex und Gemini über die Kommandozeilen-Tools auf deinem Computer.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugin-local-llm.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#monitor" /></svg></span>
+                <span class="c-plugin__name">Lokales LLM<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Ein Modell von llama.cpp auf deinem Computer. Kein Text verlässt ihn.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugin-litellm.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#link" /></svg></span>
+                <span class="c-plugin__name">LiteLLM<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Die Modelle eines LiteLLM-Proxys, mit dem Agenten von Opfold und seinen Werkzeugen.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugin-knowledge-search.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#search" /></svg></span>
+                <span class="c-plugin__name">Wissenssuche<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Findet die Notizen, die eine Frage beantworten, auch in einer anderen Sprache.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugin-knowledge-graph.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#grid" /></svg></span>
+                <span class="c-plugin__name">Wissensgraph<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Zeigt die Artikel einer Wissensbasis und die Links zwischen ihnen.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugin-pr-reviews.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#pull-request" /></svg></span>
+                <span class="c-plugin__name">PR-Reviews<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Prüft einen Pull Request und zeigt jeden Befund als Karte, die du posten kannst.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugin-atlassian.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#atlassian" /></svg></span>
+                <span class="c-plugin__name">Atlassian<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Übernimmt Jira-Tickets und Confluence-Seiten und macht aus einem Entwurf ein Ticket.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugin-git.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#branch" /></svg></span>
+                <span class="c-plugin__name">Git<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Zeigt jede geänderte Datei. Committe, pulle und pushe in der App. Jede Aufgabe kann eine eigene Kopie des Codes haben.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugin-today.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#calendar" /></svg></span>
+                <span class="c-plugin__name">Heute<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Ein Tag des Vaults auf einer Seite: die Tagesnotiz, die Läufe und die Sessions.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugin-memory.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#agent" /></svg></span>
+                <span class="c-plugin__name">Agentengedächtnis<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Zeigt die Anweisungsdateien und die Gedächtnisdateien jeder Agent-CLI.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugin-pdf-export.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#file" /></svg></span>
+                <span class="c-plugin__name">PDF-Export<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Speichert eine Notiz oder den Bericht eines Laufs als PDF-Datei.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugin-action-block.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#play" /></svg></span>
+                <span class="c-plugin__name">Aktionsblöcke<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Zeigt einen Codeblock einer Notiz als Button, so wird eine Notiz zum Runbook.</span>
+              </a>
+            </li>
+            <li>
+              <a class="c-plugin" href="./docs/plugins.html#plugins-mit-code">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#tool" /></svg></span>
+                <span class="c-plugin__name">Plugins mit Code<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Ein Plugin kann einen kleinen Dienst im Hintergrund ausführen. Opfold startet ihn in einer Sandbox unter macOS und Windows.</span>
+              </a>
+            </li>
+            <li class="c-plugins__item--wide">
+              <a class="c-plugin c-plugin--add" href="./docs/plugins.html">
+                <span class="c-plugin__icon"><svg class="c-icon" aria-hidden="true"><use href="../icons.svg#plugins" /></svg></span>
+                <span class="c-plugin__name">Dein eigenes Plugin<svg class="c-icon c-plugin__arrow" aria-hidden="true"><use href="../icons.svg#arrow-right" /></svg></span>
+                <span class="c-plugin__text">Füge ein Plugin über eine Repository-Adresse oder aus einem Ordner hinzu. Ein Plugin kann eine Ansicht, eine Aktion mit Formular, einen Agenten oder einen Renderer für einen Block deiner Notizen bringen.</span>
+              </a>
+            </li>
+        </ul>
+      </section>
+
+      <section class="c-section r-container" id="team" aria-labelledby="team-title">
+        <p class="c-section__eyebrow">Eine App für jede Rolle</p>
+        <h2 class="c-section__title" id="team-title">Für dich und dein Team</h2>
+        <div class="c-roles">
+          <article class="c-role">
+            <h3 class="c-role__title">Entwicklung</h3>
+            <ul class="c-role__list">
+              <li>Führe einen Plan, eine Umsetzung, ein Review und eine Korrektur als einen Workflow aus.</li>
+              <li>Lass ein Team von Agenten eine Lösung vor der Umsetzung diskutieren.</li>
+              <li>Wähle den besten Agenten und das beste Modell für jeden Schritt.</li>
+              <li>Prüfe einen Pull Request und lies jeden Befund als Karte.</li>
+              <li>Sieh dir die Änderungen an deinem Code an und committe sie in der App.</li>
+              <li>Nutze ein lokales Modell, das Dateien liest und ändert, auch ohne Netzwerk.</li>
+              <li>Nutze jede Funktion auch im Terminal.</li>
+            </ul>
+          </article>
+          <article class="c-role">
+            <h3 class="c-role__title">Projektmanagement</h3>
+            <ul class="c-role__list">
+              <li>Erstelle eine Aufgabe mit einem Formular und verfolge sie auf dem Board.</li>
+              <li>Entscheide an einem Gate, ohne den Code anzusehen. Das Gate zeigt die Dateien, die wichtig sind.</li>
+              <li>Lies die Entscheidung eines Teams und den Grund für jedes Veto.</li>
+              <li>Beginne den Tag mit dem Morgenbericht.</li>
+              <li>Stelle eine Frage zum Projekt und erhalte eine Antwort mit ihren Quellen.</li>
+              <li>Übernimm ein Jira-Ticket in eine Aufgabe und verschiebe das Ticket über das Board.</li>
+              <li>Sieh dir die Kosten jeder Aufgabe an.</li>
+            </ul>
+          </article>
+          <article class="c-role">
+            <h3 class="c-role__title">Dein Team</h3>
+            <ul class="c-role__list">
+              <li>Teile einen Ordner mit deinem Team. Jede Person arbeitet mit denselben Aufgaben und demselben Wissen.</li>
+              <li>Prüfe einen Workflow wie Code, denn ein Workflow ist eine Datei.</li>
+              <li>Schreibe einen Skill einmal, und jeder Agent im Team nutzt ihn.</li>
+              <li>Halte jede Entscheidung eines Gates im Protokoll des Laufs fest.</li>
+              <li>Jede Person nutzt ihre eigenen Agenten und ihre eigenen Abos.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <div class="c-spotlight" id="phone">
+        <section class="c-spotlight__inner c-section r-container" aria-labelledby="phone-title">
+          <p class="c-section__eyebrow"><span class="c-badge">Kommt bald</span>Handy-App</p>
+          <h2 class="c-section__title" id="phone-title">Deine Entscheidungen auf dem Handy</h2>
+          <p class="c-section__text">
+            Die Opfold-App für das Handy verbindet sich mit deinem Computer. Beantworte eine Frage von überall und verfolge deine
+            Läufe auf dem Sperrbildschirm. Die App ist noch nicht im App Store oder bei Google Play erhältlich.
+          </p>
+          <div class="c-carousel c-carousel--phone" role="region" aria-roledescription="Karussell" aria-label="Funktionen der Handy-App">
+            <div class="c-carousel__stage">
+            <div class="c-carousel__track">
+              <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="1 von 9">
+                <div class="c-carousel__frame">
+                  <div class="c-phone-stage">
+                    <img class="c-phone-stage__image is-app-dark" src="../images/dark/phone-home.webp" alt="Die Startansicht der Opfold-App auf dem Handy: der Computer „studio“, der Vault „Acme“, die Stream-Auswahl und die neuesten Meldungen der Sessions und Teams." width="603" height="1311" loading="lazy" />
+                    <img class="c-phone-stage__image is-app-light" src="../images/light/phone-home.webp" alt="Die Startansicht der Opfold-App auf dem Handy: der Computer „studio“, der Vault „Acme“, die Stream-Auswahl und die neuesten Meldungen der Sessions und Teams." width="603" height="1311" loading="lazy" />
+                  </div>
+                </div>
+                <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Dein Computer auf einen Blick.</strong> Die Startansicht zeigt den Computer, den Vault und die neuesten Meldungen deiner Sessions und Teams. Mit einem Tipp wechselst du den Vault.</figcaption>
+              </figure>
+              <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="2 von 9">
+                <div class="c-carousel__frame">
+                  <div class="c-phone-stage">
+                    <img class="c-phone-stage__image is-app-dark" src="../images/dark/phone-session.webp" alt="Eine Session in der Opfold-App auf dem Handy: Der Agent liest eine Datei, ändert den Code und startet die Tests. Seine Antwort hat eine Liste und eine Tabelle, darunter ist ein Feld für den nächsten Prompt." width="603" height="1311" loading="lazy" />
+                    <img class="c-phone-stage__image is-app-light" src="../images/light/phone-session.webp" alt="Eine Session in der Opfold-App auf dem Handy: Der Agent liest eine Datei, ändert den Code und startet die Tests. Seine Antwort hat eine Liste und eine Tabelle, darunter ist ein Feld für den nächsten Prompt." width="603" height="1311" loading="lazy" />
+                  </div>
+                </div>
+                <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Verfolge eine Session und antworte.</strong> Lies jeden Schritt des Agenten und seine Antwort. Schreib den nächsten Prompt auf dem Handy.</figcaption>
+              </figure>
+              <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="3 von 9">
+                <div class="c-carousel__frame">
+                  <div class="c-phone-stage">
+                    <img class="c-phone-stage__image is-app-dark" src="../images/dark/phone-menu.webp" alt="Das offene Menü der Opfold-App auf dem Handy mit den Bereichen Sessions, Agenten-Teams, Läufe, Aufgaben, Zeitpläne, Wissen, Lernkarten, Erfassen, Computer, Vaults, Nutzung und Einstellungen." width="603" height="1311" loading="lazy" />
+                    <img class="c-phone-stage__image is-app-light" src="../images/light/phone-menu.webp" alt="Das offene Menü der Opfold-App auf dem Handy mit den Bereichen Sessions, Agenten-Teams, Läufe, Aufgaben, Zeitpläne, Wissen, Lernkarten, Erfassen, Computer, Vaults, Nutzung und Einstellungen." width="603" height="1311" loading="lazy" />
+                  </div>
+                </div>
+                <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Öffne jeden Bereich über das Menü.</strong> Das Menü öffnet die Sessions, die Agenten-Teams, die Läufe, die Aufgaben, die Zeitpläne, die Wissensbasis und die Einstellungen des Computers.</figcaption>
+              </figure>
+              <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="4 von 9">
+                <div class="c-carousel__frame">
+                  <div class="c-phone-stage">
+                    <img class="c-phone-stage__image is-app-dark" src="../images/dark/phone-notices.webp" alt="Der Sperrbildschirm eines iPhones mit zwei Mitteilungen von Opfold: „Decision needed“ und „Workflow run finished“." width="603" height="1311" loading="lazy" />
+                    <img class="c-phone-stage__image is-app-light" src="../images/light/phone-notices.webp" alt="Der Sperrbildschirm eines iPhones mit zwei Mitteilungen von Opfold: „Decision needed“ und „Workflow run finished“." width="603" height="1311" loading="lazy" />
+                  </div>
+                </div>
+                <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Erfahre, wann eine Entscheidung wartet.</strong> Eine Mitteilung zeigt dir, wenn eine Entscheidung wartet, eine Session eine Antwort braucht oder ein Lauf endet.</figcaption>
+              </figure>
+              <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="5 von 9">
+                <div class="c-carousel__frame">
+                  <div class="c-phone-stage">
+                    <img class="c-phone-stage__image is-app-dark" src="../images/dark/phone-quick-answer.webp" alt="Eine Mitteilung von Opfold mit dem Text „Decision needed“ und den Buttons Approve und Reject." width="603" height="1311" loading="lazy" />
+                    <img class="c-phone-stage__image is-app-light" src="../images/light/phone-quick-answer.webp" alt="Eine Mitteilung von Opfold mit dem Text „Decision needed“ und den Buttons Approve und Reject." width="603" height="1311" loading="lazy" />
+                  </div>
+                </div>
+                <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Antworte mit einem Tipp.</strong> Genehmige oder lehne eine Entscheidung direkt in der Mitteilung ab. Eine Werkzeug-Anfrage erlaubst du einmal oder lehnst sie ab.</figcaption>
+              </figure>
+              <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="6 von 9">
+                <div class="c-carousel__frame">
+                  <div class="c-phone-stage">
+                    <img class="c-phone-stage__image is-app-dark" src="../images/dark/phone-faceid.webp" alt="Die Entscheidung „Is the plan final?“ in der Opfold-App auf dem Handy, während das Handy nach Face ID fragt." width="603" height="1311" loading="lazy" />
+                    <img class="c-phone-stage__image is-app-light" src="../images/light/phone-faceid.webp" alt="Die Entscheidung „Is the plan final?“ in der Opfold-App auf dem Handy, während das Handy nach Face ID fragt." width="603" height="1311" loading="lazy" />
+                  </div>
+                </div>
+                <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Bestätige mit Face ID oder dem Fingerabdruck.</strong> Das Handy fragt, bevor es ein Gate genehmigt oder ein Werkzeug erlaubt.</figcaption>
+              </figure>
+              <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="7 von 9">
+                <div class="c-carousel__frame">
+                  <div class="c-phone-stage">
+                    <img class="c-phone-stage__image is-app-dark" src="../images/dark/phone-connect.webp" alt="Die Ansicht „Connect this phone“ der Opfold-App auf dem Handy, mit den Schritten Anmelden, Plan wählen und Computer verbinden." width="603" height="1311" loading="lazy" />
+                    <img class="c-phone-stage__image is-app-light" src="../images/light/phone-connect.webp" alt="Die Ansicht „Connect this phone“ der Opfold-App auf dem Handy, mit den Schritten Anmelden, Plan wählen und Computer verbinden." width="603" height="1311" loading="lazy" />
+                  </div>
+                </div>
+                <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Erreiche deinen Computer aus jedem Netzwerk.</strong> Außerhalb deines Heimnetzwerks leitet ein Relay jede Nachricht weiter. Das Relay kann die Nachrichten nicht lesen.</figcaption>
+              </figure>
+              <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="8 von 9">
+                <div class="c-carousel__frame">
+                  <div class="c-phone-stage">
+                    <img class="c-phone-stage__image is-app-dark" src="../images/dark/phone-activity.webp" alt="Eine Live-Aktivität von Opfold auf dem Sperrbildschirm eines iPhones: der Lauf „Faster checkout“ bei Schritt 3 von 5." width="603" height="1311" loading="lazy" />
+                    <img class="c-phone-stage__image is-app-light" src="../images/light/phone-activity.webp" alt="Eine Live-Aktivität von Opfold auf dem Sperrbildschirm eines iPhones: der Lauf „Faster checkout“ bei Schritt 3 von 5." width="603" height="1311" loading="lazy" />
+                  </div>
+                </div>
+                <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Verfolge einen Lauf auf dem Sperrbildschirm.</strong> Eine Live-Aktivität zeigt den Schritt und den Status eines Laufs. Sie funktioniert auf dem iPhone.</figcaption>
+              </figure>
+              <figure class="c-carousel__slide" aria-roledescription="Folie" aria-label="9 von 9">
+                <div class="c-carousel__frame">
+                  <div class="c-phone-stage">
+                    <img class="c-phone-stage__image is-app-dark" src="../images/dark/phone-capture.webp" alt="Die Erfassen-Ansicht der Opfold-App auf dem Handy mit einer geteilten Idee und den Buttons für Session, Aufgabe und Notiz." width="603" height="1311" loading="lazy" />
+                    <img class="c-phone-stage__image is-app-light" src="../images/light/phone-capture.webp" alt="Die Erfassen-Ansicht der Opfold-App auf dem Handy mit einer geteilten Idee und den Buttons für Session, Aufgabe und Notiz." width="603" height="1311" loading="lazy" />
+                  </div>
+                </div>
+                <figcaption class="c-carousel__caption"><strong class="c-carousel__name">Teile Text in Opfold.</strong> Teile einen Text oder einen Link aus einer anderen App. Mach daraus eine Notiz, einen Prompt für eine Session oder das Ziel einer Aufgabe.</figcaption>
+              </figure>
+            </div>
+              <div class="c-carousel__sides">
+                <button class="c-carousel__arrow is-previous" type="button" data-carousel-action="previous" aria-hidden="true" tabindex="-1">
+                  <svg class="c-icon" aria-hidden="true"><use href="../icons.svg#chevron-left" /></svg>
+                </button>
+                <button class="c-carousel__arrow is-next" type="button" data-carousel-action="next" aria-hidden="true" tabindex="-1">
+                  <svg class="c-icon" aria-hidden="true"><use href="../icons.svg#chevron-right" /></svg>
+                </button>
+              </div>
+            </div>
+            <div class="c-carousel__controls">
+              <button class="c-carousel__button" type="button" data-carousel-action="previous" aria-label="Vorherige Ansicht">
+                <svg class="c-icon c-carousel__icon" aria-hidden="true"><use href="../icons.svg#chevron-left" /></svg>
+              </button>
+              <div class="c-carousel__dots" role="group" aria-label="Ansicht auswählen">
+                <button class="c-carousel__dot is-active" type="button" aria-label="Start" aria-current="true"></button>
+                <button class="c-carousel__dot" type="button" aria-label="Session" aria-current="false"></button>
+                <button class="c-carousel__dot" type="button" aria-label="Menü" aria-current="false"></button>
+                <button class="c-carousel__dot" type="button" aria-label="Entscheidungen" aria-current="false"></button>
+                <button class="c-carousel__dot" type="button" aria-label="Schnelle Antworten" aria-current="false"></button>
+                <button class="c-carousel__dot" type="button" aria-label="Face ID" aria-current="false"></button>
+                <button class="c-carousel__dot" type="button" aria-label="Jedes Netzwerk" aria-current="false"></button>
+                <button class="c-carousel__dot" type="button" aria-label="Sperrbildschirm" aria-current="false"></button>
+                <button class="c-carousel__dot" type="button" aria-label="Teilen" aria-current="false"></button>
+              </div>
+              <button class="c-carousel__button" type="button" data-carousel-action="next" aria-label="Nächste Ansicht">
+                <svg class="c-icon c-carousel__icon" aria-hidden="true"><use href="../icons.svg#chevron-right" /></svg>
+              </button>
+            </div>
+          </div>
+          <ul class="c-checks c-checks--row">
+            <li class="c-checks__item">Entscheidungen, Fragen und fertige Läufe als Mitteilungen</li>
+            <li class="c-checks__item">Genehmigen oder ablehnen mit einem Tipp</li>
+            <li class="c-checks__item">Face ID, Touch ID oder der Fingerabdruck für jede Entscheidung</li>
+            <li class="c-checks__item">Dein Computer aus jedem Netzwerk, mit verschlüsselten Nachrichten</li>
+            <li class="c-checks__item">Ein Lauf auf dem Sperrbildschirm, auf dem iPhone</li>
+            <li class="c-checks__item">Text oder einen Link in Opfold teilen</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="c-cta" id="download" aria-labelledby="download-title">
+        <div class="r-container">
+          <p class="c-cta__eyebrow">Lokal. Privat. Deins.</p>
+          <h2 class="c-cta__title" id="download-title">Starte heute mit Opfold</h2>
+          <p class="c-cta__text">Lade Opfold herunter, öffne einen Ordner und starte deinen ersten Workflow. Kein Konto. Keine Cloud. Kein Lock-in.</p>
+          <div class="c-downloads">
+            <a class="c-download" href="https://github.com/Veams/opfold.com/releases/latest/download/Opfold.dmg">
+              <span class="c-download__system">macOS</span>
+              <span class="c-download__file">Die .dmg-Datei für Apple Silicon herunterladen</span>
+            </a>
+            <a class="c-download" href="https://github.com/Veams/opfold.com/releases/latest/download/Opfold-Setup.exe">
+              <span class="c-download__system">Windows</span>
+              <span class="c-download__file">Die .exe-Datei herunterladen</span>
+            </a>
+          </div>
+          <p class="c-cta__note">Du brauchst einen KI-Agenten auf deinem Computer, zum Beispiel Claude Code, Codex oder ein lokales Modell.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="./docs/index.html">Dokumentation</a>
+        <a class="c-footer__link" href="./privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="./impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>
