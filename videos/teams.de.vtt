@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.918
+Ein Agenten-Team ist eine Gruppe von Agenten, die eine Aufgabe oder ein Ziel besprechen.
+
+00:00:05.918 --> 00:00:09.797
+Nutze ein Team für eine Frage mit mehr als einer guten Antwort.
+
+00:00:09.797 --> 00:00:12.259
+Öffne Agenten-Teams in der Seitenleiste.
+
+00:00:12.963 --> 00:00:17.185
+Ein Mitglied ist ein Agent mit einer Persona und einem Modell.
+
+00:00:17.185 --> 00:00:22.563
+Hier nutzt der Architekt Claude mit Opus, und der Frontend-Experte nutzt Codex.
+
+00:00:23.266 --> 00:00:26.329
+Wähle Neues Mitglied, um eines hinzuzufügen.
+
+00:00:26.329 --> 00:00:31.826
+Schreib die Id, und wähle die Persona, den Agenten, das Modell und den Aufwand.
+
+00:00:32.529 --> 00:00:37.195
+Ein Team nennt seine Mitglieder, seinen Lead und optional einen Scout.
+
+00:00:37.195 --> 00:00:40.329
+Der Lead schreibt das Briefing und entscheidet.
+
+00:00:40.329 --> 00:00:42.262
+Der Scout sammelt die Fakten.
+
+00:00:42.262 --> 00:00:45.329
+Das Budget begrenzt die Runden und die Tokens.
+
+00:00:46.032 --> 00:00:50.283
+Um einem Team Arbeit zu geben, wähle seine Play-Taste.
+
+00:00:50.283 --> 00:00:55.716
+Wähle eine Aufgabe oder ein Ziel, die Art der Arbeit und deine Frage.
+
+00:00:55.716 --> 00:01:00.992
+Die Aktion An ein Team geben einer Aufgabe öffnet denselben Dialog.
+
+00:01:01.696 --> 00:01:04.420
+Jeder Lauf eines Teams ist ein Raum.
+
+00:01:04.420 --> 00:01:10.249
+Der Tab Räume zeigt die Räume mit ihrem Team, ihrem Zustand und ihren Tokens.
+
+00:01:10.249 --> 00:01:11.536
+Öffne einen Raum.
+
+00:01:12.239 --> 00:01:15.570
+Oben stehen die Mitglieder und die Tokens des Budgets.
+
+00:01:15.570 --> 00:01:17.668
+Darunter zeigt der Chat jeden Zug.
+
+00:01:17.668 --> 00:01:23.839
+Der Lead schreibt das Briefing, der Scout bringt die Belege, und jede Stimme schreibt eine Position.
+
+00:01:24.541 --> 00:01:29.456
+In der Kritik schreibt jede Stimme einen Einwand, ein Veto oder keinen Einwand.
+
+00:01:29.456 --> 00:01:37.421
+Hier legt die UX-Autorin ein Veto gegen die gehostete Seite ein, weil eine Weiterleitung einen Schritt für den Kunden hinzufügt.
+
+00:01:38.125 --> 00:01:42.476
+Der Lead nimmt jedes Veto an oder überstimmt es, und nennt den Grund.
+
+00:01:42.476 --> 00:01:46.700
+Die Entscheidung eines Aufgaben-Raums kommt in die Datei decisions.
+
+00:01:46.700 --> 00:01:47.645
+md der Aufgabe.
+
+00:01:48.351 --> 00:01:49.415
+Du kannst mitreden.
+
+00:01:49.415 --> 00:01:54.516
+Schreib eine Nachricht an den Lead, oder tipp ein At-Zeichen, um ein Mitglied anzusprechen.
+
+00:01:54.516 --> 00:01:57.151
+Das Mitglied liest sie bei seinem nächsten Zug.
+
+00:01:57.857 --> 00:02:03.537
+Das Whiteboard enthält die Ideen, die Diagramme, die offenen Fragen und die Entscheidungen des Teams.
+
+00:02:04.240 --> 00:02:07.765
+Jetzt kennst du Aufgaben, Workflows und Agenten-Teams.
+
+00:02:07.765 --> 00:02:09.920
+Bündle deine Arbeit an einem Ort.

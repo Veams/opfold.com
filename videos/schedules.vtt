@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:07.298
+A schedule starts work at a time that you set: a chat session, a workflow run, or a team room.
+
+00:00:07.298 --> 00:00:09.540
+Open Schedulers in the sidebar.
+
+00:00:10.239 --> 00:00:13.140
+Each row starts with the time of the next run.
+
+00:00:13.140 --> 00:00:19.759
+Below the name, the row shows the rhythm and what the schedule starts, for example a workflow each night.
+
+00:00:20.459 --> 00:00:23.155
+The switch turns a schedule on or off.
+
+00:00:23.155 --> 00:00:25.283
+The play button starts it now.
+
+00:00:25.283 --> 00:00:27.339
+The badge opens the last run.
+
+00:00:28.041 --> 00:00:29.782
+Select New schedule.
+
+00:00:29.782 --> 00:00:35.263
+Under Start, select a chat session, a workflow, or a team room.
+
+00:00:35.263 --> 00:00:39.961
+A workflow needs a task, and a team room needs a team.
+
+00:00:40.663 --> 00:00:42.987
+For a chat session, write the prompt.
+
+00:00:42.987 --> 00:00:46.377
+Then select the agent, the model, and the permissions.
+
+00:00:46.377 --> 00:00:50.583
+Nobody watches a scheduled session, so Accept edits is the default.
+
+00:00:51.285 --> 00:01:00.569
+Under Repeat, select when the schedule starts: once, every day, every weekday, every week, or with a cron line.
+
+00:01:00.569 --> 00:01:04.165
+Then give the schedule a name, and save it.
+
+00:01:04.867 --> 00:01:07.077
+The new schedule is in the list.
+
+00:01:07.077 --> 00:01:09.424
+To try it, select its play button.
+
+00:01:09.424 --> 00:01:13.427
+The session starts, and the sidebar shows it with a clock.
+
+00:01:15.179 --> 00:01:17.634
+Opfold runs the schedules while it is open.
+
+00:01:17.634 --> 00:01:24.139
+In the settings of the schedules, a background process can also run the workflow schedules while Opfold is closed.
+
+00:01:24.840 --> 00:01:28.200
+The next video shows the Today view and the inbox.
