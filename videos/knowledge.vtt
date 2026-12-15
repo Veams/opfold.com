@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.906
+A knowledge base is a set of articles in your vault.
+
+00:00:03.906 --> 00:00:06.854
+Each project can have its own knowledge base.
+
+00:00:06.854 --> 00:00:08.820
+Open Knowledge in the sidebar.
+
+00:00:09.522 --> 00:00:11.068
+Browse shows the articles.
+
+00:00:11.068 --> 00:00:16.242
+Each article is a Markdown file, so you can read it and change it like each other note.
+
+00:00:16.944 --> 00:00:20.014
+The articles come from the sources of the project.
+
+00:00:20.014 --> 00:00:22.226
+Update from sources starts an agent.
+
+00:00:22.226 --> 00:00:26.464
+The agent reads the new and changed sources, and writes the articles.
+
+00:00:27.166 --> 00:00:32.145
+The search field finds articles by their meaning, not only by their words.
+
+00:00:32.145 --> 00:00:34.366
+The search runs on your computer.
+
+00:00:36.031 --> 00:00:40.243
+The graph shows the articles as points, and their links as lines.
+
+00:00:40.243 --> 00:00:42.511
+Select a point to open the article.
+
+00:00:43.213 --> 00:00:44.828
+In Ask, write a question.
+
+00:00:44.828 --> 00:00:48.511
+Opfold first searches the passages that fit the question.
+
+00:00:48.511 --> 00:00:51.613
+Then the agent answers only from these passages.
+
+00:00:55.675 --> 00:01:01.159
+The answer ends with the references: the articles that it used.
+
+00:01:01.159 --> 00:01:04.555
+Select a reference to open the article.
+
+00:01:05.256 --> 00:01:09.513
+Above the answer, select the knowledge base for the next question.
+
+00:01:09.513 --> 00:01:11.448
+Each question starts a thread.
+
+00:01:11.448 --> 00:01:15.576
+Ask a follow-up in the same thread, or select an earlier thread.
+
+00:01:16.282 --> 00:01:19.444
+To keep a good answer, select Save as an article.
+
+00:01:19.444 --> 00:01:25.962
+Opfold opens a chat with a prepared message, and the agent writes the answer into the knowledge base.
+
+00:01:26.664 --> 00:01:28.665
+The search runs on your computer.
+
+00:01:28.665 --> 00:01:34.184
+In the settings of the knowledge base, select the search model, and build the search index.
+
+00:01:34.888 --> 00:01:37.688
+The next video shows the skills of your agents.
