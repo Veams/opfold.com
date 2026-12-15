@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.495
+An agent team is a group of agents that discuss one task or one goal.
+
+00:00:05.495 --> 00:00:09.623
+Use a team for a question with more than one good answer.
+
+00:00:09.623 --> 00:00:11.940
+Open Agent teams in the sidebar.
+
+00:00:12.643 --> 00:00:15.934
+A member is an agent with a persona and a model.
+
+00:00:15.934 --> 00:00:21.283
+Here, the architect uses Claude with Opus, and the frontend expert uses Codex.
+
+00:00:21.986 --> 00:00:24.216
+Select New member to add one.
+
+00:00:24.216 --> 00:00:29.986
+Write the id, and select the persona, the agent, the model, and the effort.
+
+00:00:30.697 --> 00:00:34.541
+A team names its members, its lead, and an optional scout.
+
+00:00:34.541 --> 00:00:37.060
+The lead writes the brief and decides.
+
+00:00:37.060 --> 00:00:38.982
+The scout collects the facts.
+
+00:00:38.982 --> 00:00:41.897
+The budget limits the rounds and the tokens.
+
+00:00:42.601 --> 00:00:46.428
+To give work to a team, select its play button.
+
+00:00:46.428 --> 00:00:51.397
+Select a task or a goal, the kind of work, and your question.
+
+00:00:51.397 --> 00:00:56.121
+The action Give to a team of a task opens the same dialog.
+
+00:00:56.825 --> 00:00:59.302
+Each run of a team is a room.
+
+00:00:59.302 --> 00:01:05.879
+The Rooms tab lists the rooms with their team, their state, and their tokens.
+
+00:01:05.879 --> 00:01:06.905
+Open a room.
+
+00:01:07.610 --> 00:01:11.243
+The top shows the members and the tokens of the budget.
+
+00:01:11.243 --> 00:01:13.357
+Below, the chat shows each turn.
+
+00:01:13.357 --> 00:01:19.370
+The lead writes the brief, the scout brings the evidence, and each voice writes a position.
+
+00:01:20.075 --> 00:01:25.065
+In the critique, each voice writes an objection, a veto, or no objection.
+
+00:01:25.065 --> 00:01:31.355
+Here, the UX writer vetoes the hosted page, because a redirect adds a step for the customer.
+
+00:01:32.059 --> 00:01:36.649
+The lead accepts or overrules each veto, and names the reason.
+
+00:01:36.649 --> 00:01:40.869
+The decision of a task room goes into the file decisions.
+
+00:01:40.869 --> 00:01:41.979
+md of the task.
+
+00:01:42.684 --> 00:01:43.883
+You can take part.
+
+00:01:43.883 --> 00:01:48.542
+Write a message to the lead, or type an at sign to address one member.
+
+00:01:48.542 --> 00:01:51.004
+The member reads it at its next turn.
+
+00:01:51.710 --> 00:01:57.070
+The whiteboard holds the ideas, the diagrams, the open questions, and the decisions of the team.
+
+00:01:57.773 --> 00:02:01.241
+Now you know tasks, workflows, and agent teams.
+
+00:02:01.241 --> 00:02:03.453
+Fold your work into one place.

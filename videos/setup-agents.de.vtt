@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.177
+Opfold arbeitet mit den KI-Agenten auf deinem Computer.
+
+00:00:04.177 --> 00:00:09.460
+Bevor du startest, installiere Claude Code, Codex oder einen ähnlichen Agenten.
+
+00:00:10.163 --> 00:00:13.277
+Dann meldest du dich bei deinem Agenten an.
+
+00:00:13.277 --> 00:00:18.564
+Öffne das Terminal von Opfold mit Umschalt, Befehl, T, und starte Claude.
+
+00:00:18.564 --> 00:00:22.403
+Claude bittet dich, dich mit deinem Konto anzumelden.
+
+00:00:23.105 --> 00:00:25.711
+Nach der Anmeldung findet Opfold den Agenten.
+
+00:00:25.711 --> 00:00:28.549
+Dann wählst du die Modelle, die du nutzen willst.
+
+00:00:28.549 --> 00:00:32.486
+Öffne die Anbieter in den Einstellungen, und wähle Modelle erkennen.
+
+00:00:32.486 --> 00:00:35.265
+Opfold fragt jeden Agenten nach seinen Modellen.
+
+00:00:35.970 --> 00:00:39.487
+Füge jedes Modell hinzu, das du sehen willst.
+
+00:00:39.487 --> 00:00:44.098
+Hier fügen wir Opus und Sonnet für Claude hinzu, und GPT-5.
+
+00:00:44.098 --> 00:00:45.505
+5 Codex für Codex.
+
+00:00:45.505 --> 00:00:49.570
+Das Agenten-Menü zeigt nur diese sichtbaren Modelle.
+
+00:00:50.273 --> 00:00:51.553
+Dein Agent ist bereit.
+
+00:00:51.553 --> 00:00:54.753
+Schreib deine erste Nachricht, und der Agent antwortet.
+
+00:01:02.329 --> 00:01:08.027
+Jeder Chat kann einen anderen Agenten, ein anderes Modell und einen anderen Aufwand nutzen.
+
+00:01:08.027 --> 00:01:10.969
+Wähle sie im Agenten-Menü des Nachrichtenfelds.
+
+00:01:11.673 --> 00:01:15.210
+Du kannst den Anbieter auch in derselben Sitzung wechseln.
+
+00:01:15.210 --> 00:01:17.711
+Wähle Codex, und stell die nächste Frage.
+
+00:01:17.711 --> 00:01:22.713
+Opfold gibt die früheren Nachrichten an Codex, so geht der Chat ohne Lücke weiter.
+
+00:01:23.414 --> 00:01:27.015
+Opfold bereitet auch den Kontext für jeden Schritt vor.
+
+00:01:27.015 --> 00:01:36.707
+Wenn eine Nachricht eine Aufgabe nennt oder mit einem Skill-Befehl beginnt, fügt Opfold die Aufgabe, ihren Status und die Regeln des Schritts hinzu.
+
+00:01:36.707 --> 00:01:38.934
+Das Video über Aufgaben zeigt das.
+
+00:01:39.635 --> 00:01:42.515
+Das nächste Video zeigt die Grundlagen von Opfold.
