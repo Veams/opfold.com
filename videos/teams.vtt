@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.126
+An agent team is a group of agents with different personas and models.
+
+00:00:05.126 --> 00:00:09.025
+The members discuss a task in a room, and the lead decides.
+
+00:00:09.025 --> 00:00:11.140
+Open Agent teams in the sidebar.
+
+00:00:11.842 --> 00:00:14.028
+The area has three tabs.
+
+00:00:14.028 --> 00:00:16.396
+Rooms, Teams, and Members.
+
+00:00:16.396 --> 00:00:20.677
+Rooms lists each run of a team in three groups.
+
+00:00:20.677 --> 00:00:23.682
+Needs you, In work, and Finished.
+
+00:00:24.383 --> 00:00:25.994
+This room needs you.
+
+00:00:25.994 --> 00:00:31.876
+The UX writer of the Release Team asks which name the cheapest plan gets.
+
+00:00:31.876 --> 00:00:35.503
+The turn of the member waits for your answer.
+
+00:00:36.203 --> 00:00:39.175
+Rooms in work show the members that work now.
+
+00:00:39.175 --> 00:00:40.496
+Their avatars pulse.
+
+00:00:40.496 --> 00:00:44.523
+Here, the Checkout Team plans the cookie settings of task 17.
+
+00:00:47.052 --> 00:00:50.546
+A finished room holds the whole discussion as a chat.
+
+00:00:50.546 --> 00:00:53.250
+The step bar shows the phases of the run.
+
+00:00:53.250 --> 00:00:57.932
+The brief, the evidence, the positions, the critique, and the decision.
+
+00:00:58.634 --> 00:01:00.021
+The lead writes the brief.
+
+00:01:00.021 --> 00:01:01.728
+The scout collects the evidence.
+
+00:01:01.728 --> 00:01:04.394
+Then each member writes a position for its domain.
+
+00:01:08.302 --> 00:01:12.974
+In the critique, each member writes an objection, a veto, or no objection.
+
+00:01:12.974 --> 00:01:18.782
+Here, the UX writer vetoes the hosted page, because a redirect adds a step for the customer.
+
+00:01:19.486 --> 00:01:23.425
+The lead accepts or overrules each veto, and names the reason.
+
+00:01:23.425 --> 00:01:28.446
+The right column shows the members, the vetoes, and the whiteboard of the room.
+
+00:01:29.150 --> 00:01:30.348
+You can take part.
+
+00:01:30.348 --> 00:01:35.007
+Write a message to the lead, or type an at sign to address one member.
+
+00:01:35.007 --> 00:01:37.470
+The member reads it at its next turn.
+
+00:01:38.173 --> 00:01:44.339
+The whiteboard holds the ideas, the diagrams, the open questions, and the decisions of the team.
+
+00:01:44.339 --> 00:01:46.973
+It opens in the editor, next to the room.
+
+00:01:47.674 --> 00:01:50.132
+Teams shows each team as an organigram.
+
+00:01:50.132 --> 00:01:54.543
+The lead is on top, and the members are below it, each with its model.
+
+00:01:54.543 --> 00:01:56.874
+Select Give work to start a new room.
+
+00:02:00.252 --> 00:02:02.354
+Select the kind of work.
+
+00:02:02.354 --> 00:02:07.086
+Decide a question, Plan a task, or a kind of your own.
+
+00:02:07.086 --> 00:02:11.292
+Then select the task, and write the instruction.
+
+00:02:11.992 --> 00:02:14.937
+The summary shows each member with its model.
+
+00:02:14.937 --> 00:02:18.013
+Change the model of a member for this run only.
+
+00:02:18.013 --> 00:02:19.912
+The team file stays the same.
+
+00:02:20.615 --> 00:02:22.121
+Members shows a matrix.
+
+00:02:22.121 --> 00:02:26.314
+Each row is a member with its persona, its agent, and its model.
+
+00:02:26.314 --> 00:02:29.655
+Each column is a team, with the lead and the scout.
+
+00:02:30.354 --> 00:02:33.424
+The gear opens the settings of the agent teams.
+
+00:02:33.424 --> 00:02:38.194
+Teams sets the members, the lead, the scout, and the budget of each team.
+
+00:02:38.894 --> 00:02:42.366
+Kinds of work are Markdown files in the folder kinds.
+
+00:02:42.366 --> 00:02:47.934
+Each kind has a prompt, the phases of the run, and the members that can change files.
+
+00:02:48.634 --> 00:02:53.914
+Folder and whiteboard sets the folder of the teams, and the sections of a new whiteboard.
+
+00:02:54.615 --> 00:02:58.083
+Now you know tasks, workflows, and agent teams.
+
+00:02:58.083 --> 00:03:00.295
+Fold your work into one place.
