@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Write a plugin · Opfold documentation</title>
+    <meta name="description" content="Write a plugin: documentation of Opfold, the app that folds your work into one place." />
+    <link rel="icon" href="../favicon.ico?v=3" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../icon.svg?v=3" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/site-B0fMc9eM.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-CYW7fCOt.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Go to the content</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, start page">
+          <svg class="c-logo__mark" viewBox="0 0 150 104" aria-hidden="true"><use href="../icons.svg#logo" /></svg>
+          <svg class="c-logo__name" viewBox="0 0 179 104" aria-hidden="true"><use href="../icons.svg#logo-name" /></svg>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Why Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Tour</a>
+          <a class="c-nav__link" href="../index.html#features">Features</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Documentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../de/docs/plugin-development.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+        <button class="c-theme-switch" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Pages of the documentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-development.html" aria-current="page">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-terminal.html">Terminal</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-voice-input.html">Voice input</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Documentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-development.html" aria-current="page">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-terminal.html">Terminal</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-voice-input.html">Voice input</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Write a plugin</h1>
+<p>A plugin in your vault can run code. It can have a service that runs in the background, a view in the main area, or both. A plugin without code only changes the settings of Opfold. This page describes the files of a plugin with code and the rules that Opfold applies to it.</p>
+<p>The folder <code>examples/plugins/hello-service</code> in the repository of Opfold holds a complete example.</p>
+<h2 id="the-folder-of-a-plugin">The folder of a plugin</h2>
+<p>A plugin is a folder with the file <code>plugin.json</code> in its root folder. A plugin with code has two more files:</p>
+<pre><code>my-plugin/
+├── plugin.json
+├── service.js
+└── ui/
+    └── index.html
+</code></pre>
+<p>The file <code>plugin.json</code> of the example looks like this:</p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;hello-service&quot;,
+  &quot;name&quot;: &quot;Hello Service&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;description&quot;: &quot;An example of a plugin with code.&quot;,
+  &quot;enabledByDefault&quot;: false,
+  &quot;icon&quot;: &quot;beaker&quot;,
+  &quot;service&quot;: &quot;service.js&quot;,
+  &quot;ui&quot;: { &quot;title&quot;: &quot;Hello Service&quot;, &quot;entry&quot;: &quot;ui/index.html&quot; },
+  &quot;permissions&quot;: [&quot;vault.read:01 Inbox&quot;, &quot;events:files:changed&quot;, &quot;notify&quot;],
+  &quot;contributes&quot;: {}
+}
+</code></pre>
+<h3 id="manifest-fields">Manifest fields</h3>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>service</code></td>
+<td>The JavaScript file of the service, relative to the plugin folder, for example <code>service.js</code>.</td>
+</tr>
+<tr>
+<td><code>ui</code></td>
+<td>The view: <code>{ &quot;title&quot;: &quot;...&quot;, &quot;entry&quot;: &quot;ui/index.html&quot; }</code>. <code>entry</code> is one HTML file, relative to the plugin folder.</td>
+</tr>
+<tr>
+<td><code>permissions</code></td>
+<td>A list of texts. See the next table.</td>
+</tr>
+<tr>
+<td><code>author</code></td>
+<td>Optional. The author of the plugin. The search of the Opfold library shows it.</td>
+</tr>
+<tr>
+<td><code>keywords</code></td>
+<td>Optional. A list of search words. The search of the Opfold library finds the plugin by these words.</td>
+</tr>
+<tr>
+<td><code>icon</code></td>
+<td>Optional. The id of an icon of the app, for example <code>beaker</code>, <code>quote</code>, <code>puzzle</code>, <code>database</code>, <code>target</code>, <code>flag</code>, or <code>calendar</code>. The icon in the icon bar opens the view. An unknown id shows the plugin icon. <code>bolt</code> is reserved for the Actions menu of the app. The file <code>packages/desktop/src/shared/assets/ICONS.md</code> in the repository lists each id with its meaning.</td>
+</tr>
+</tbody></table></div>
+<p>Opfold checks the fields when it reads the plugin and when it installs the plugin. Opfold keeps the plugin off, and it shows an error, in these cases:</p>
+<ul>
+<li>A file path is absolute, or it has a <code>..</code> part.</li>
+<li>A permission is unknown.</li>
+<li>The <code>id</code> has characters other than small letters, digits, and hyphens.</li>
+</ul>
+<h2 id="permissions">Permissions</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>vault.read:&lt;folder&gt;</code></td>
+<td>The plugin reads the files of a folder of the vault, for example <code>vault.read:01 Inbox</code>.</td>
+</tr>
+<tr>
+<td><code>vault.write:&lt;folder&gt;</code></td>
+<td>The plugin reads and writes the files of a folder of the vault.</td>
+</tr>
+<tr>
+<td><code>events:&lt;name&gt;</code></td>
+<td>The plugin gets a core event. The names are <code>files:changed</code>, <code>chat:session-changed</code>, <code>inbox:changed</code>, and <code>pages:changed</code>.</td>
+</tr>
+<tr>
+<td><code>notify</code></td>
+<td>The plugin shows a notification.</td>
+</tr>
+<tr>
+<td><code>files.open</code></td>
+<td>The plugin opens a file of the vault in the file panel of the app.</td>
+</tr>
+<tr>
+<td><code>pages</code></td>
+<td>The plugin lists the interactive pages of the vault and their results.</td>
+</tr>
+<tr>
+<td><code>worktrees</code></td>
+<td>The plugin lists, measures, and removes the git worktrees of the project repositories. Git refuses a worktree with a changed file or a new file.</td>
+</tr>
+<tr>
+<td><code>actions.open</code></td>
+<td>The view of the plugin opens the form of an action of the same plugin. The user starts the action.</td>
+</tr>
+</tbody></table></div>
+<p>A folder is relative to the vault. A hidden folder, for example <code>.opfold</code> or <code>.git</code>, cannot be a permitted folder. The event <code>files:changed</code> gives only the changed files of the permitted folders. The event <code>pages:changed</code> has no content. It tells the plugin to read the list of the pages again.</p>
+<h2 id="contributes">Contributes</h2>
+<p>The object <code>contributes</code> of <code>plugin.json</code> adds parts to the app. A plugin without code can use it too. This example shows a plugin with one setting, one action, one card, and one prompt template:</p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;query-notes&quot;,
+  &quot;name&quot;: &quot;Query Notes&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;description&quot;: &quot;Runs the query of a note again.&quot;,
+  &quot;enabledByDefault&quot;: false,
+  &quot;contributes&quot;: {
+    &quot;settings&quot;: [
+      { &quot;key&quot;: &quot;connection&quot;, &quot;label&quot;: &quot;Connection&quot;, &quot;hint&quot;: &quot;The name of the MCP connection.&quot;, &quot;defaultValue&quot;: &quot;metabase&quot; }
+    ],
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;run&quot;,
+        &quot;title&quot;: &quot;Run queries&quot;,
+        &quot;description&quot;: &quot;Runs the query of each selected note and writes the result into the note.&quot;,
+        &quot;inputs&quot;: [
+          { &quot;key&quot;: &quot;queries&quot;, &quot;label&quot;: &quot;Query notes&quot;, &quot;placeholder&quot;: &quot;Search a note&quot;, &quot;required&quot;: true, &quot;kind&quot;: &quot;files&quot;, &quot;extensions&quot;: [&quot;md&quot;] }
+        ],
+        &quot;file&quot;: null,
+        &quot;prompt&quot;: &quot;Use the MCP connection {{setting.connection}}. Run the query of each of these notes:\n{{input.queries}}&quot;
+      }
+    ],
+    &quot;blocks&quot;: [
+      {
+        &quot;language&quot;: &quot;query&quot;,
+        &quot;titles&quot;: [&quot;{{field.name}}&quot;, &quot;Query&quot;],
+        &quot;meta&quot;: [&quot;Database {{field.database}}&quot;],
+        &quot;selectable&quot;: false,
+        &quot;sections&quot;: [{ &quot;label&quot;: &quot;SQL&quot;, &quot;part&quot;: 1, &quot;format&quot;: &quot;text&quot; }],
+        &quot;actions&quot;: [
+          { &quot;id&quot;: &quot;copy-sql&quot;, &quot;label&quot;: &quot;Copy SQL&quot;, &quot;kind&quot;: &quot;copy&quot;, &quot;value&quot;: &quot;{{part.1}}&quot; },
+          { &quot;id&quot;: &quot;run-again&quot;, &quot;label&quot;: &quot;Run again&quot;, &quot;kind&quot;: &quot;action&quot;, &quot;action&quot;: &quot;run&quot;, &quot;inputs&quot;: { &quot;queries&quot;: &quot;{{sourceFile}}&quot; } }
+        ]
+      }
+    ],
+    &quot;promptTemplates&quot;: [
+      { &quot;name&quot;: &quot;Explain a query&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;prompt&quot;: &quot;Explain the SQL of the open query note.&quot; }
+    ]
+  }
+}
+</code></pre>
+<h3 id="settings">Settings</h3>
+<p>Each entry of <code>settings</code> is one field on the page of the plugin. <code>key</code>, <code>label</code>, <code>hint</code>, and <code>defaultValue</code> are necessary. An action prompt reads the value as <code>{{setting.&lt;key&gt;}}</code>.</p>
+<ul>
+<li><code>choices</code> gives a fixed selection. Each choice has <code>value</code>, <code>label</code>, and <code>promptText</code>. A prompt reads the <code>promptText</code> of the selected choice as <code>{{settingText.&lt;key&gt;}}</code>.</li>
+<li><code>kind</code> gives the field its own control: <code>folder</code>, <code>folders</code>, <code>switch</code>, <code>time</code>, <code>weekdays</code>, or <code>hidden</code>. The view of the plugin sets a <code>hidden</code> setting. The page does not show it.</li>
+</ul>
+<h3 id="actions">Actions</h3>
+<p>An action is a piece of work that starts in a chat session. The page of the plugin shows a form for each action. When the user selects <strong>Start</strong>, Opfold does these steps:</p>
+<ol>
+<li>Opfold checks the inputs.</li>
+<li>Opfold creates the file of the action when <code>file</code> is not <code>null</code>.</li>
+<li>Opfold opens a chat session with the filled prompt. The user reads the prompt and sends it.</li>
+</ol>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>id</code></td>
+<td>The id of the action. A card button names the action by this id.</td>
+</tr>
+<tr>
+<td><code>title</code>, <code>description</code></td>
+<td>The texts of the form.</td>
+</tr>
+<tr>
+<td><code>inputs</code></td>
+<td>The fields of the form. See the next table.</td>
+</tr>
+<tr>
+<td><code>file</code></td>
+<td><code>null</code>, or the file that Opfold creates before the agent starts: <code>{ &quot;folder&quot;, &quot;name&quot;, &quot;template&quot; }</code>. <code>templateFile</code> is a vault path of a file with the template text. <code>each</code> creates one file for each path of a <code>files</code> input.</td>
+</tr>
+<tr>
+<td><code>prompt</code></td>
+<td>The text for the agent.</td>
+</tr>
+</tbody></table></div>
+<p>An input has <code>key</code>, <code>label</code>, <code>placeholder</code>, <code>required</code>, and <code>kind</code>:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th><code>kind</code></th>
+<th>Field</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>text</code></td>
+<td>A text field.</td>
+</tr>
+<tr>
+<td><code>project</code></td>
+<td>A list of the projects of the vault.</td>
+</tr>
+<tr>
+<td><code>pull-request</code></td>
+<td>The open pull requests of the selected project. The user can also type a number or a URL.</td>
+</tr>
+<tr>
+<td><code>files</code></td>
+<td>A finder of the vault files. The value holds one vault path on each line. <code>extensions</code> limits the files, for example <code>[&quot;md&quot;]</code>.</td>
+</tr>
+</tbody></table></div>
+<p>Opfold refuses a path of a <code>files</code> input that is not a file of the vault, or that has an extension outside <code>extensions</code>.</p>
+<p>A prompt, a file name, and a template can hold these placeholders:</p>
+<ul>
+<li><code>{{input.&lt;key&gt;}}</code>: the value of an input.</li>
+<li><code>{{setting.&lt;key&gt;}}</code> and <code>{{settingText.&lt;key&gt;}}</code>: the value of a setting.</li>
+<li><code>{{file}}</code>: the vault path of the file of the action.</li>
+<li><code>{{date}}</code>: the current date, for example <code>2026-12-16</code>.</li>
+<li><code>{{slug}}</code>: the input <code>title</code> in small letters with hyphens.</li>
+<li><code>{{number}}</code>: the last number of the input <code>pr</code>.</li>
+<li><code>{{project}}</code>, <code>{{projectKey}}</code>, <code>{{projectRoot}}</code>, and <code>{{reviews}}</code>: the values of the project of the input <code>project</code>.</li>
+</ul>
+<h3 id="blocks">Blocks</h3>
+<p>A block shows a fenced code block of a language as a card. The card shows the block in a Markdown file and in a chat answer. The text of the block has this form:</p>
+<ul>
+<li>The first part holds one <code>key: value</code> line for each field.</li>
+<li>A line with only <code>---</code> starts the next part.</li>
+<li>Each later part is free text.</li>
+</ul>
+<pre><code class="language-markdown">```query
+name: Revenue by month
+database: 3
+---
+SELECT month, SUM(amount) FROM orders GROUP BY month
+```
+</code></pre>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>language</code></td>
+<td>The language of the code block, for example <code>query</code>.</td>
+</tr>
+<tr>
+<td><code>titles</code></td>
+<td>Templates for the title. The card uses the first template in which each placeholder has a value.</td>
+</tr>
+<tr>
+<td><code>meta</code></td>
+<td>Templates for the line below the title. The card skips a template without a value.</td>
+</tr>
+<tr>
+<td><code>selectable</code></td>
+<td><code>true</code> gives the card a checkbox.</td>
+</tr>
+<tr>
+<td><code>sections</code></td>
+<td>The parts that the card shows: <code>{ &quot;label&quot;, &quot;part&quot;, &quot;format&quot; }</code>. <code>part</code> 1 is the first part after the fields. <code>format</code> is <code>markdown</code>, <code>diff</code>, or <code>text</code>. <code>text</code> shows the part as code with its line breaks.</td>
+</tr>
+<tr>
+<td><code>actions</code></td>
+<td>The buttons of the card. See the next table.</td>
+</tr>
+</tbody></table></div>
+<p>A template can hold <code>{{field.&lt;key&gt;}}</code> and <code>{{part.&lt;number&gt;}}</code>. Each button has <code>id</code>, <code>label</code>, and <code>kind</code>:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th><code>kind</code></th>
+<th>Effect</th>
+<th>Fields</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>copy</code></td>
+<td>Copies <code>value</code>.</td>
+<td><code>value</code></td>
+</tr>
+<tr>
+<td><code>open-url</code></td>
+<td>Opens <code>value</code> in the browser. Only an <code>http</code> or an <code>https</code> address opens.</td>
+<td><code>value</code></td>
+</tr>
+<tr>
+<td><code>command</code></td>
+<td>Starts a binary for each card. The binary must end in 30 seconds.</td>
+<td><code>binary</code>, <code>args</code></td>
+</tr>
+<tr>
+<td><code>handler</code></td>
+<td>Calls a function of Opfold: <code>github-approve</code> or <code>github-post-comment</code>.</td>
+<td><code>handler</code></td>
+</tr>
+<tr>
+<td><code>action</code></td>
+<td>Opens the form of an action of the same plugin. <code>inputs</code> gives the first values of the form.</td>
+<td><code>action</code>, <code>inputs</code></td>
+</tr>
+</tbody></table></div>
+<p>Optional fields of a button:</p>
+<ul>
+<li><code>target</code>: <code>block</code> runs a <code>command</code> or a <code>handler</code> for the card of the button. <code>selected</code> runs it for each selected card of the same file.</li>
+<li><code>confirm</code>: <code>true</code> asks one more time before a <code>command</code> or a <code>handler</code> starts. The form of an <code>action</code> button is the confirmation, so the field has no effect there.</li>
+<li><code>requires</code>: a list of field keys. The card shows the button only when each field has a value.</li>
+</ul>
+<p>A button of the kind <code>action</code> gives each input a template. The key is the key of an input of the action. The template can hold <code>{{field.&lt;key&gt;}}</code>, <code>{{part.&lt;number&gt;}}</code>, and <code>{{sourceFile}}</code>. <code>{{sourceFile}}</code> is the vault path of the file with the card. The button is disabled when a placeholder has no value, for example <code>{{sourceFile}}</code> in a chat answer. The click opens the form and starts nothing. The user can change the values. The action starts only when the user selects <strong>Start</strong>.</p>
+<p>Opfold keeps the plugin off, and it shows an error, when an <code>action</code> button names an action that the plugin does not have, or an input that the action does not have.</p>
+<h3 id="prompt-templates">Prompt templates</h3>
+<p>Each entry of <code>promptTemplates</code> has <code>name</code>, <code>version</code>, and <code>prompt</code>. The plugin <strong>Prompt templates</strong> lists the templates while the plugin is on.</p>
+<h3 id="parts-for-plugins-of-the-app-only">Parts for plugins of the app only</h3>
+<p><code>view</code>, <code>pluginBarButton</code>, and <code>skills</code> work only for a plugin of the app. A vault plugin uses <code>ui</code> for its view.</p>
+<h2 id="install-and-test-a-plugin">Install and test a plugin</h2>
+<p>While you write a plugin, install its folder. You do not need a git repository.</p>
+<ol>
+<li>Run <code>opfold plugin install &lt;folder&gt;</code>, or open the <strong>Plugins</strong> view and select <strong>Install from a folder…</strong>.</li>
+<li>Turn on the plugin. Read the permissions in the approval dialog first.</li>
+<li>Change the files of the folder.</li>
+<li>Run <code>opfold plugin update &lt;id&gt;</code>, or select <strong>Update</strong> on the page of the plugin, to load the changes.</li>
+<li>Run <code>opfold plugin remove &lt;id&gt;</code>, or select <strong>Remove</strong> on the page of the plugin, to delete the copy in the vault.</li>
+</ol>
+<p>The app copies the folder into <code>.opfold/plugins</code> of the vault. The source folder stays as it is.</p>
+<p>A git address can select a folder of the repository with <code>//&lt;folder&gt;</code> and a tag or a branch with <code>#&lt;ref&gt;</code>, for example <code>opfold plugin install https://github.com/acme/plugins.git//hello#hello/v1.0.0</code>. The file <code>install.json</code> of the plugin folder records the address, the ref, and the commit.</p>
+<h2 id="trust">Trust</h2>
+<p>The code of a plugin runs only when each step is done:</p>
+<ol>
+<li>You turn on the plugin.</li>
+<li>You turn on <strong>Allow plugins with code in this vault</strong> in the <strong>Plugins</strong> view. Opfold keeps this choice outside the vault. A new vault, or a cloned vault, does not allow code.</li>
+<li>You approve the permissions of the plugin. The dialog shows each permission. A new version with an extra permission needs a new approval.</li>
+</ol>
+<p>The page of the plugin shows the state of the code, the last error, and the permissions. You can revoke the approval on that page.</p>
+<h2 id="the-service">The service</h2>
+<p>Opfold starts the service in its own Node process. The process has these limits:</p>
+<ul>
+<li>It reads the plugin folder, its data folder, and the folders of its <code>vault.read</code> and <code>vault.write</code> permissions.</li>
+<li>It writes its data folder, <code>&lt;vault&gt;/.opfold/plugin-data/&lt;id&gt;/</code>, and the folders of its <code>vault.write</code> permissions.</li>
+<li>It cannot start a child process or a worker, and it cannot load a native addon.</li>
+<li>Its environment holds <code>OPFOLD_PLUGIN_ID</code>, <code>OPFOLD_PLUGIN_DATA</code>, and <code>ELECTRON_RUN_AS_NODE</code>. It does not get the tokens of the app.</li>
+</ul>
+<p>When the service stops with an error, Opfold starts it again after 2 seconds. After the second error, Opfold waits 5 seconds. After three errors in a row, Opfold stops the service and shows the end of its error output on the page of the plugin. A service that ends with the exit code 0 stays stopped.</p>
+<p>The service and the app exchange messages through the IPC channel of Node. Use <code>process.send</code> and <code>process.on(&#39;message&#39;)</code>:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Direction</th>
+<th>Message</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Service to app</td>
+<td><code>{ type: &#39;call&#39;, id, method, params }</code></td>
+</tr>
+<tr>
+<td>App to service</td>
+<td><code>{ type: &#39;result&#39;, id, result }</code> or <code>{ type: &#39;error&#39;, id, message }</code></td>
+</tr>
+<tr>
+<td>App to service</td>
+<td><code>{ type: &#39;event&#39;, name, payload }</code> for each event of its permissions</td>
+</tr>
+<tr>
+<td>App to service</td>
+<td><code>{ type: &#39;ui-message&#39;, payload }</code> from the view</td>
+</tr>
+</tbody></table></div>
+<h3 id="the-host-api">The host API</h3>
+<p>The service calls the host API with a <code>call</code> message. Each method checks the permissions of the plugin.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Parameters</th>
+<th>Result</th>
+<th>Permission</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>vault.read</code></td>
+<td><code>{ path }</code></td>
+<td>The text of the file.</td>
+<td><code>vault.read</code> or <code>vault.write</code> for the folder</td>
+</tr>
+<tr>
+<td><code>vault.write</code></td>
+<td><code>{ path, text }</code></td>
+<td><code>null</code></td>
+<td><code>vault.write</code> for the folder</td>
+</tr>
+<tr>
+<td><code>vault.list</code></td>
+<td><code>{ folder }</code></td>
+<td>A list of <code>{ name, path, isDirectory }</code></td>
+<td><code>vault.read</code> or <code>vault.write</code> for the folder</td>
+</tr>
+<tr>
+<td><code>settings.get</code></td>
+<td>none</td>
+<td>The settings of the plugin</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>notify</code></td>
+<td><code>{ title, body }</code></td>
+<td><code>null</code></td>
+<td><code>notify</code></td>
+</tr>
+<tr>
+<td><code>log</code></td>
+<td><code>{ text }</code></td>
+<td><code>null</code>. The output of the app shows the text.</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>ui.post</code></td>
+<td>The message</td>
+<td><code>null</code>. The view gets the message. Only the service can call it.</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>service.post</code></td>
+<td>The message</td>
+<td><code>null</code>. The service gets the message. Only the view can call it.</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>files.open</code></td>
+<td><code>{ path }</code></td>
+<td><code>null</code>. The file panel of the app shows the file.</td>
+<td><code>files.open</code></td>
+</tr>
+<tr>
+<td><code>pages.list</code></td>
+<td>none</td>
+<td>A list of the interactive pages with <code>path</code>, <code>title</code>, <code>kind</code>, <code>topic</code>, <code>size</code>, <code>modifiedAt</code>, and <code>results</code></td>
+<td><code>pages</code></td>
+</tr>
+<tr>
+<td><code>worktrees.list</code></td>
+<td>none</td>
+<td>A list of the worktrees with <code>project</code>, <code>path</code>, <code>branch</code>, <code>taskId</code>, <code>taskFile</code>, <code>changedFiles</code>, and <code>lastCommitAt</code></td>
+<td><code>worktrees</code></td>
+</tr>
+<tr>
+<td><code>worktrees.size</code></td>
+<td><code>{ path }</code></td>
+<td>The size of the worktree folder in kilobytes</td>
+<td><code>worktrees</code></td>
+</tr>
+<tr>
+<td><code>worktrees.remove</code></td>
+<td><code>{ path }</code></td>
+<td>The path of the removed worktree. Git removes the worktree without the force option.</td>
+<td><code>worktrees</code></td>
+</tr>
+<tr>
+<td><code>actions.open</code></td>
+<td><code>{ action, inputs }</code></td>
+<td><code>null</code>. The window shows the form of the action with the values of <code>inputs</code>. Only the view can call it.</td>
+<td><code>actions.open</code></td>
+</tr>
+</tbody></table></div>
+<p><code>actions.open</code> accepts only an action of the same plugin. Each key of <code>inputs</code> must be an input of that action, and each value is a text. The call starts nothing. The action starts only when the user selects <strong>Start</strong>.</p>
+<p>A path is relative to the vault. The path of a worktree is the absolute path of <code>worktrees.list</code>. Opfold checks the real path of each file. So a symbolic link cannot point outside a permitted folder.</p>
+<h2 id="the-view">The view</h2>
+<p>The view runs in a sandboxed frame. The frame has no access to the preload script of the app. It cannot load a file, and it cannot reach a server. Opfold adds the object <code>window.opfold</code> to the view:</p>
+<ul>
+<li><code>opfold.call(method, params)</code> calls a method of the host API. It returns a promise.</li>
+<li><code>opfold.onMessage(callback)</code> gets each message of the service.</li>
+<li><code>opfold.onEvent(callback)</code> gets each event of the permissions of the plugin, with its name and its content.</li>
+</ul>
+<p>The attribute <code>data-theme</code> of the document is <code>light</code> or <code>dark</code>. It shows the theme of the app. The attribute <code>lang</code> of the document is the language of the app, for example <code>de</code>.</p>
+<p>The frame and the page of the view are transparent, so the view shows the background of the app. Do not give <code>html</code> or <code>body</code> a background color. The view also gets the colors of the app as CSS variables:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>--opfold-bg</code>, <code>--opfold-surface</code>, <code>--opfold-surface-raised</code>, <code>--opfold-surface-hover</code></td>
+<td>Backgrounds of the app, of a panel, of a card, and of a row under the pointer</td>
+</tr>
+<tr>
+<td><code>--opfold-border</code></td>
+<td>Lines and borders</td>
+</tr>
+<tr>
+<td><code>--opfold-text</code>, <code>--opfold-text-muted</code>, <code>--opfold-text-faint</code></td>
+<td>Text, secondary text, and hints</td>
+</tr>
+<tr>
+<td><code>--opfold-accent</code>, <code>--opfold-accent-contrast</code>, <code>--opfold-accent-soft</code></td>
+<td>The accent color, the text on the accent color, and a light accent background</td>
+</tr>
+<tr>
+<td><code>--opfold-success</code>, <code>--opfold-warning</code>, <code>--opfold-danger</code>, <code>--opfold-info</code></td>
+<td>Status colors</td>
+</tr>
+</tbody></table></div>
+<p>When the user changes the theme, the app updates <code>data-theme</code>, <code>color-scheme</code>, and the variables. The view keeps its state and does not load again. Give each variable a fallback, for example <code>var(--opfold-text, #1f2328)</code>, so the view also works in a browser.</p>
+<h2 id="translations">Translations</h2>
+<p>The texts of <code>plugin.json</code> are English. A plugin can add these files for another language, for example German:</p>
+<ul>
+<li><code>README.de.md</code>: the German text of the page of the plugin.</li>
+<li><code>locales/de.po</code>: a catalog in the gettext PO format. It translates the name, the description, the setting labels, and the action titles of <code>plugin.json</code>. A text of the app keeps its own translation.</li>
+</ul>
+<p>The view reads the attribute <code>lang</code> and shows its own texts in that language.</p>
+<h2 id="publish-a-plugin-in-the-opfold-library">Publish a plugin in the Opfold library</h2>
+<p>The <a href="https://github.com/Veams/opfold-library">Opfold library</a> is a public git repository. Each folder <code>plugins/&lt;id&gt;</code> holds one plugin. The search in <strong>Settings → Plugins → Plugin library</strong> reads the index of the library. You need no account of Opfold.</p>
+<ol>
+<li>Fork the repository.</li>
+<li>Add the folder <code>plugins/&lt;id&gt;</code> with <code>plugin.json</code>, <code>README.md</code>, and the files of the plugin.</li>
+<li>Run <code>node scripts/check.mjs</code> in the repository.</li>
+<li>Open a pull request.</li>
+</ol>
+<p>After the merge, the CI of the library writes the index and the tag <code>plugins/&lt;id&gt;/v&lt;version&gt;</code>. An install of a plugin from the library checks the commit of that tag. A new version needs a higher <code>version</code> in <code>plugin.json</code>. The file <code>CONTRIBUTING.md</code> of the library lists each rule.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li><strong>The network is not limited.</strong> The code of a plugin can send the data that it can read to any server. The approval dialog says so.</li>
+<li><strong>Services and file access work on macOS and Windows.</strong> On macOS, Opfold uses the macOS sandbox, <code>/usr/bin/sandbox-exec</code>. On Windows, Opfold uses an AppContainer. On Linux, Opfold starts no service, and the host API gives no file access.</li>
+<li><strong>The sandbox checks file access below the Node permissions.</strong> A symbolic link cannot grant access outside the permitted folders.</li>
+<li><strong>Opfold refuses a plugin folder, a data folder, or a permitted folder whose symbolic links change its place in the vault.</strong></li>
+</ul>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Page before and next page">
+          <a class="c-docs-pager__link" href="./plugins.html"><span class="c-docs-pager__label">Before</span>Plugins</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./plugin-workflow-orchestrator.html"><span class="c-docs-pager__label">Next</span>Workflow Orchestrator</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="On this page">
+          <p class="c-docs-nav__title">On this page</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#the-folder-of-a-plugin">The folder of a plugin</a></li>
+            <li><a class="c-docs-nav__link" href="#permissions">Permissions</a></li>
+            <li><a class="c-docs-nav__link" href="#contributes">Contributes</a></li>
+            <li><a class="c-docs-nav__link" href="#install-and-test-a-plugin">Install and test a plugin</a></li>
+            <li><a class="c-docs-nav__link" href="#trust">Trust</a></li>
+            <li><a class="c-docs-nav__link" href="#the-service">The service</a></li>
+            <li><a class="c-docs-nav__link" href="#the-view">The view</a></li>
+            <li><a class="c-docs-nav__link" href="#translations">Translations</a></li>
+            <li><a class="c-docs-nav__link" href="#publish-a-plugin-in-the-opfold-library">Publish a plugin in the Opfold library</a></li>
+            <li><a class="c-docs-nav__link" href="#limits">Limits</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Fold your work into one place. Unfold your potential.</p>
+        <a class="c-footer__link" href="../privacy.html">Privacy</a>
+        <a class="c-footer__link" href="../impressum.html">Legal notice</a>
+      </div>
+    </footer>
+  </body>
+</html>
