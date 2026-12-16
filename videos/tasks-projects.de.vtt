@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.597
+Projekte und Aufgaben sind das Zentrum deiner Arbeit in Opfold.
+
+00:00:04.597 --> 00:00:06.873
+Öffne Projekte in der Seitenleiste.
+
+00:00:06.873 --> 00:00:09.540
+Jede Karte ist ein Projekt deines Vaults.
+
+00:00:10.243 --> 00:00:16.337
+Ein Projekt hat ein Ziel und seine Orte: die Aufgaben, die Wissensbasis und das Repository.
+
+00:00:16.337 --> 00:00:18.883
+Opfold liest sie aus der Projektnotiz.
+
+00:00:19.588 --> 00:00:23.907
+Jede Aufgabe ist eine Markdown-Datei im Ordner ihres Projekts.
+
+00:00:23.907 --> 00:00:26.484
+Die Aufgabenliste zeigt die Aufgaben.
+
+00:00:26.484 --> 00:00:31.988
+Such nach Id, Titel oder Jira-Schlüssel, und filtere nach Projekt oder Zustand.
+
+00:00:32.690 --> 00:00:39.341
+Öffne eine Aufgabe, um ihre Datei zu lesen: das Ziel, den Status und die Akzeptanzkriterien.
+
+00:00:39.341 --> 00:00:44.690
+Die Datei ist einfaches Markdown, so können du und die Agenten sie ändern.
+
+00:00:45.394 --> 00:00:48.417
+Das Feld oben setzt den Zustand der Aufgabe.
+
+00:00:48.417 --> 00:00:51.302
+Die Nadel hält eine wichtige Aufgabe oben.
+
+00:00:51.302 --> 00:00:57.074
+Die Eigenschaften enthalten die Id, das Projekt, den Zustand und den Jira-Schlüssel.
+
+00:00:57.775 --> 00:01:05.055
+Das Board zeigt dieselben Aufgaben in ihren Phasen: im Backlog, in der Planung, in der Umsetzung und im Review.
+
+00:01:05.055 --> 00:01:08.335
+Jede Karte zeigt den Zustand ihres Workflow-Laufs.
+
+00:01:09.035 --> 00:01:12.047
+Für eine neue Aufgabe wählst du Neue Aufgabe.
+
+00:01:12.047 --> 00:01:14.993
+Schreib das Ziel und eine kurze Überschrift.
+
+00:01:14.993 --> 00:01:21.755
+Opfold schreibt den Aufgabenordner mit der Aufgabendatei, und die Aufgabe startet im Zustand created.
+
+00:01:22.898 --> 00:01:26.031
+Jetzt planst du die Aufgabe mit einem Agenten.
+
+00:01:26.031 --> 00:01:29.983
+Öffne die Aktionen der Aufgabe, und wähle Sitzung starten.
+
+00:01:29.983 --> 00:01:33.458
+Der neue Chat bekommt die Aufgabendatei als Anhang.
+
+00:01:34.161 --> 00:01:38.448
+Tipp einen Schrägstrich, und wähle den Skill task-planning.
+
+00:01:38.448 --> 00:01:45.278
+Opfold bereitet den Schritt-Kontext vor: die Aufgabe, ihren Zustand und die Regeln des Skills.
+
+00:01:45.278 --> 00:01:49.201
+Der Agent bekommt diesen Kontext mit deiner Nachricht.
+
+00:01:49.901 --> 00:01:53.642
+Opfold schreibt den Schritt in die Zeitleiste der Aufgabe.
+
+00:01:53.642 --> 00:01:56.544
+Der Zustand wechselt von created zu planning.
+
+00:01:56.544 --> 00:02:00.221
+Wenn der Agent sein Ergebnis schreibt, endet der Schritt.
+
+00:02:00.924 --> 00:02:07.693
+Die anderen Aktionen starten einen Workflow-Lauf mit der Aufgabe, oder geben die Aufgabe an ein Agenten-Team.
+
+00:02:07.693 --> 00:02:09.804
+Die nächsten Videos zeigen beides.
+
+00:02:10.509 --> 00:02:12.589
+Das nächste Video zeigt die Workflows.

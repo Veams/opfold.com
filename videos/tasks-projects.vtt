@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.877
+Projects and tasks are the center of your work in Opfold.
+
+00:00:04.877 --> 00:00:07.104
+Open Projects in the sidebar.
+
+00:00:07.104 --> 00:00:10.099
+Each card is one project of your vault.
+
+00:00:10.800 --> 00:00:16.719
+A project has a goal and its places: the tasks, the knowledge base, and the repository.
+
+00:00:16.719 --> 00:00:19.440
+Opfold reads them from the project note.
+
+00:00:20.144 --> 00:00:24.575
+Each task is a Markdown file in the folder of its project.
+
+00:00:24.575 --> 00:00:26.868
+The task list shows the tasks.
+
+00:00:26.868 --> 00:00:32.064
+Search by id, title, or Jira key, and filter by project or by state.
+
+00:00:32.765 --> 00:00:38.098
+Open a task to read its file: the goal, the status, and the acceptance criteria.
+
+00:00:38.098 --> 00:00:42.365
+The file is plain Markdown, so you and the agents can change it.
+
+00:00:43.069 --> 00:00:46.429
+The field at the top sets the state of the task.
+
+00:00:46.429 --> 00:00:49.439
+The pin keeps an important task at the top.
+
+00:00:49.439 --> 00:00:54.269
+The properties hold the id, the project, the state, and the Jira key.
+
+00:00:54.973 --> 00:01:02.250
+The board shows the same tasks in their phases: the backlog, the planning, the implementation, and the review.
+
+00:01:02.250 --> 00:01:05.293
+Each card shows the state of its workflow run.
+
+00:01:05.996 --> 00:01:08.115
+To add a task, select New task.
+
+00:01:08.115 --> 00:01:10.576
+Write the goal and a short headline.
+
+00:01:10.576 --> 00:01:16.796
+Opfold writes the task folder with the task file, and the task starts in the state created.
+
+00:01:19.786 --> 00:01:21.827
+Now plan the task with an agent.
+
+00:01:21.827 --> 00:01:25.462
+Open the actions of the task, and select Start a session.
+
+00:01:25.462 --> 00:01:28.586
+The new chat gets the task file as an attachment.
+
+00:01:29.290 --> 00:01:32.945
+Type a slash, and select the skill task-planning.
+
+00:01:32.945 --> 00:01:39.060
+Opfold prepares the step context: the task, its state, and the rules of the skill.
+
+00:01:39.060 --> 00:01:42.490
+The agent gets this context with your message.
+
+00:01:43.197 --> 00:01:46.635
+Opfold records the step in the timeline of the task.
+
+00:01:46.635 --> 00:01:49.478
+The state changes from created to planning.
+
+00:01:49.478 --> 00:01:52.717
+When the agent writes its outcome, the step ends.
+
+00:01:53.423 --> 00:01:59.598
+The other actions start a workflow run with the task, or give the task to an agent team.
+
+00:01:59.598 --> 00:02:01.423
+The next videos show both.
+
+00:02:02.125 --> 00:02:04.125
+The next video shows the workflows.
