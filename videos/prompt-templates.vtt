@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.566
+A prompt template is a prompt that you use again and again.
+
+00:00:04.566 --> 00:00:10.149
+The plugin Prompt templates keeps each template as a Markdown file in your vault.
+
+00:00:10.149 --> 00:00:13.940
+Open the templates with the quote icon in the icon bar.
+
+00:00:14.641 --> 00:00:19.215
+The view lists the templates of the folder Prompts in the template folder.
+
+00:00:19.215 --> 00:00:24.161
+A template can have an owner and a version, for example from a team or a bundle.
+
+00:00:24.862 --> 00:00:29.415
+Select a template, and its file opens in the file panel.
+
+00:00:29.415 --> 00:00:34.942
+There you can read and change the text, the same as each other note.
+
+00:00:35.645 --> 00:00:38.707
+New template creates a template in the app.
+
+00:00:38.707 --> 00:00:41.340
+Type a name and the prompt, and save.
+
+00:00:41.340 --> 00:00:44.045
+The file goes into the folder Prompts.
+
+00:00:49.032 --> 00:00:53.145
+In the chat, press Shift, Command, P in the message field.
+
+00:00:53.145 --> 00:00:55.414
+The list of the templates opens.
+
+00:00:55.414 --> 00:00:58.322
+Type a part of the name, and press Enter.
+
+00:00:58.322 --> 00:01:01.512
+The text goes into the message at the cursor.
+
+00:01:02.214 --> 00:01:05.386
+Change the text when necessary, and send the message.
+
+00:01:05.386 --> 00:01:09.574
+A template has no placeholders, so you add the details in the message.
+
+00:01:10.276 --> 00:01:13.935
+The Actions menu of the message has the same list.
+
+00:01:13.935 --> 00:01:16.276
+Select Insert a prompt template.
+
+00:01:16.980 --> 00:01:19.777
+The plugin settings add more template folders.
+
+00:01:19.777 --> 00:01:22.879
+An enabled plugin can also bring its own templates.
+
+00:01:22.879 --> 00:01:25.860
+The list shows them with the plugin as the owner.
+
+00:01:26.565 --> 00:01:28.725
+The next video shows the voice input.
