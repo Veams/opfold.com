@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.519
+Plugins add features to Opfold.
+
+00:00:02.519 --> 00:00:06.820
+Open the plugins with the plug icon at the bottom of the icon bar.
+
+00:00:07.526 --> 00:00:10.846
+The plugins page starts with the plugin library.
+
+00:00:10.846 --> 00:00:13.751
+On the left are the plugins of your vault.
+
+00:00:13.751 --> 00:00:16.726
+The mark Off shows a plugin that is not on.
+
+00:00:17.426 --> 00:00:20.013
+Opfold comes with a set of plugins.
+
+00:00:20.013 --> 00:00:24.227
+Turn on a plugin with its switch, for example Flashcards.
+
+00:00:24.227 --> 00:00:28.146
+The icon of the plugin shows in the icon bar at once.
+
+00:00:28.848 --> 00:00:30.522
+The plugin works at once.
+
+00:00:30.522 --> 00:00:34.608
+Flashcards shows the decks of your projects and a study mode.
+
+00:00:39.344 --> 00:00:42.786
+More plugins are in the Opfold library on GitHub.
+
+00:00:42.786 --> 00:00:44.191
+Search for a plugin.
+
+00:00:44.191 --> 00:00:50.304
+Each card shows the version, and the mark "runs code" shows a plugin with its own code.
+
+00:00:51.006 --> 00:00:56.983
+The plugin Interactive pages shows quiz pages and other HTML pages of the vault.
+
+00:00:56.983 --> 00:00:58.926
+Install it with one click.
+
+00:00:59.628 --> 00:01:02.631
+A plugin with code does not start by itself.
+
+00:01:02.631 --> 00:01:06.999
+When you turn it on, Opfold shows the permissions of the plugin.
+
+00:01:06.999 --> 00:01:09.388
+Approve them to turn the plugin on.
+
+00:01:10.088 --> 00:01:13.697
+Each vault also decides if plugins with code can run.
+
+00:01:13.697 --> 00:01:15.944
+This vault does not allow it yet.
+
+00:01:15.944 --> 00:01:19.688
+The switch is on the tab General of the plugin library.
+
+00:01:20.390 --> 00:01:22.607
+Turn on the switch, and confirm.
+
+00:01:22.607 --> 00:01:28.150
+Now the plugins with code can run in this vault, after you approve each of them.
+
+00:01:28.851 --> 00:01:30.038
+The plugin runs.
+
+00:01:30.038 --> 00:01:36.642
+Its page shows the version and the tabs Actions, Settings, How it works, and Contributes.
+
+00:01:36.642 --> 00:01:39.091
+How it works explains the plugin.
+
+00:01:39.792 --> 00:01:43.152
+The plugin adds its icon to the icon bar.
+
+00:01:43.152 --> 00:01:47.003
+Its view lists the pages of the vault by topic.
+
+00:01:47.003 --> 00:01:49.952
+Open shows a page in the file panel.
+
+00:01:50.656 --> 00:01:52.566
+The quiz is a plain HTML file.
+
+00:01:52.566 --> 00:01:53.903
+Answer the questions.
+
+00:01:53.903 --> 00:02:00.016
+The page sends the result to the plugin, and the view shows the last result and the best result.
+
+00:02:00.718 --> 00:02:04.558
+You can also install a plugin from a Git address or from a folder.
+
+00:02:04.558 --> 00:02:09.038
+Update loads a new version of a plugin, and Remove deletes it from the vault.
+
+00:02:14.453 --> 00:02:16.636
+The next video shows the bundles.
+
+00:02:16.636 --> 00:02:20.933
+A bundle adds personas, skills, and plugins for one type of work.
