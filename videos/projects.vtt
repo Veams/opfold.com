@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:07.378
+A project holds the work for one goal: its tasks, its knowledge base, and its repository.
+
+00:00:07.378 --> 00:00:09.620
+Open Projects in the sidebar.
+
+00:00:10.323 --> 00:00:15.999
+Each card shows the goal, the open and the done tasks, and the places of the project.
+
+00:00:15.999 --> 00:00:18.803
+The bolt opens the actions of the project.
+
+00:00:19.506 --> 00:00:21.670
+A click opens the project page.
+
+00:00:21.670 --> 00:00:26.066
+The main column shows the goal, the scope, and the constraints.
+
+00:00:30.476 --> 00:00:34.932
+The side column shows the status, the next steps, and the open tasks.
+
+00:00:34.932 --> 00:00:39.516
+The places link to the repository, the knowledge base, and the outputs.
+
+00:00:40.218 --> 00:00:43.149
+New session starts a chat with the project.
+
+00:00:43.149 --> 00:00:45.738
+Tasks opens the tasks of this project.
+
+00:00:46.440 --> 00:00:49.531
+To add a project, select New project.
+
+00:00:49.531 --> 00:00:52.873
+Write the name, the goal, and the scope.
+
+00:00:52.873 --> 00:00:55.880
+Each line of the scope is one entry.
+
+00:01:02.381 --> 00:01:04.666
+A code project has a repository.
+
+00:01:04.666 --> 00:01:07.809
+Write the GitHub address and the local path.
+
+00:01:07.809 --> 00:01:12.381
+The summary shows each file and each folder that Opfold creates.
+
+00:01:13.085 --> 00:01:14.863
+Select Create project.
+
+00:01:14.863 --> 00:01:20.605
+Opfold writes the project folder and opens the page of the new project.

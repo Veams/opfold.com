@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.823
+Jede Aufgabe öffnet sich als Seite.
+
+00:00:02.823 --> 00:00:06.740
+Öffne Aufgaben in der Seitenleiste, und wähle eine Aufgabe.
+
+00:00:12.240 --> 00:00:18.240
+Der Kopf zeigt den Titel der Aufgabe, ihren Zustand und den Pfad der Aufgabendatei.
+
+00:00:18.944 --> 00:00:20.505
+Das Ziel steht zuerst.
+
+00:00:20.505 --> 00:00:24.689
+Der Ring zeigt, wie viele Akzeptanzkriterien erledigt sind.
+
+00:00:24.689 --> 00:00:28.944
+Ein Klick auf ein Kriterium setzt sein Häkchen in der Datei.
+
+00:00:29.653 --> 00:00:35.913
+Die Arbeitsbereiche gruppieren die Dateien der Aufgabe: Plan, Bau, Review und Auslieferung.
+
+00:00:35.913 --> 00:00:39.973
+Eine Datei, die noch kein Agent geschrieben hat, ist blass.
+
+00:00:40.674 --> 00:00:46.598
+Fortschritt zeigt jeden Schritt der Aufgabe mit seinem Skill, seinem Agenten und seinem Ergebnis.
+
+00:00:46.598 --> 00:00:50.994
+Ein Workflow-Lauf und ein Skill im Chat fügen beide einen Schritt hinzu.
+
+00:00:51.700 --> 00:00:57.460
+Das Arbeitsgedächtnis enthält den Fokus, die offenen Punkte und die nächste Aktion für die Agenten.
+
+00:00:58.161 --> 00:01:00.826
+Eigenschaften öffnet jedes Feld der Aufgabe.
+
+00:01:00.826 --> 00:01:04.641
+Eine Änderung geht sofort in den Frontmatter der Aufgabendatei.
+
+00:01:07.283 --> 00:01:11.060
+Die Werkzeugleiste hat das Zustandsfeld und die Nadel.
+
+00:01:11.060 --> 00:01:17.283
+Aktionen startet eine Session, einen Workflow-Lauf oder ein Agenten-Team mit der Aufgabe.

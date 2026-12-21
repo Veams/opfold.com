@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Terminal · Opfold documentation</title>
+    <meta name="description" content="Terminal: documentation of Opfold, the app that folds your work into one place." />
+    <link rel="icon" href="../favicon.ico?v=3" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../icon.svg?v=3" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/site-DEfnIeUf.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-7ng_2R68.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Go to the content</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, start page">
+          <svg class="c-logo__mark" viewBox="0 0 150 104" aria-hidden="true"><use href="../icons.svg#logo" /></svg>
+          <svg class="c-logo__name" viewBox="0 0 179 104" aria-hidden="true"><use href="../icons.svg#logo-name" /></svg>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Why Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Tour</a>
+          <a class="c-nav__link" href="../index.html#features">Features</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Documentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../de/docs/plugin-terminal.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+        <button class="c-theme-switch" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Pages of the documentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./dashboard.html">Dashboard</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./lets-go.html">Let’s go</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-terminal.html" aria-current="page">Terminal</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-voice-input.html">Voice input</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Documentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./dashboard.html">Dashboard</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./lets-go.html">Let’s go</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-terminal.html" aria-current="page">Terminal</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-voice-input.html">Voice input</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Terminal</h1>
+<p>The plugin adds a terminal panel below the main area. You run your commands and do not leave the app. Each tab runs your login shell with your settings, for example zsh with your <code>.zshrc</code> and your prompt theme.</p>
+<h2 id="how-to-open-the-panel">How to open the panel</h2>
+<ul>
+<li>Press <code>⇧⌘T</code> on macOS (<code>Ctrl+Shift+T</code> on Windows and Linux).</li>
+<li>Or select the terminal button in the plugin bar, below the plugin icons. The button is off by default. To show it, open <strong>Plugins</strong>, select <strong>Terminal</strong>, and turn on <strong>Icon in the icon bar</strong> on the <strong>Settings</strong> tab.</li>
+</ul>
+<p>The first open starts a tab in the folder of the vault. To use another key, open <strong>Settings</strong>, select <strong>Keyboard shortcuts</strong>, and change <strong>Show or hide the terminal panel</strong>.</p>
+<h2 id="tabs">Tabs</h2>
+<ul>
+<li>The <strong>+</strong> button opens a new tab in the folder of the vault.</li>
+<li>The close button of a tab ends the shell of the tab.</li>
+<li>The command <code>exit</code> closes the tab of the shell. A shell that ends with an error keeps its tab and shows the exit code.</li>
+<li>The panel keeps the tabs and their output when you hide it.</li>
+<li>Drag the top edge of the panel to change the height. A double-click on the edge gives the default height. The app keeps the height.</li>
+</ul>
+<h2 id="open-a-terminal-from-an-actions-menu">Open a terminal from an Actions menu</h2>
+<p>The <strong>Actions</strong> menu of a task with a branch has the item <strong>Open a terminal</strong>, on the task board and in the task list. The item opens a tab in the git worktree of the branch. When the branch has no worktree, the tab opens in the repository of the project (the <code>local</code> value of the project note). The title of the tab shows the branch, or the name of the project.</p>
+<p>The <strong>Actions</strong> menu of the open file has the item <strong>Open a terminal</strong> too:</p>
+<ul>
+<li>For a task file with a branch, the tab opens in the worktree of the branch, as above.</li>
+<li>For each other file, the tab opens in the folder of the file.</li>
+</ul>
+<h2 id="paste-or-run-a-command-block">Paste or run a command block</h2>
+<p>A command block is a code block with a shell language, for example <code>bash</code>, <code>sh</code>, <code>zsh</code>, <code>console</code>, or <code>powershell</code>. A command block shows in a chat answer, in a note, and on a settings page. The block has two buttons of this plugin:</p>
+<ul>
+<li><strong>Paste into the terminal panel</strong> opens a new tab in the folder of the vault and pastes the command at the prompt. The command does not run. Read the command, change it when necessary, and press Enter.</li>
+<li><strong>Run in the terminal panel</strong> opens a new tab in the folder of the vault, pastes the command at the prompt, and presses Enter.</li>
+</ul>
+<p>The run button starts the command at once. Read the command before you select the button.</p>
+<p>When the plugin is off, the block shows the paste button as a disabled button. Turn on the plugin to use the button.</p>
+<h2 id="send-the-output-of-a-command-to-the-chat">Send the output of a command to the chat</h2>
+<p>A command block in a chat answer knows its session. When you paste or run the command from the block, the terminal panel follows the command:</p>
+<ol>
+<li>The command starts. The composer of the session shows the command with the state <strong>Runs…</strong>.</li>
+<li>While the command runs, the composer shows the output so far. Select the command in the composer to read the output.</li>
+<li>The command ends. The composer shows the exit code and the full output.</li>
+<li>Send your message. The message takes the output, so the agent reads the result of the command. Remove the output with its close button when you do not want to send it.</li>
+</ol>
+<p>The output stays in the composer of its session, also when you open another session. The app never sends the output by itself, because an output can contain a secret. The composer keeps up to 500 lines of the output. When you close the tab before the command ends, the composer keeps the output without an exit code.</p>
+<p>When you send the message while the command still runs, the message takes the output so far. The composer then shows the output again when the command ends.</p>
+<h3 id="shell-integration">Shell integration</h3>
+<p>The panel knows the start and the end of a command from the shell integration. The app starts each shell with a small hook. The hook writes an invisible mark before each command and after each command, with the exit code. The hook does not change your settings:</p>
+<ul>
+<li><strong>zsh:</strong> The app sets <code>ZDOTDIR</code> to a folder of the app. Each start file of that folder reads your start file first, for example <code>~/.zshrc</code>. Then the app sets <code>ZDOTDIR</code> back to your value.</li>
+<li><strong>bash:</strong> The app starts bash with <code>--init-file</code>. The file reads your login files (<code>/etc/profile</code>, then <code>~/.bash_profile</code>, <code>~/.bash_login</code>, or <code>~/.profile</code>) first. bash 3.2, the bash of macOS, has no <code>PS0</code>, so the hook uses the <code>DEBUG</code> trap. A <code>DEBUG</code> trap of your own then does not run.</li>
+<li><strong>fish:</strong> The app adds the hook with <code>--init-command</code>, after your config.</li>
+<li><strong>PowerShell:</strong> The app adds the hook with <code>-EncodedCommand</code>, after your profile. The hook works also when the execution policy blocks scripts. Without the module PSReadLine, the panel does not know the exact start of a command. The output can then contain the line of the command.</li>
+</ul>
+<p>Another shell, for example <code>sh</code> or <code>nu</code>, starts without the hook. Its output does not go to the chat. Use the chat button of the panel for such a shell.</p>
+<p>The app writes the hook files of zsh and bash into the folder <code>shell-integration</code> in the data folder of the app.</p>
+<h2 id="give-the-output-to-a-chat-session">Give the output to a chat session</h2>
+<p>Each tab has a chat button next to its close button. The button adds the output of its tab to the message of the open chat session. The session stays open, and the text that you wrote in the message field stays before the output. When no session is open, the message of a new session gets the output.</p>
+<p>Hold Command and Shift, and click the chat button, to start a new chat session with the output. On Windows and Linux, hold Ctrl and Shift.</p>
+<p>The message gets the text that you selected in the tab. When you selected no text, the message gets the last 200 lines of the tab. The message asks the agent to explain the output and to fix an error. Change the message when necessary, and send it.</p>
+<h2 id="use-the-terminal-from-your-phone">Use the terminal from your phone</h2>
+<p>The Opfold app on your phone can show the terminal tabs of this app. You can read the output, send a line, and send keys such as Ctrl+C. You can also open and close a tab.</p>
+<p>A shell can do each thing on this computer. For this reason the phone terminal has these guards:</p>
+<ul>
+<li><strong>Off by default.</strong> You turn it on for each phone in the desktop app only. Open <strong>Settings</strong>, select <strong>Connections</strong>, select <strong>Remote access</strong>, and turn on the <strong>Terminal</strong> switch of the phone. A new pairing of the phone turns the switch off again.</li>
+<li><strong>Only through the relay.</strong> The phone sends each terminal request through the relay, also in the home network. The seal of the relay names the phone, so the app can check the switch of that phone.</li>
+<li><strong>Face ID.</strong> The phone asks for Face ID, Touch ID, or the passcode before it shows the terminal. The phone locks the terminal again after 5 minutes without an input, when the app goes to the background, and when you leave the screen.</li>
+<li><strong>Visible on this computer.</strong> A tab that the phone opens shows in the panel of a window of the active vault. A tab that the phone uses has a phone mark.</li>
+<li><strong>Audit log.</strong> The file <code>~/.opfold/terminal-audit.log</code> keeps each line, each key, and each open and close of a phone.</li>
+</ul>
+<p>The phone shows the tab with the size of the shell on this computer. A wide tab scrolls to the side on the phone. The phone gets the newest 200,000 characters of the output of a tab.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>The panel has no split view.</li>
+<li>The shells run only on this computer. The phone shows the tabs of this app, and it cannot start a shell without this app.</li>
+<li>The phone sends one line at a time, not each key press. A full-screen program such as vim is hard to use from the phone.</li>
+<li>A reload of the window ends the shells of the window.</li>
+<li>The panel uses the font MesloLGS NF when it is installed, so the icons of a theme such as powerlevel10k show. Without this font, the panel uses the monospace font of the system.</li>
+</ul>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Page before and next page">
+          <a class="c-docs-pager__link" href="./plugin-git.html"><span class="c-docs-pager__label">Before</span>Git</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./plugin-voice-input.html"><span class="c-docs-pager__label">Next</span>Voice input</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="On this page">
+          <p class="c-docs-nav__title">On this page</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#how-to-open-the-panel">How to open the panel</a></li>
+            <li><a class="c-docs-nav__link" href="#tabs">Tabs</a></li>
+            <li><a class="c-docs-nav__link" href="#open-a-terminal-from-an-actions-menu">Open a terminal from an Actions menu</a></li>
+            <li><a class="c-docs-nav__link" href="#paste-or-run-a-command-block">Paste or run a command block</a></li>
+            <li><a class="c-docs-nav__link" href="#send-the-output-of-a-command-to-the-chat">Send the output of a command to the chat</a></li>
+            <li><a class="c-docs-nav__link" href="#give-the-output-to-a-chat-session">Give the output to a chat session</a></li>
+            <li><a class="c-docs-nav__link" href="#use-the-terminal-from-your-phone">Use the terminal from your phone</a></li>
+            <li><a class="c-docs-nav__link" href="#limits">Limits</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Fold your work into one place. Unfold your potential.</p>
+        <a class="c-footer__link" href="../privacy.html">Privacy</a>
+        <a class="c-footer__link" href="../impressum.html">Legal notice</a>
+      </div>
+    </footer>
+  </body>
+</html>

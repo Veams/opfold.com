@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.631
+Das Dashboard ist deine Startseite.
+
+00:00:02.631 --> 00:00:11.460
+Seine Widgets zeigen die Arbeit deines Vaults: ein Feld für eine neue Session, die nächsten Schritte, den Aufgabenfluss und die offenen Aufgaben.
+
+00:00:12.164 --> 00:00:15.017
+Um das Dashboard zu ändern, wählst du Anpassen.
+
+00:00:15.017 --> 00:00:18.964
+Dann bekommt jedes Widget eine Leiste mit seinen Steuerelementen.
+
+00:00:19.667 --> 00:00:22.833
+Die Pfeile schieben ein Widget nach vorn oder nach hinten.
+
+00:00:22.833 --> 00:00:25.507
+Du kannst ein Widget auch an seinem Griff ziehen.
+
+00:00:26.208 --> 00:00:29.276
+Das Feld Breite setzt die Breite eines Widgets.
+
+00:00:29.276 --> 00:00:31.168
+Das Raster hat zwölf Spalten.
+
+00:00:31.869 --> 00:00:34.429
+Entfernen nimmt ein Widget vom Dashboard.
+
+00:00:35.132 --> 00:00:37.859
+Der Plus-Knopf öffnet die Liste aller Widgets.
+
+00:00:37.859 --> 00:00:41.060
+Ein Plugin kann eigene Widgets in diese Liste bringen.
+
+00:00:41.060 --> 00:00:44.972
+Wähle Hinzufügen, und das Widget erscheint am Ende des Dashboards.
+
+00:00:46.654 --> 00:00:49.302
+Zurücksetzen bringt das erste Layout zurück.
+
+00:00:49.302 --> 00:00:54.174
+Wähle Fertig, und Opfold speichert das Layout in den Einstellungen deines Vaults.

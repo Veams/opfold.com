@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.493
+The dashboard is your start page.
+
+00:00:02.493 --> 00:00:09.620
+Its widgets show the work of your vault: a field for a new session, the next steps, the task flow, and the open tasks.
+
+00:00:11.282 --> 00:00:13.992
+To change the dashboard, select Customize.
+
+00:00:13.992 --> 00:00:16.962
+Each widget then gets a bar with its controls.
+
+00:00:17.664 --> 00:00:21.220
+The arrows move a widget to an earlier or a later place.
+
+00:00:21.220 --> 00:00:23.824
+You can also drag a widget by its handle.
+
+00:00:24.535 --> 00:00:28.362
+The width field sets the width of a widget.
+
+00:00:28.362 --> 00:00:30.855
+The grid has twelve columns.
+
+00:00:31.558 --> 00:00:33.958
+Remove takes a widget off the dashboard.
+
+00:00:34.659 --> 00:00:37.641
+The plus button opens the list of all widgets.
+
+00:00:37.641 --> 00:00:40.623
+A plugin can add its own widgets to this list.
+
+00:00:40.623 --> 00:00:44.579
+Select Add, and the widget shows at the end of the dashboard.
+
+00:00:46.163 --> 00:00:48.513
+Reset brings back the first layout.
+
+00:00:48.513 --> 00:00:53.283
+Select Done, and Opfold keeps the layout in the settings of your vault.
