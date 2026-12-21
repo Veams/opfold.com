@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wissensbasis · Opfold-Dokumentation</title>
+    <meta name="description" content="Wissensbasis: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico?v=3" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=3" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-DEfnIeUf.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-7ng_2R68.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <svg class="c-logo__mark" viewBox="0 0 150 104" aria-hidden="true"><use href="../../icons.svg#logo" /></svg>
+          <svg class="c-logo__name" viewBox="0 0 179 104" aria-hidden="true"><use href="../../icons.svg#logo-name" /></svg>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/knowledge-base.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./dashboard.html">Dashboard</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./lets-go.html">Lass loslegen</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./knowledge-base.html" aria-current="page">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-terminal.html">Terminal</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-voice-input.html">Spracheingabe</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./dashboard.html">Dashboard</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./lets-go.html">Lass loslegen</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./knowledge-base.html" aria-current="page">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-terminal.html">Terminal</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-voice-input.html">Spracheingabe</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Wissensbasis</h1>
+<figure class="c-video">
+  <video class="c-video__player" src="../../videos/knowledge.de.mp4" poster="../../videos/knowledge-poster.de.jpg" width="1920" height="1080" controls playsinline preload="metadata" aria-label="Video: Wissensbasis"></video>
+</figure>
+<p>Eine Wissensbasis ist eine Sammlung von Artikeln in deinem Vault. Ein Agent schreibt die Artikel aus deinen Notizen. Opfold beantwortet eine Frage aus diesen Artikeln und nennt jede Quelle.</p>
+<h2 id="wo-die-artikel-liegen">Wo die Artikel liegen</h2>
+<ul>
+<li>Jedes Projekt kann eine eigene Wissensbasis im Ordner <code>llm-wiki/wiki</code> des Projekts haben.</li>
+<li>Die Ordner <code>03 Wiki</code> und <code>10 LLM Wiki</code> sind Wissensbasen des ganzen Vaults. Ändere die Ordner in den Einstellungen des Wissens, im Tab <strong>Ordner und Plugins</strong>.</li>
+</ul>
+<p>Jeder Artikel ist eine Markdown-Datei. Du kannst ihn wie jede andere Notiz lesen und ändern.</p>
+<h2 id="der-bereich-wissen">Der Bereich Wissen</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Tab</th>
+<th>Zweck</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fragen</td>
+<td>Eine Frage stellen und die früheren Fragen lesen</td>
+</tr>
+<tr>
+<td>Artikel</td>
+<td>Die Artikel einer Wissensbasis lesen und ihre Fakten setzen</td>
+</tr>
+<tr>
+<td>Graph</td>
+<td>Die Artikel als Punkte und ihre Links als Linien sehen</td>
+</tr>
+<tr>
+<td>Pflege</td>
+<td>Das Wiki aus seinen Quellen aktualisieren, den Suchindex aufbauen und die Artikel prüfen</td>
+</tr>
+</tbody></table></div>
+<p>Das Zahnrad in der oberen Leiste öffnet die Einstellungen des Wissens.</p>
+<h2 id="die-artikel-lesen">Die Artikel lesen</h2>
+<p><strong>Artikel</strong> zeigt eine Karte für jede Wissensbasis, mit der Zahl der Quellen und der Artikel. Wähle <strong>Öffnen</strong> auf einer Karte. Der Leser hat drei Spalten: die Liste der Artikel, den Artikel und sein Frontmatter.</p>
+<p>Das Frontmatter enthält die Fakten eines Artikels: eine Zusammenfassung, einen Typ, eine Sammlung und die Tags. Der Agent setzt die Fakten bei jeder Aktualisierung. So setzt du sie selbst:</p>
+<ol>
+<li>Wähle <strong>Fakten</strong> über dem Artikel.</li>
+<li>Wähle den Typ, die Sammlung und die Tags.</li>
+<li>Wähle <strong>Fakten speichern</strong>.</li>
+</ol>
+<p>Die App schreibt die Zeile <code>facts_by: me</code> in das Frontmatter. Der Agent behält dann deine Fakten. Diese Änderung braucht keinen Agenten und keine Tokens.</p>
+<h2 id="eine-frage-stellen">Eine Frage stellen</h2>
+<ol>
+<li>Öffne <strong>Wissen</strong>. Wähle <strong>Fragen</strong>.</li>
+<li>Wähle <strong>Neue Frage</strong>.</li>
+<li>Wähle unter <strong>Wikis der Frage</strong> eine Wissensbasis oder alle Wikis.</li>
+<li>Schreibe deine Frage.</li>
+</ol>
+<p>Opfold sucht zuerst die Passagen, die zu deiner Frage passen. Dann antwortet der Agent nur auf Grundlage dieser Passagen. Die Leiste über der Antwort zeigt die vier Schritte: die Frage, die Wikis, die Suche und die Antwort. Die Antwort endet mit <strong>References</strong>: einer Liste der Artikel, die der Agent verwendet hat. Wähle eine Quelle, um den Artikel zu öffnen.</p>
+<p>Nach einer Antwort aus einem Wiki stellt <strong>Über alle Wikis erneut fragen</strong> dieselbe Frage an jede Wissensbasis. Jede Frage ist ein Thread. Wähle einen früheren Thread, um ihn wieder zu lesen.</p>
+<h2 id="eine-gute-antwort-behalten">Eine gute Antwort behalten</h2>
+<p>Wähle <strong>Als Artikel speichern</strong> über einer Antwort. Opfold öffnet eine Chat-Session mit einer vorbereiteten Nachricht. Die Nachricht bittet den Agenten, die Antwort in die Wissensbasis zu schreiben. Du liest die Nachricht und sendest sie.</p>
+<h2 id="pflege">Pflege</h2>
+<p>Jede Wissensbasis geht durch vier Schritte:</p>
+<ol>
+<li><strong>Quellen</strong>: die Dateien, aus denen die Wissensbasis entsteht.</li>
+<li><strong>Wiki</strong>: Ein Agent liest die Quellen und schreibt die Artikel.</li>
+<li><strong>Index</strong>: Die App teilt die Artikel in Abschnitte und nimmt sie in den Suchindex auf.</li>
+<li><strong>Prüfung</strong>: Ein Agent sucht Konflikte und Artikel ohne Quelle.</li>
+</ol>
+<p>Die Tabelle in <strong>Pflege</strong> zeigt den Stand jedes Schritts für jede Wissensbasis.</p>
+<ul>
+<li>Wenn sich eine Quelle nach dem Wiki geändert hat, hat die Zelle <strong>Wiki</strong> die Schaltfläche <strong>Aktualisieren</strong>. Der Dialog zeigt die Quellen, die Arbeit des Agenten und den Index. Starte die Aktualisierung im Hintergrund oder in einer Chat-Session.</li>
+<li>Eine Aktualisierung kostet Tokens. Deshalb startet die App keine Aktualisierung von selbst. Ein Zeitplan kann sie zu einer festen Zeit starten.</li>
+<li>Der Index kostet keine Tokens. Deshalb aktualisiert die App ihn von selbst. <strong>Aufbauen</strong> erstellt den ersten Index einer Wissensbasis.</li>
+<li><strong>Jetzt prüfen</strong> startet die Prüfung. Die Prüfung kann einen neuen Tag, eine neue Sammlung oder einen anderen Typ eines Artikels vorschlagen. Wähle <strong>Vorschläge ansehen</strong>. Nimm einen Vorschlag an, und die App schreibt ihn in die Liste und in jeden Artikel.</li>
+</ul>
+<h2 id="typen-und-tags">Typen und Tags</h2>
+<p>Die Einstellungen des Wissens haben den Tab <strong>Typen und Tags</strong>. Er enthält drei Listen: die Typen, die Sammlungen und die Tags. Die Listen stehen in der Datei <code>.opfold/knowledge.json</code>. Der Agent liest sie bei jeder Aktualisierung aus den Quellen.</p>
+<ul>
+<li>Jeder Typ und jede Sammlung hat eine Bedeutung. Der Agent liest die Bedeutung, wenn er den Eintrag für einen Artikel wählt.</li>
+<li>Jeder Tag hat eine Gruppe und weitere Wörter. Ein Artikel mit einem dieser Wörter bekommt den Tag.</li>
+<li>Jeder Eintrag zeigt, wie viele Artikel ihn nutzen. Wenn mehr als 60 % der Artikel einer Wissensbasis einen Tag nutzen, markiert die Liste den Tag als <strong>Zu breit</strong>. Ein solcher Tag teilt die Artikel nicht.</li>
+<li>Ein neuer Name ändert das Frontmatter jedes Artikels. Dafür braucht es keinen Agenten.</li>
+<li><strong>Zusammenführen</strong> verschiebt die Artikel eines Eintrags zu einem anderen Eintrag. Der alte Name eines Tags wird ein weiteres Wort für den anderen Tag.</li>
+<li>Unter der Liste zeigt die App die Werte, die Artikel nutzen und die nicht in der Liste stehen. Wähle einen Wert, um ihn zur Liste hinzuzufügen.</li>
+</ul>
+<h2 id="verwandte-notizen">Verwandte Notizen</h2>
+<p>Das Link-Symbol im Dateibereich zeigt die Notizen, die auf die geöffnete Datei verweisen, und die Notizen mit ähnlichem Inhalt.</p>
+<p>Opfold vergleicht den Text der geöffneten Notiz mit den Passagen der anderen Notizen. Es zeigt nur Notizen, die gut passen. Die Liste kann deshalb leer sein. Die Suche durchsucht die Wissensbasen sowie die Notizen im Eingangsordner und in den Projekten.</p>
+<h2 id="was-die-suche-braucht">Was die Suche braucht</h2>
+<p>Die Suche nach Passagen stellt das Plugin <a href="./plugin-knowledge-search.html">Wissenssuche</a> bereit. Ohne das Plugin durchsucht die App den reinen Text der Artikel.</p>
+<p>Nach dem ersten Aufbau hält Opfold den Index aktuell. Opfold aktualisiert ihn beim Start der App und eine Minute nach jeder Änderung an einer Notiz. Während Opfold den Index aufbaut oder aktualisiert, zeigt ein Hinweis unten rechts im Fenster das an.</p>
+<h2 id="suchmodell">Suchmodell</h2>
+<p>Das Suchmodell wandelt jede Notiz in Zahlen um, die ihre Bedeutung beschreiben. Wähle das Modell in den Einstellungen des Wissens im Tab <strong>Suchindex</strong>. Im selben Tab baust du den Index für jede Wissensbasis auf.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Modell</th>
+<th>Einsatz</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Standard, viele Sprachen</td>
+<td>Die Voreinstellung. Es versteht Deutsch, Englisch und etwa 100 weitere Sprachen.</td>
+</tr>
+<tr>
+<td>Schnell, nur Englisch</td>
+<td>Ein kleines Modell für englische Notizen. Es verbindet keine Notizen in verschiedenen Sprachen.</td>
+</tr>
+<tr>
+<td>Beste Qualität, viele Sprachen</td>
+<td>Die besten Ergebnisse, auch über Sprachen hinweg. Es braucht etwa 9-mal mehr Rechenzeit und etwa 2 GB Arbeitsspeicher. Nutze es auf einem schnellen Computer.</td>
+</tr>
+</tbody></table></div>
+<p>Wenn du das Modell wechselst, baut Opfold den ganzen Index neu auf. Das kann Minuten bis Stunden dauern. Während des Neuaufbaus findet die Suche weniger Notizen. Beim ersten Aufbau mit einem neuen Modell lädt Opfold das Modell herunter.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./today.html"><span class="c-docs-pager__label">Zurück</span>Heute</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./workflows.html"><span class="c-docs-pager__label">Weiter</span>Workflows</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#wo-die-artikel-liegen">Wo die Artikel liegen</a></li>
+            <li><a class="c-docs-nav__link" href="#der-bereich-wissen">Der Bereich Wissen</a></li>
+            <li><a class="c-docs-nav__link" href="#die-artikel-lesen">Die Artikel lesen</a></li>
+            <li><a class="c-docs-nav__link" href="#eine-frage-stellen">Eine Frage stellen</a></li>
+            <li><a class="c-docs-nav__link" href="#eine-gute-antwort-behalten">Eine gute Antwort behalten</a></li>
+            <li><a class="c-docs-nav__link" href="#pflege">Pflege</a></li>
+            <li><a class="c-docs-nav__link" href="#typen-und-tags">Typen und Tags</a></li>
+            <li><a class="c-docs-nav__link" href="#verwandte-notizen">Verwandte Notizen</a></li>
+            <li><a class="c-docs-nav__link" href="#was-die-suche-braucht">Was die Suche braucht</a></li>
+            <li><a class="c-docs-nav__link" href="#suchmodell">Suchmodell</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>

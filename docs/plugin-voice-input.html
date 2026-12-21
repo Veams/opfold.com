@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Voice input · Opfold documentation</title>
+    <meta name="description" content="Voice input: documentation of Opfold, the app that folds your work into one place." />
+    <link rel="icon" href="../favicon.ico?v=3" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../icon.svg?v=3" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/site-DEfnIeUf.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-7ng_2R68.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Go to the content</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, start page">
+          <svg class="c-logo__mark" viewBox="0 0 150 104" aria-hidden="true"><use href="../icons.svg#logo" /></svg>
+          <svg class="c-logo__name" viewBox="0 0 179 104" aria-hidden="true"><use href="../icons.svg#logo-name" /></svg>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Why Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Tour</a>
+          <a class="c-nav__link" href="../index.html#features">Features</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Documentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../de/docs/plugin-voice-input.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+        <button class="c-theme-switch" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Pages of the documentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./dashboard.html">Dashboard</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./lets-go.html">Let’s go</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-terminal.html">Terminal</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-voice-input.html" aria-current="page">Voice input</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Documentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./dashboard.html">Dashboard</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./lets-go.html">Let’s go</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-terminal.html">Terminal</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-voice-input.html" aria-current="page">Voice input</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Voice input</h1>
+<figure class="c-video">
+  <video class="c-video__player" src="../videos/voice-input.mp4" poster="../videos/voice-input-poster.jpg" width="1920" height="1080" controls playsinline preload="metadata" aria-label="Video: Voice input"></video>
+</figure>
+<p>The plugin adds the voice input to the message field of the chat, of a knowledge question, and of a team room. You speak, and Opfold writes the text into the field. A Whisper model on this computer writes the text, so the audio never leaves the computer.</p>
+<h2 id="how-to-dictate">How to dictate</h2>
+<ul>
+<li>Hold the shortcut <code>⇧⌘D</code> on macOS (<code>Ctrl+Shift+D</code> on Windows and Linux), speak, and release the keys. The text goes into the field at the cursor. The shortcut works on the field with the cursor.</li>
+<li>Or press the shortcut one time, speak, and press it again. Use this for a long text.</li>
+<li>In the chat, you can also open the Actions menu of the message with the lightning button and select <strong>Voice input</strong>. During a dictation, a microphone button shows next to the lightning button. Select it, or the menu item, to end the recording.</li>
+<li>A team room has no Actions menu. There, the microphone button always shows. Hold it while you speak, or press it one time to start and one time to end.</li>
+<li>Press Escape to drop a recording.</li>
+<li>During the recording, a wave next to the microphone button shows the loudness of the microphone. When the wave does not move, Opfold hears no voice.</li>
+<li>After the recording, a hint above the field tells what Opfold does: it writes the text, or it cleans the text.</li>
+<li>Press the microphone button while Opfold works on the text to stop the dictation. During the cleanup, the field then keeps the text as spoken. The button <strong>Keep the text as spoken</strong> in the hint does the same.</li>
+</ul>
+<p>Opfold never sends the message. You read the text, change it when necessary, and send it yourself. A recording ends itself after three minutes.</p>
+<p>To use another key, open <strong>Settings</strong>, select <strong>Keyboard shortcuts</strong>, and change <strong>Voice input: hold the key and speak</strong>.</p>
+<h2 id="voice-note-in-the-menu-bar">Voice note in the menu bar</h2>
+<p>The panel of the menu bar icon has a voice note below its header. Use it when the app window is not open.</p>
+<ol>
+<li>Click the menu bar icon of Opfold.</li>
+<li>Press the microphone button, speak, and press it again. You can record more than one time. Each text goes in at the cursor.</li>
+<li>Change the text when necessary. The first line is the title of the note.</li>
+<li>Select <strong>Save to the inbox</strong>, or press the shortcut of the quick capture (<code>⌘Enter</code>). Opfold saves the note in the inbox folder of the vault.</li>
+</ol>
+<p>The panel closes when you click outside of it. Pin the panel to keep it open during a long recording.</p>
+<h2 id="before-the-first-recording">Before the first recording</h2>
+<p>Download the speech model first. Open <strong>Plugins</strong>, select <strong>Voice input</strong>, and open the <strong>Settings</strong> tab. Below <strong>Speech model</strong>, the row <strong>Model on this computer</strong> shows whether the selected model is on this computer. Select <strong>Download the model</strong>. A bar shows the progress. The download comes from huggingface.co, and after it the model works without a connection.</p>
+<p>A recording never downloads a model. Without the model, the recording stops with a message that names the settings. When you select another speech model, download that model too.</p>
+<p>macOS asks one time for the permission to use the microphone.</p>
+<h2 id="speech-model-and-language">Speech model and language</h2>
+<p>Open <strong>Plugins</strong>, select <strong>Voice input</strong>, and open the <strong>Settings</strong> tab.</p>
+<ul>
+<li><strong>Speech model</strong>: Whisper Small is the default. It needs about 250 MB and about 2 seconds for each recording. Whisper Large Turbo writes a better text, and it needs about 1.1 GB and about 6 seconds for each recording. Whisper Base is the fastest model, and it is weak for German.</li>
+<li><strong>Language</strong>: the automatic selection reads the language of each recording. Select German or English when you always speak one language.</li>
+</ul>
+<p>The model stays in the memory for five minutes after the last recording. Then Opfold frees the memory.</p>
+<h2 id="clean-the-text">Clean the text</h2>
+<p>A model can clean the dictated text: it removes filler words, applies a correction that you speak, and sets the punctuation. It keeps the language of each sentence, and it does not translate. The field gets the text as spoken at once. The cleaned text takes its place when it arrives and when you did not change the field in the meantime. The item <strong>Use the text as spoken</strong> in the Actions menu of the message puts the text as spoken back. In a team room, the undo button next to the microphone does this.</p>
+<p>Select the model in <strong>Clean the text with</strong>. The setting shows <strong>No model</strong>, or an agent of a ready provider with the same agent and model picker as the agent teams. Each provider of <strong>Settings &gt; Providers</strong> is in the list, for example Claude, Codex, Gemini, a LiteLLM server, or the local model of the plugin <strong>Local LLM</strong>.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>The text leaves the computer</th>
+<th>How Opfold asks the model</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>No model</td>
+<td>No</td>
+<td>Not at all. The field keeps the text as spoken. This is the default.</td>
+</tr>
+<tr>
+<td>Local model (llama.cpp)</td>
+<td>No</td>
+<td>One model call to the local server</td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>Yes</td>
+<td>One model call with the API key of <strong>Settings &gt; Providers</strong>, or the Claude CLI with your login</td>
+</tr>
+<tr>
+<td>A server provider, for example LiteLLM</td>
+<td>Yes</td>
+<td>One model call to the server address of <strong>Settings &gt; Providers</strong>. Select a model.</td>
+</tr>
+<tr>
+<td>Each other agent CLI, for example Codex</td>
+<td>Yes</td>
+<td>One turn of the CLI that only reads. The CLI starts for each text, so this is slower.</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>A cloud model gets the dictated text and your terms. It never gets the audio. The hint of the setting <strong>Clean the text with</strong> names this.</li>
+<li>Claude uses the API key when the provider Claude is in the mode &quot;API key&quot; and the model is a full model id, for example <code>claude-haiku-5-5</code>. In each other case, Opfold starts the Claude CLI with your login. The Claude CLI also sends the text to Anthropic. Without a model, Claude uses Claude Haiku.</li>
+<li><strong>Cleanup level</strong>: Light changes punctuation, filler words, and spoken corrections. Full also makes complete sentences, paragraphs, and lists.</li>
+<li>A text of fewer than four words gets no cleanup.</li>
+<li>A direct model call gets no tools and no files. A dictated sentence such as &quot;delete the folder&quot; comes back as text. An agent CLI runs in the vault folder and can read files, but it cannot change a file.</li>
+</ul>
+<h2 id="make-the-plans-of-quot-let-s-go-quot">Make the plans of &quot;Let’s go&quot;</h2>
+<p>&quot;Let’s go&quot; reads a command with a model and makes the steps of a plan. Select the model in <strong>Make the plans with</strong>, with the same choices as for the cleanup. The default is <strong>The model of the text cleanup</strong>. A plan needs more than a cleanup, so a stronger model makes better plans. A small model is faster.</p>
+<h2 id="clean-a-text-on-the-phone">Clean a text on the phone</h2>
+<p>The phone app dictates with the microphone of the keyboard. The screen <strong>Capture</strong> of the phone app has the button <strong>Clean the text</strong>. The phone sends the text to the computer, and the computer cleans it with the model and the level of these settings. The cleaned text replaces the text in the field. The button <strong>Use the original text</strong> puts the text from before the cleanup back. When no cleanup ran, the field keeps the text, and the phone shows the reason.</p>
+<h2 id="my-terms">My terms</h2>
+<p>The speech model writes an unknown word by its sound, for example &quot;Workdreh&quot; for &quot;worktree&quot;. Type your words into <strong>My terms</strong>, with a comma between the words. The cleanup then writes them in this form. The project names of the vault are always in the list.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>The speech to text tool is a part of Opfold. You install nothing.</li>
+<li>The quick capture window has no voice input.</li>
+</ul>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Page before and next page">
+          <a class="c-docs-pager__link" href="./plugin-terminal.html"><span class="c-docs-pager__label">Before</span>Terminal</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./plugin-today.html"><span class="c-docs-pager__label">Next</span>Today</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="On this page">
+          <p class="c-docs-nav__title">On this page</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#how-to-dictate">How to dictate</a></li>
+            <li><a class="c-docs-nav__link" href="#voice-note-in-the-menu-bar">Voice note in the menu bar</a></li>
+            <li><a class="c-docs-nav__link" href="#before-the-first-recording">Before the first recording</a></li>
+            <li><a class="c-docs-nav__link" href="#speech-model-and-language">Speech model and language</a></li>
+            <li><a class="c-docs-nav__link" href="#clean-the-text">Clean the text</a></li>
+            <li><a class="c-docs-nav__link" href="#make-the-plans-of-quot-let-s-go-quot">Make the plans of &amp;quot;Let’s go&amp;quot;</a></li>
+            <li><a class="c-docs-nav__link" href="#clean-a-text-on-the-phone">Clean a text on the phone</a></li>
+            <li><a class="c-docs-nav__link" href="#my-terms">My terms</a></li>
+            <li><a class="c-docs-nav__link" href="#limits">Limits</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Fold your work into one place. Unfold your potential.</p>
+        <a class="c-footer__link" href="../privacy.html">Privacy</a>
+        <a class="c-footer__link" href="../impressum.html">Legal notice</a>
+      </div>
+    </footer>
+  </body>
+</html>
