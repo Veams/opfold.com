@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:07.798
+Das Plugin Local LLM führt ein Modell auf deinem Computer aus, darum verlässt kein Text den Computer.
+
+00:00:07.798 --> 00:00:09.604
+Opfold nutzt dafür llama.
+
+00:00:09.604 --> 00:00:09.893
+cpp.
+
+00:00:09.893 --> 00:00:11.700
+Installiere zuerst llama.
+
+00:00:11.700 --> 00:00:13.940
+cpp, zum Beispiel mit Homebrew.
+
+00:00:14.642 --> 00:00:17.236
+Dann öffnest du den Anbieter llama.
+
+00:00:17.236 --> 00:00:19.088
+cpp in den Einstellungen.
+
+00:00:19.088 --> 00:00:20.570
+Opfold findet llama.
+
+00:00:20.570 --> 00:00:23.682
+cpp von selbst und zeigt es als verfügbar.
+
+00:00:24.384 --> 00:00:33.609
+Um ein Modell zu installieren, gib ein Hugging-Face-Repository mit GGUF-Dateien und nach einem Doppelpunkt die Quantisierung ein.
+
+00:00:33.609 --> 00:00:35.611
+Dann wählst du Installieren.
+
+00:00:35.611 --> 00:00:38.544
+Ein großes Modell braucht einige Minuten.
+
+00:00:39.246 --> 00:00:41.561
+Dieser Computer hat schon ein Modell.
+
+00:00:41.561 --> 00:00:47.006
+Füge es zu den sichtbaren Modellen hinzu, dann zeigen die Modellauswahlen des Chats es.
+
+00:00:47.708 --> 00:00:50.091
+Die erste Chat-Runde startet den llama.
+
+00:00:50.091 --> 00:00:50.764
+cpp-Server.
+
+00:00:50.764 --> 00:00:52.719
+Du kannst ihn auch hier starten.
+
+00:00:52.719 --> 00:00:55.468
+Der Server antwortet nur auf diesem Computer.
+
+00:00:56.169 --> 00:00:58.648
+Jetzt öffnest du einen Chat.
+
+00:00:58.648 --> 00:01:01.127
+Wähle im Agenten-Menü llama.
+
+00:01:01.127 --> 00:01:02.809
+cpp und das Modell.
+
+00:01:06.043 --> 00:01:07.492
+Schreib deine Nachricht.
+
+00:01:07.492 --> 00:01:09.965
+Das Modell auf deinem Computer antwortet.
+
+00:01:09.965 --> 00:01:16.843
+Es kann auch die Dateien des Vaults lesen und ändern, und der Berechtigungsmodus des Chats legt fest, was es darf.
+
+00:01:17.546 --> 00:01:22.347
+Ein Workflow-Schritt und ein Team-Mitglied können auch ein lokales Modell nutzen.
+
+00:01:22.347 --> 00:01:27.386
+Nutze es für private Texte, für einen schnellen Entwurf und für Arbeit ohne Netzwerk.
+
+00:01:28.090 --> 00:01:31.387
+Ein lokales Modell hat ein kleines Kontextfenster.
+
+00:01:31.387 --> 00:01:35.343
+Schalte deshalb im Aktionen-Menü Automatisch fortsetzen ein.
+
+00:01:35.343 --> 00:01:41.210
+Bei vollem Kontextfenster geht der Chat dann in einer neuen Session seiner Gruppe weiter.
+
+00:01:41.911 --> 00:01:45.271
+Das nächste Video zeigt das Chat-Fenster und seine Buttons.
