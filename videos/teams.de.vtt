@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.866
+Ein Agenten-Team ist eine Gruppe von Agenten mit verschiedenen Personas und Modellen.
+
+00:00:05.866 --> 00:00:10.854
+Die Mitglieder besprechen eine Aufgabe in einem Raum, und der Lead entscheidet.
+
+00:00:10.854 --> 00:00:13.380
+Öffne Agenten-Teams in der Seitenleiste.
+
+00:00:14.080 --> 00:00:16.190
+Der Bereich hat drei Tabs.
+
+00:00:16.190 --> 00:00:18.462
+Räume, Teams und Mitglieder.
+
+00:00:18.462 --> 00:00:22.600
+Räume zeigt jeden Lauf eines Teams in drei Gruppen.
+
+00:00:22.600 --> 00:00:25.520
+Braucht dich, In Arbeit und Beendet.
+
+00:00:26.220 --> 00:00:27.884
+Dieser Raum braucht dich.
+
+00:00:27.884 --> 00:00:33.410
+Die UX-Autorin des Release Teams fragt, welchen Namen der günstigste Tarif bekommt.
+
+00:00:33.410 --> 00:00:36.540
+Der Zug des Mitglieds wartet auf deine Antwort.
+
+00:00:37.240 --> 00:00:41.398
+Räume in Arbeit zeigen die Mitglieder, die gerade arbeiten.
+
+00:00:41.398 --> 00:00:43.019
+Ihre Avatare pulsieren.
+
+00:00:43.019 --> 00:00:47.880
+Hier plant das Checkout Team die Cookie-Einstellungen von Aufgabe 17.
+
+00:00:48.582 --> 00:00:52.469
+Ein beendeter Raum enthält die ganze Diskussion als Chat.
+
+00:00:52.469 --> 00:00:55.537
+Die Schrittleiste zeigt die Phasen des Laufs.
+
+00:00:55.537 --> 00:01:00.582
+Das Briefing, die Belege, die Positionen, die Kritik und die Entscheidung.
+
+00:01:01.284 --> 00:01:03.277
+Der Lead schreibt das Briefing.
+
+00:01:03.277 --> 00:01:05.140
+Der Scout sammelt die Belege.
+
+00:01:05.140 --> 00:01:09.124
+Dann schreibt jedes Mitglied eine Position für seinen Bereich.
+
+00:01:10.953 --> 00:01:16.013
+In der Kritik schreibt jedes Mitglied einen Einwand, ein Veto oder keinen Einwand.
+
+00:01:16.013 --> 00:01:23.913
+Hier legt die UX-Autorin ein Veto gegen die gehostete Seite ein, weil eine Weiterleitung einen Schritt für den Kunden hinzufügt.
+
+00:01:24.621 --> 00:01:29.209
+Der Lead nimmt jedes Veto an oder überstimmt es, und nennt den Grund.
+
+00:01:29.209 --> 00:01:34.461
+Die rechte Spalte zeigt die Mitglieder, die Vetos und das Whiteboard des Raums.
+
+00:01:35.168 --> 00:01:36.233
+Du kannst mitreden.
+
+00:01:36.233 --> 00:01:41.334
+Schreib eine Nachricht an den Lead, oder tipp ein At-Zeichen, um ein Mitglied anzusprechen.
+
+00:01:41.334 --> 00:01:43.968
+Das Mitglied liest sie bei seinem nächsten Zug.
+
+00:01:44.674 --> 00:01:50.933
+Das Whiteboard enthält die Ideen, die Diagramme, die offenen Fragen und die Entscheidungen des Teams.
+
+00:01:50.933 --> 00:01:53.474
+Es öffnet sich im Editor, neben dem Raum.
+
+00:01:54.177 --> 00:01:56.585
+Teams zeigt jedes Team als Organigramm.
+
+00:01:56.585 --> 00:02:01.587
+Der Lead steht oben, und die Mitglieder stehen darunter, jedes mit seinem Modell.
+
+00:02:01.587 --> 00:02:04.737
+Wähle Arbeit geben, um einen neuen Raum zu starten.
+
+00:02:06.753 --> 00:02:08.436
+Wähle die Art der Arbeit.
+
+00:02:08.436 --> 00:02:11.936
+Decide a question, Plan a task oder eine eigene Art.
+
+00:02:11.936 --> 00:02:15.233
+Dann wähle die Aufgabe und schreib die Anweisung.
+
+00:02:16.355 --> 00:02:20.077
+Die Zusammenfassung zeigt jedes Mitglied mit seinem Modell.
+
+00:02:20.077 --> 00:02:23.485
+Ändere das Modell eines Mitglieds nur für diesen Lauf.
+
+00:02:23.485 --> 00:02:25.315
+Die Team-Datei bleibt gleich.
+
+00:02:26.016 --> 00:02:28.022
+Mitglieder zeigt eine Matrix.
+
+00:02:28.022 --> 00:02:33.628
+Jede Zeile ist ein Mitglied mit seiner Persona, seinem Agenten und seinem Modell.
+
+00:02:33.628 --> 00:02:37.296
+Jede Spalte ist ein Team, mit dem Lead und dem Scout.
+
+00:02:37.996 --> 00:02:41.936
+Das Zahnrad öffnet die Einstellungen der Agenten-Teams.
+
+00:02:41.936 --> 00:02:47.596
+Teams legt die Mitglieder, den Lead, den Scout und das Budget jedes Teams fest.
+
+00:02:48.296 --> 00:02:51.869
+Arten der Arbeit sind Markdown-Dateien im Ordner kinds.
+
+00:02:51.869 --> 00:02:57.976
+Jede Art hat einen Prompt, die Phasen des Laufs und die Mitglieder, die Dateien ändern dürfen.
+
+00:02:58.674 --> 00:03:04.354
+Ordner und Whiteboard legt den Ordner der Teams und die Abschnitte eines neuen Whiteboards fest.
+
+00:03:05.057 --> 00:03:08.583
+Jetzt kennst du Aufgaben, Workflows und Agenten-Teams.
+
+00:03:08.583 --> 00:03:10.737
+Bündle deine Arbeit an einem Ort.

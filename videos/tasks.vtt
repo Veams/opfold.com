@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.884
+A task is one piece of work in a project.
+
+00:00:03.884 --> 00:00:08.673
+Each task is a Markdown file in the folder of its project.
+
+00:00:08.673 --> 00:00:10.820
+Open Tasks in the sidebar.
+
+00:00:11.520 --> 00:00:14.110
+Search by id, title, or Jira key.
+
+00:00:14.110 --> 00:00:17.249
+Filter by project, by type, or by state.
+
+00:00:17.249 --> 00:00:23.840
+The quick filters show the tasks in review, the running tasks, and the pinned tasks.
+
+00:00:24.540 --> 00:00:30.860
+Each row has a field for the state, the actions of the task, and a pin that keeps an important task at the top.
+
+00:00:31.562 --> 00:00:40.207
+The board shows the same tasks in their phases: the backlog, the planning, the implementation, the review, and done.
+
+00:00:40.207 --> 00:00:43.562
+Each card shows the step of its workflow run.
+
+00:00:44.261 --> 00:00:46.860
+To add a task, select New task.
+
+00:00:46.860 --> 00:00:48.703
+First choose the type.
+
+00:00:48.703 --> 00:00:53.061
+Each type has its own states and its own properties.
+
+00:00:53.763 --> 00:00:57.203
+Choose the project, and write the goal and a short headline.
+
+00:01:01.970 --> 00:01:09.289
+The properties of the type follow: the personas, the Jira key, the branch, the plan review, and the worktree.
+
+00:01:09.289 --> 00:01:13.250
+The summary shows each file and each state of the new task.
+
+00:01:14.342 --> 00:01:15.771
+Select Create task.
+
+00:01:15.771 --> 00:01:20.582
+Opfold writes the task folder, and the new task opens as a page.

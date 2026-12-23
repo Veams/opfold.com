@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.195
+Plugins erweitern Opfold.
+
+00:00:02.195 --> 00:00:06.740
+Öffne die Plugins mit dem Stecker-Symbol unten in der Symbolleiste.
+
+00:00:07.440 --> 00:00:10.732
+Die Plugin-Seite beginnt mit der Plugin-Bibliothek.
+
+00:00:10.732 --> 00:00:13.248
+Links stehen die Plugins deines Vaults.
+
+00:00:13.248 --> 00:00:17.120
+Die Marke Aus zeigt ein Plugin, das nicht eingeschaltet ist.
+
+00:00:17.822 --> 00:00:20.258
+Opfold bringt eine Reihe von Plugins mit.
+
+00:00:20.258 --> 00:00:24.417
+Schalte ein Plugin mit seinem Schalter ein, zum Beispiel Karteikarten.
+
+00:00:24.417 --> 00:00:27.982
+Das Symbol des Plugins erscheint sofort in der Symbolleiste.
+
+00:00:28.685 --> 00:00:30.653
+Das Plugin funktioniert sofort.
+
+00:00:30.653 --> 00:00:34.845
+Karteikarten zeigt die Stapel deiner Projekte und einen Lernmodus.
+
+00:00:39.180 --> 00:00:43.328
+Weitere Plugins findest du in der Opfold-Bibliothek auf GitHub.
+
+00:00:43.328 --> 00:00:44.447
+Suche ein Plugin.
+
+00:00:44.447 --> 00:00:50.700
+Jede Karte zeigt die Version, und die Marke „führt Code aus“ zeigt ein Plugin mit eigenem Code.
+
+00:00:51.403 --> 00:00:56.976
+Das Plugin Interaktive Seiten zeigt Quiz-Seiten und andere HTML-Seiten des Vaults.
+
+00:00:56.976 --> 00:00:59.083
+Installiere es mit einem Klick.
+
+00:00:59.784 --> 00:01:02.530
+Ein Plugin mit Code startet nicht von selbst.
+
+00:01:02.530 --> 00:01:06.740
+Wenn du es einschaltest, zeigt Opfold die Berechtigungen des Plugins.
+
+00:01:06.740 --> 00:01:09.304
+Gib sie frei, um das Plugin einzuschalten.
+
+00:01:10.005 --> 00:01:14.179
+Jeder Vault entscheidet außerdem, ob Plugins mit Code laufen dürfen.
+
+00:01:14.179 --> 00:01:16.327
+Dieser Vault erlaubt es noch nicht.
+
+00:01:16.327 --> 00:01:19.765
+Der Schalter ist im Tab Allgemein der Plugin-Bibliothek.
+
+00:01:20.466 --> 00:01:22.957
+Schalte den Schalter ein und bestätige.
+
+00:01:22.957 --> 00:01:28.706
+Jetzt können Plugins mit Code in diesem Vault laufen, nachdem du jedes einzelne freigibst.
+
+00:01:29.407 --> 00:01:30.610
+Das Plugin läuft.
+
+00:01:30.610 --> 00:01:37.681
+Seine Seite zeigt die Version und die Tabs Aktionen, Einstellungen, So funktioniert es und Beiträge.
+
+00:01:37.681 --> 00:01:40.367
+So funktioniert es erklärt das Plugin.
+
+00:01:41.072 --> 00:01:44.392
+Das Plugin fügt sein Symbol zur Symbolleiste hinzu.
+
+00:01:44.392 --> 00:01:47.907
+Seine Ansicht listet die Seiten des Vaults nach Thema.
+
+00:01:47.907 --> 00:01:50.512
+Öffnen zeigt eine Seite im Dateibereich.
+
+00:01:51.213 --> 00:01:53.728
+Das Quiz ist eine einfache HTML-Datei.
+
+00:01:53.728 --> 00:01:55.184
+Beantworte die Fragen.
+
+00:01:55.184 --> 00:02:01.933
+Die Seite schickt das Ergebnis an das Plugin, und die Ansicht zeigt das letzte und das beste Ergebnis.
+
+00:02:02.639 --> 00:02:07.743
+Du kannst ein Plugin auch von einer Git-Adresse oder aus einem Ordner installieren.
+
+00:02:07.743 --> 00:02:13.279
+Aktualisieren lädt eine neue Version eines Plugins, und Entfernen löscht es aus dem Vault.
+
+00:02:16.370 --> 00:02:18.757
+Das nächste Video zeigt die Bundles.
+
+00:02:18.757 --> 00:02:23.730
+Ein Bundle fügt Personas, Skills und Plugins für eine Art von Arbeit hinzu.
