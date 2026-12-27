@@ -1,0 +1,223 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.673
+Wissen enthält das dauerhafte Wissen deines Vaults.
+
+00:00:03.673 --> 00:00:06.846
+Ein Agent schreibt Wiki-Artikel aus deinen Notizen.
+
+00:00:06.846 --> 00:00:10.766
+Dann stellst du eine Frage, und die Antwort nennt ihre Quellen.
+
+00:00:10.766 --> 00:00:12.820
+Öffne Wissen in der Seitenleiste.
+
+00:00:13.526 --> 00:00:15.290
+Der Bereich hat vier Tabs.
+
+00:00:15.290 --> 00:00:17.597
+Fragen, Artikel, Graph und Pflege.
+
+00:00:17.597 --> 00:00:21.126
+Jeder Tab ist ein Teil der Arbeit mit deinem Wissen.
+
+00:00:21.829 --> 00:00:25.404
+Artikel zeigt eine Karte für jede Wissensbasis.
+
+00:00:25.404 --> 00:00:29.663
+Ein Projekt mit einem Wiki-Ordner ist eine Wissensbasis.
+
+00:00:29.663 --> 00:00:34.149
+Der Ordner 03 Wiki ist eine Wissensbasis des ganzen Vaults.
+
+00:00:34.851 --> 00:00:40.123
+Jede Karte zählt die Quellen, die Artikel und das Datum des neuesten Artikels.
+
+00:00:40.123 --> 00:00:42.691
+Wähle Öffnen, um die Artikel zu lesen.
+
+00:00:43.393 --> 00:00:45.142
+Der Leser hat drei Spalten.
+
+00:00:45.142 --> 00:00:48.707
+Die Liste der Artikel, den Artikel und das Frontmatter.
+
+00:00:48.707 --> 00:00:53.633
+Ein Artikel ist eine Markdown-Datei, so kannst du ihn auch im Editor ändern.
+
+00:00:54.335 --> 00:00:57.773
+Das Frontmatter enthält die Fakten des Artikels.
+
+00:00:57.773 --> 00:01:02.071
+Eine Zusammenfassung, einen Typ, eine Sammlung und die Tags.
+
+00:01:02.071 --> 00:01:05.295
+Der Agent setzt sie bei jeder Aktualisierung.
+
+00:01:05.998 --> 00:01:08.914
+Um die Fakten selbst zu setzen, wähle Fakten.
+
+00:01:08.914 --> 00:01:11.572
+Wähle den Typ, die Sammlung und die Tags.
+
+00:01:11.572 --> 00:01:14.878
+Hier bekommen die Interviews auch den Tag checkout.
+
+00:01:15.579 --> 00:01:20.090
+Fakten speichern schreibt das Frontmatter mit der Zeile facts by me.
+
+00:01:20.090 --> 00:01:22.411
+Der Agent behält dann deine Fakten.
+
+00:01:22.411 --> 00:01:26.059
+Diese Änderung braucht keinen Agenten und keine Tokens.
+
+00:01:26.763 --> 00:01:30.962
+Der Graph zeigt die Artikel als Punkte und ihre Links als Linien.
+
+00:01:30.962 --> 00:01:33.803
+Wähle einen Punkt, um den Artikel zu öffnen.
+
+00:01:34.506 --> 00:01:38.100
+In Fragen wählst du Neue Frage und schreibst die Frage.
+
+00:01:38.100 --> 00:01:41.107
+Opfold sucht zuerst die passenden Textstellen.
+
+00:01:41.107 --> 00:01:44.506
+Dann antwortet der Agent nur aus diesen Textstellen.
+
+00:01:48.546 --> 00:01:51.702
+Die Leiste über der Antwort zeigt die vier Schritte.
+
+00:01:51.702 --> 00:01:57.346
+Die Frage, die Wikis, die sie liest, die Suche mit den zitierten Textstellen und die Antwort.
+
+00:01:58.052 --> 00:01:59.986
+Die Antwort endet mit den Quellen.
+
+00:01:59.986 --> 00:02:03.228
+Jede Quelle ist ein Artikel, den die Antwort genutzt hat.
+
+00:02:03.228 --> 00:02:05.732
+Wähle eine Quelle, um den Artikel zu öffnen.
+
+00:02:06.433 --> 00:02:10.525
+Wikis der Frage wählt die Wissensbasen für die nächste Frage.
+
+00:02:10.525 --> 00:02:14.080
+Wähle ein Wiki für eine enge Antwort oder alle Wikis.
+
+00:02:14.080 --> 00:02:15.824
+Jede Frage ist ein Thread.
+
+00:02:15.824 --> 00:02:19.313
+Wähle einen früheren Thread, um ihn wieder zu lesen.
+
+00:02:20.019 --> 00:02:24.034
+Um eine gute Antwort zu behalten, wähle Als Artikel speichern.
+
+00:02:24.034 --> 00:02:26.819
+Der Agent schreibt die Antwort in das Wiki.
+
+00:02:27.519 --> 00:02:30.233
+Pflege hält jede Wissensbasis aktuell.
+
+00:02:30.233 --> 00:02:32.375
+Jede geht durch vier Schritte.
+
+00:02:32.375 --> 00:02:36.159
+Die Quellen, das Wiki, den Suchindex und die Prüfung.
+
+00:02:38.042 --> 00:02:42.786
+Website Relaunch hat eine Quelle, die sich nach dem Wiki geändert hat.
+
+00:02:42.786 --> 00:02:44.142
+Wähle Aktualisieren.
+
+00:02:44.142 --> 00:02:48.682
+Der Dialog zeigt die Quellen, die Arbeit des Agenten und den Index.
+
+00:02:49.384 --> 00:02:54.853
+Der Agent liest nur die geänderten Quellen und schreibt die neuen und die geänderten Artikel.
+
+00:02:54.853 --> 00:03:01.144
+Starte die Aktualisierung im Hintergrund oder in einer Chat-Sitzung, in der du jedem Schritt folgen kannst.
+
+00:03:01.845 --> 00:03:05.909
+Die App baut den Suchindex selbst, und er kostet keine Tokens.
+
+00:03:05.909 --> 00:03:09.317
+Der Index von Website Relaunch hat sechs Abschnitte.
+
+00:03:09.317 --> 00:03:12.725
+Die Prüfung sucht Konflikte und Artikel ohne Quelle.
+
+00:03:13.430 --> 00:03:17.089
+Die Prüfung schlägt auch neue Tags und bessere Typen vor.
+
+00:03:17.089 --> 00:03:18.437
+Öffne die Vorschläge.
+
+00:03:18.437 --> 00:03:23.830
+Nimm einen Vorschlag an, und die App schreibt ihn in die Liste und in jeden Artikel.
+
+00:03:24.641 --> 00:03:28.104
+Das Zahnrad öffnet die Einstellungen der Wissensbasen.
+
+00:03:28.104 --> 00:03:32.721
+Wissensbasen zeigt das Wiki und den Index jeder Basis mit ihren Quellen.
+
+00:03:33.808 --> 00:03:35.989
+Suchindex wählt das Modell der Suche.
+
+00:03:35.989 --> 00:03:40.645
+Das Standardmodell versteht Deutsch, Englisch und etwa hundert andere Sprachen.
+
+00:03:40.645 --> 00:03:42.768
+Die Suche läuft auf deinem Computer.
+
+00:03:43.470 --> 00:03:52.421
+Aus Quellen aktualisieren legt die Quellen jeder Basis fest, die Ordner, die der Agent nicht lesen darf, und den Prompt der Aktualisierung.
+
+00:03:52.421 --> 00:03:56.670
+Ein Zeitplan kann die Aktualisierung zu einer festen Zeit starten.
+
+00:03:57.371 --> 00:04:04.811
+Ordner und Plugins legt die Wiki-Ordner fest und schaltet die Plugins Knowledge Search und Knowledge Graph ein oder aus.
+
+00:04:05.519 --> 00:04:09.340
+Typen und Tags enthält die drei Listen, die der Agent nutzt.
+
+00:04:09.340 --> 00:04:11.187
+Jeder Typ hat eine Bedeutung.
+
+00:04:11.187 --> 00:04:15.519
+Der Agent liest die Bedeutung, wenn er den Typ eines Artikels wählt.
+
+00:04:16.220 --> 00:04:19.442
+Die Tags zeigen, wie viele Artikel sie nutzen.
+
+00:04:19.442 --> 00:04:24.837
+Der Tag website ist an jedem Artikel, so markiert die Liste ihn als zu breit.
+
+00:04:24.837 --> 00:04:27.500
+Ein Tag an jedem Artikel teilt nichts.
+
+00:04:28.202 --> 00:04:32.107
+Um einen Tag umzubenennen, änderst du seinen Namen und speicherst.
+
+00:04:32.107 --> 00:04:34.829
+Die App ändert das Frontmatter jedes Artikels.
+
+00:04:34.829 --> 00:04:41.162
+Zusammenführen verschiebt die Artikel zu einem anderen Tag, und der alte Name wird ein weiteres Wort dafür.
+
+00:04:41.867 --> 00:04:47.586
+Unter der Liste zeigt die App die Werte, die Artikel nutzen und die nicht in der Liste stehen.
+
+00:04:47.586 --> 00:04:50.507
+Wähle einen Wert, um ihn zur Liste hinzuzufügen.
+
+00:04:51.210 --> 00:04:54.170
+Das nächste Video zeigt die Skills deiner Agenten.

@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:06.426
+Ein Skill ist eine Anleitung für einen Agenten, zum Beispiel, wie er eine Aufgabe plant.
+
+00:00:06.426 --> 00:00:09.726
+Die Skills liegen im Ordner skills deines Vaults.
+
+00:00:09.726 --> 00:00:12.420
+Öffne die Einstellungen und dann Skills.
+
+00:00:13.123 --> 00:00:18.846
+Die geteilten Skills gehören zum Vault, so bekommt jede Person des Vaults dieselben Skills.
+
+00:00:18.846 --> 00:00:24.003
+Wähle einen Skill, um seinen Namen, seine Version und seine Beschreibung zu lesen.
+
+00:00:24.705 --> 00:00:28.605
+Jede Agenten-CLI liest die Skills aus ihrem eigenen Ordner.
+
+00:00:28.605 --> 00:00:35.745
+Alle mit Agenten abgleichen kopiert die Skills in die Ordner von Claude Code, Codex und den anderen Agenten.
+
+00:00:36.447 --> 00:00:41.902
+Um einen geteilten Skill nur für deinen Computer anzupassen, wähle Lokal erweitern.
+
+00:00:41.902 --> 00:00:46.767
+Opfold kopiert den Skill in einen lokalen Skill, und du änderst die Kopie.
+
+00:00:47.468 --> 00:00:52.039
+Ein lokaler Skill kennt die Version des geteilten Skills, den er erweitert.
+
+00:00:52.039 --> 00:00:56.428
+Wenn der Vault eine neue Version bekommt, zeigt der lokale Skill sie an.
+
+00:00:57.130 --> 00:01:00.063
+Änderungen anzeigen vergleicht die zwei Versionen.
+
+00:01:00.063 --> 00:01:05.050
+Passe deinen lokalen Skill an, wenn es nötig ist, und übernimm dann die neue Version.
+
+00:01:06.933 --> 00:01:10.830
+Ein Skill kann neben seiner Anleitung eine Datei opfold.
+
+00:01:10.830 --> 00:01:11.596
+yaml haben.
+
+00:01:11.596 --> 00:01:20.853
+Die Datei sagt Opfold, welchen Aufgabenstatus der Skill braucht, welchen Status er setzt und welche Dateien der Agent schreiben muss.
+
+00:01:21.555 --> 00:01:24.381
+Im Chat zeigt ein Schrägstrich die Skills.
+
+00:01:24.381 --> 00:01:26.400
+Opfold liest die Datei opfold.
+
+00:01:26.400 --> 00:01:31.715
+yaml, prüft die Aufgabe und schreibt den Schritt in die Zeitleiste der Aufgabe.
+
+00:01:32.417 --> 00:01:34.145
+Das ist das Ende der Tour.
+
+00:01:34.145 --> 00:01:36.337
+Bündle deine Arbeit an einem Ort.
