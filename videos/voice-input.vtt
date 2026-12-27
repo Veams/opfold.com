@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.904
+With the voice input, you speak, and Opfold writes the text into the message field.
+
+00:00:05.904 --> 00:00:11.700
+A Whisper model on this computer writes the text, so the audio never leaves the computer.
+
+00:00:12.400 --> 00:00:16.987
+Before the first recording, download the speech model on the tab Settings.
+
+00:00:16.987 --> 00:00:18.784
+Whisper Small is the default.
+
+00:00:18.784 --> 00:00:24.240
+The download comes from Hugging Face, and after it the model works without a connection.
+
+00:00:24.942 --> 00:00:27.921
+The automatic language reads the language of each recording.
+
+00:00:27.921 --> 00:00:29.262
+A fixed language is faster.
+
+00:00:29.963 --> 00:00:35.708
+A model can also clean the text: it removes filler words and sets the punctuation.
+
+00:00:35.708 --> 00:00:38.930
+A local model keeps the text on this computer.
+
+00:00:38.930 --> 00:00:44.043
+Under My terms, you list the words that the cleanup must write correctly.
+
+00:00:44.750 --> 00:00:46.516
+Now dictate in the chat.
+
+00:00:46.516 --> 00:00:50.786
+Click into the message field, and press Shift, Command, D.
+
+00:00:50.786 --> 00:00:53.878
+The button turns red while Opfold records.
+
+00:00:53.878 --> 00:00:56.750
+Speak, and then press the button again.
+
+00:00:58.631 --> 00:01:01.668
+The text goes into the field at the cursor.
+
+00:01:01.668 --> 00:01:03.928
+Opfold never sends it by itself.
+
+00:01:03.928 --> 00:01:07.671
+Read the text, change it when necessary, and send it.
+
+00:01:08.374 --> 00:01:12.509
+The Actions menu of the message has the voice input too.
+
+00:01:12.509 --> 00:01:17.309
+You can also hold Shift, Command, D, speak, and release the keys.
+
+00:01:17.309 --> 00:01:19.155
+Escape drops a recording.
+
+00:01:19.155 --> 00:01:23.734
+A team room and a knowledge question have the voice input too.
+
+00:01:24.436 --> 00:01:27.690
+The next video shows the local models with llama.
+
+00:01:27.690 --> 00:01:27.956
+cpp.
