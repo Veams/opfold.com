@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Terminal · Opfold-Dokumentation</title>
+    <meta name="description" content="Terminal: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico?v=3" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=3" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-R7VcgOOv.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-CEJoKfnl.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <svg class="c-logo__mark" viewBox="0 0 150 104" aria-hidden="true"><use href="../../icons.svg#logo" /></svg>
+          <svg class="c-logo__name" viewBox="0 0 179 104" aria-hidden="true"><use href="../../icons.svg#logo-name" /></svg>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/plugin-terminal.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./dashboard.html">Dashboard</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./lets-go.html">Lass loslegen</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-terminal.html" aria-current="page">Terminal</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-voice-input.html">Spracheingabe</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./dashboard.html">Dashboard</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link" href="./lets-go.html">Lass loslegen</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./plugin-terminal.html" aria-current="page">Terminal</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-voice-input.html">Spracheingabe</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Terminal</h1>
+<p>Das Plugin fügt einen Terminalbereich unter dem Hauptbereich hinzu. Du führst deine Befehle aus, ohne die App zu verlassen. Jeder Tab startet deine Login-Shell mit deinen Einstellungen, zum Beispiel zsh mit deiner <code>.zshrc</code> und deinem Prompt-Theme.</p>
+<h2 id="so-oeffnest-du-den-bereich">So öffnest du den Bereich</h2>
+<ul>
+<li>Drücke <code>⇧⌘T</code> unter macOS (<code>Strg+Umschalt+T</code> unter Windows und Linux).</li>
+<li>Oder wähle die Terminal-Schaltfläche in der Plugin-Leiste, unter den Plugin-Symbolen. Die Schaltfläche ist standardmäßig ausgeblendet. Zum Einblenden öffnest du <strong>Plugins</strong>, wählst <strong>Terminal</strong> und schaltest im Tab <strong>Einstellungen</strong> die Option <strong>Symbol in der Symbolleiste</strong> ein.</li>
+</ul>
+<p>Beim ersten Öffnen startet ein Tab im Ordner des Vaults. Für eine andere Taste öffnest du <strong>Einstellungen</strong>, wählst <strong>Tastenkürzel</strong> und änderst <strong>Terminalbereich ein- oder ausblenden</strong>.</p>
+<h2 id="tabs">Tabs</h2>
+<ul>
+<li>Die Schaltfläche <strong>+</strong> öffnet einen neuen Tab im Ordner des Vaults.</li>
+<li>Die Schließen-Schaltfläche eines Tabs beendet die Shell des Tabs.</li>
+<li>Der Befehl <code>exit</code> schließt den Tab der Shell. Eine Shell, die mit einem Fehler endet, behält ihren Tab und zeigt den Exit-Code.</li>
+<li>Der Bereich behält die Tabs und ihre Ausgabe, wenn du ihn ausblendest.</li>
+<li>Ziehe den oberen Rand des Bereichs, um die Höhe zu ändern. Ein Doppelklick auf den Rand stellt die Standardhöhe wieder her. Die App merkt sich die Höhe.</li>
+</ul>
+<h2 id="terminal-aus-einem-aktionen-menue-oeffnen">Terminal aus einem Aktionen-Menü öffnen</h2>
+<p>Das Menü <strong>Aktionen</strong> einer Aufgabe mit einem Branch hat den Eintrag <strong>Terminal öffnen</strong>, auf dem Aufgaben-Board und in der Aufgabenliste. Der Eintrag öffnet einen Tab im Git-Worktree des Branches. Hat der Branch keinen Worktree, öffnet sich der Tab im Repository des Projekts (dem Wert <code>local</code> der Projektnotiz). Der Titel des Tabs zeigt den Branch oder den Namen des Projekts.</p>
+<p>Auch das Menü <strong>Aktionen</strong> der geöffneten Datei hat den Eintrag <strong>Terminal öffnen</strong>:</p>
+<ul>
+<li>Bei einer Aufgabendatei mit einem Branch öffnet sich der Tab im Worktree des Branches, wie oben.</li>
+<li>Bei jeder anderen Datei öffnet sich der Tab im Ordner der Datei.</li>
+</ul>
+<h2 id="einen-befehlsblock-einfuegen-oder-ausfuehren">Einen Befehlsblock einfügen oder ausführen</h2>
+<p>Ein Befehlsblock ist ein Codeblock mit einer Shell-Sprache, zum Beispiel <code>bash</code>, <code>sh</code>, <code>zsh</code>, <code>console</code> oder <code>powershell</code>. Ein Befehlsblock erscheint in einer Chat-Antwort, in einer Notiz und auf einer Einstellungsseite. Der Block hat zwei Schaltflächen dieses Plugins:</p>
+<ul>
+<li><strong>In den Terminalbereich einfügen</strong> öffnet einen neuen Tab im Ordner des Vaults und fügt den Befehl am Prompt ein. Der Befehl läuft nicht. Lies den Befehl, ändere ihn bei Bedarf und drücke Enter.</li>
+<li><strong>Im Terminalbereich ausführen</strong> öffnet einen neuen Tab im Ordner des Vaults, fügt den Befehl am Prompt ein und drückt Enter.</li>
+</ul>
+<p>Die Ausführen-Schaltfläche startet den Befehl sofort. Lies den Befehl, bevor du die Schaltfläche wählst.</p>
+<p>Ist das Plugin aus, zeigt der Block die Einfügen-Schaltfläche deaktiviert an. Schalte das Plugin ein, um die Schaltfläche zu nutzen.</p>
+<h2 id="die-ausgabe-eines-befehls-an-den-chat-senden">Die Ausgabe eines Befehls an den Chat senden</h2>
+<p>Ein Befehlsblock in einer Chat-Antwort kennt seine Session. Fügst du den Befehl aus dem Block ein oder führst ihn aus, verfolgt der Terminalbereich den Befehl:</p>
+<ol>
+<li>Der Befehl startet. Der Composer der Session zeigt den Befehl mit dem Zustand <strong>Läuft…</strong>.</li>
+<li>Während der Befehl läuft, zeigt der Composer die bisherige Ausgabe. Wähle den Befehl im Composer, um die Ausgabe zu lesen.</li>
+<li>Der Befehl endet. Der Composer zeigt den Exit-Code und die ganze Ausgabe.</li>
+<li>Sende deine Nachricht. Die Nachricht nimmt die Ausgabe mit, so liest der Agent das Ergebnis des Befehls. Willst du die Ausgabe nicht senden, entferne sie mit ihrer Schließen-Schaltfläche.</li>
+</ol>
+<p>Die Ausgabe bleibt im Composer ihrer Session, auch wenn du eine andere Session öffnest. Die App sendet die Ausgabe nie von selbst, denn eine Ausgabe kann ein Geheimnis enthalten. Der Composer behält bis zu 500 Zeilen der Ausgabe. Schließt du den Tab vor dem Ende des Befehls, behält der Composer die Ausgabe ohne Exit-Code.</p>
+<p>Sendest du die Nachricht, während der Befehl noch läuft, nimmt die Nachricht die bisherige Ausgabe mit. Der Composer zeigt die Ausgabe dann wieder, wenn der Befehl endet.</p>
+<h3 id="shell-integration">Shell-Integration</h3>
+<p>Der Bereich erkennt Start und Ende eines Befehls über die Shell-Integration. Die App startet jede Shell mit einem kleinen Hook. Der Hook schreibt vor und nach jedem Befehl eine unsichtbare Markierung, mit dem Exit-Code. Der Hook ändert deine Einstellungen nicht:</p>
+<ul>
+<li><strong>zsh:</strong> Die App setzt <code>ZDOTDIR</code> auf einen Ordner der App. Jede Startdatei dieses Ordners liest zuerst deine Startdatei, zum Beispiel <code>~/.zshrc</code>. Danach setzt die App <code>ZDOTDIR</code> wieder auf deinen Wert.</li>
+<li><strong>bash:</strong> Die App startet bash mit <code>--init-file</code>. Die Datei liest zuerst deine Login-Dateien (<code>/etc/profile</code>, dann <code>~/.bash_profile</code>, <code>~/.bash_login</code> oder <code>~/.profile</code>). bash 3.2, die bash von macOS, hat kein <code>PS0</code>, deshalb nutzt der Hook den <code>DEBUG</code>-Trap. Ein eigener <code>DEBUG</code>-Trap läuft dann nicht.</li>
+<li><strong>fish:</strong> Die App fügt den Hook mit <code>--init-command</code> nach deiner Konfiguration hinzu.</li>
+<li><strong>PowerShell:</strong> Die App fügt den Hook mit <code>-EncodedCommand</code> nach deinem Profil hinzu. Der Hook funktioniert auch, wenn die Ausführungsrichtlinie Skripte sperrt. Ohne das Modul PSReadLine kennt der Bereich den genauen Start eines Befehls nicht. Die Ausgabe kann dann die Zeile des Befehls enthalten.</li>
+</ul>
+<p>Eine andere Shell, zum Beispiel <code>sh</code> oder <code>nu</code>, startet ohne Hook. Ihre Ausgabe geht nicht an den Chat. Nutze für eine solche Shell die Chat-Schaltfläche des Bereichs.</p>
+<p>Die App schreibt die Hook-Dateien von zsh und bash in den Ordner <code>shell-integration</code> im Datenordner der App.</p>
+<h2 id="die-ausgabe-an-eine-session-geben">Die Ausgabe an eine Session geben</h2>
+<p>Jeder Tab hat eine Chat-Schaltfläche neben seiner Schließen-Schaltfläche. Die Schaltfläche fügt die Ausgabe ihres Tabs an die Nachricht der offenen Session an. Die Session bleibt offen, und der Text, den du im Nachrichtenfeld geschrieben hast, bleibt vor der Ausgabe stehen. Ist keine Session offen, erhält die Nachricht einer neuen Session die Ausgabe.</p>
+<p>Halte Befehlstaste und Umschalttaste und klicke auf die Chat-Schaltfläche, um eine neue Session mit der Ausgabe zu starten. Unter Windows und Linux hältst du Strg und Umschalttaste.</p>
+<p>Die Nachricht erhält den Text, den du im Tab markiert hast. Hast du nichts markiert, erhält die Nachricht die letzten 200 Zeilen des Tabs. Die Nachricht bittet den Agenten, die Ausgabe zu erklären und einen Fehler zu beheben. Ändere die Nachricht bei Bedarf und sende sie ab.</p>
+<h2 id="das-terminal-vom-handy-nutzen">Das Terminal vom Handy nutzen</h2>
+<p>Die Opfold-App auf deinem Handy kann die Terminal-Tabs dieser App zeigen. Du liest die Ausgabe, sendest eine Zeile und sendest Tasten wie Ctrl+C. Du kannst auch einen Tab öffnen und schließen.</p>
+<p>Eine Shell kann alles auf diesem Computer tun. Deshalb hat das Terminal auf dem Handy diese Schutzmaßnahmen:</p>
+<ul>
+<li><strong>Standardmäßig aus.</strong> Du schaltest es für jedes Handy nur in der Desktop-App ein. Öffne <strong>Einstellungen</strong>, wähle <strong>Verbindungen</strong>, wähle <strong>Fernzugriff</strong> und schalte den Schalter <strong>Terminal</strong> des Handys ein. Eine neue Kopplung des Handys schaltet den Schalter wieder aus.</li>
+<li><strong>Nur über das Relay.</strong> Das Handy sendet jede Terminal-Anfrage über das Relay, auch im Heimnetz. Das Siegel des Relays nennt das Handy, so prüft die App den Schalter dieses Handys.</li>
+<li><strong>Face ID.</strong> Das Handy fragt nach Face ID, Touch ID oder dem Code, bevor es das Terminal zeigt. Das Handy sperrt das Terminal wieder nach 5 Minuten ohne Eingabe, wenn die App in den Hintergrund geht und wenn du den Bildschirm verlässt.</li>
+<li><strong>Sichtbar auf diesem Computer.</strong> Ein Tab, den das Handy öffnet, erscheint im Bereich eines Fensters des aktiven Vaults. Ein Tab, den das Handy nutzt, hat ein Handy-Zeichen.</li>
+<li><strong>Audit-Log.</strong> Die Datei <code>~/.opfold/terminal-audit.log</code> hält jede Zeile, jede Taste und jedes Öffnen und Schließen eines Handys fest.</li>
+</ul>
+<p>Das Handy zeigt den Tab in der Größe der Shell auf diesem Computer. Ein breiter Tab scrollt auf dem Handy zur Seite. Das Handy erhält die neuesten 200.000 Zeichen der Ausgabe eines Tabs.</p>
+<h2 id="grenzen">Grenzen</h2>
+<ul>
+<li>Der Bereich hat keine geteilte Ansicht.</li>
+<li>Die Shells laufen nur auf diesem Computer. Das Handy zeigt die Tabs dieser App und kann ohne diese App keine Shell starten.</li>
+<li>Das Handy sendet eine Zeile auf einmal, nicht jeden Tastendruck. Ein Vollbildprogramm wie vim ist vom Handy aus schwer zu bedienen.</li>
+<li>Ein Neuladen des Fensters beendet die Shells des Fensters.</li>
+<li>Der Bereich nutzt die Schrift MesloLGS NF, wenn sie installiert ist. So erscheinen die Symbole eines Themes wie powerlevel10k. Ohne diese Schrift nutzt der Bereich die Monospace-Schrift des Systems.</li>
+</ul>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./plugin-git.html"><span class="c-docs-pager__label">Zurück</span>Git</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./plugin-voice-input.html"><span class="c-docs-pager__label">Weiter</span>Spracheingabe</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#so-oeffnest-du-den-bereich">So öffnest du den Bereich</a></li>
+            <li><a class="c-docs-nav__link" href="#tabs">Tabs</a></li>
+            <li><a class="c-docs-nav__link" href="#terminal-aus-einem-aktionen-menue-oeffnen">Terminal aus einem Aktionen-Menü öffnen</a></li>
+            <li><a class="c-docs-nav__link" href="#einen-befehlsblock-einfuegen-oder-ausfuehren">Einen Befehlsblock einfügen oder ausführen</a></li>
+            <li><a class="c-docs-nav__link" href="#die-ausgabe-eines-befehls-an-den-chat-senden">Die Ausgabe eines Befehls an den Chat senden</a></li>
+            <li><a class="c-docs-nav__link" href="#die-ausgabe-an-eine-session-geben">Die Ausgabe an eine Session geben</a></li>
+            <li><a class="c-docs-nav__link" href="#das-terminal-vom-handy-nutzen">Das Terminal vom Handy nutzen</a></li>
+            <li><a class="c-docs-nav__link" href="#grenzen">Grenzen</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>

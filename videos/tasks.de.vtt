@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.973
+Eine Aufgabe ist ein Stück Arbeit in einem Projekt.
+
+00:00:03.973 --> 00:00:08.196
+Jede Aufgabe ist eine Markdown-Datei im Ordner ihres Projekts.
+
+00:00:08.196 --> 00:00:10.580
+Öffne Aufgaben in der Seitenleiste.
+
+00:00:11.281 --> 00:00:13.953
+Such nach Id, Titel oder Jira-Schlüssel.
+
+00:00:13.953 --> 00:00:17.226
+Filtere nach Projekt, nach Typ oder nach Zustand.
+
+00:00:17.226 --> 00:00:23.841
+Die Schnellfilter zeigen die Aufgaben im Review, die laufenden Aufgaben und die fixierten Aufgaben.
+
+00:00:24.541 --> 00:00:32.541
+Jede Zeile hat ein Feld für den Zustand, die Aktionen der Aufgabe und eine Nadel, die eine wichtige Aufgabe oben hält.
+
+00:00:33.242 --> 00:00:41.167
+Das Board zeigt dieselben Aufgaben in ihren Phasen: im Backlog, in der Planung, in der Umsetzung, im Review und erledigt.
+
+00:00:41.167 --> 00:00:44.442
+Jede Karte zeigt den Schritt ihres Workflow-Laufs.
+
+00:00:45.141 --> 00:00:48.501
+Für eine neue Aufgabe wählst du Neue Aufgabe.
+
+00:00:48.501 --> 00:00:49.995
+Wähl zuerst den Typ.
+
+00:00:49.995 --> 00:00:54.101
+Jeder Typ hat eigene Zustände und eigene Eigenschaften.
+
+00:00:54.801 --> 00:00:59.121
+Wähl das Projekt, und schreib das Ziel und eine kurze Überschrift.
+
+00:01:03.104 --> 00:01:11.262
+Danach kommen die Eigenschaften des Typs: die Personas, der Jira-Schlüssel, der Branch, die Plan-Prüfung und der Worktree.
+
+00:01:11.262 --> 00:01:16.144
+Die Zusammenfassung zeigt jede Datei und jeden Zustand der neuen Aufgabe.
+
+00:01:16.845 --> 00:01:18.485
+Wähle Aufgabe erstellen.
+
+00:01:18.485 --> 00:01:23.885
+Opfold schreibt den Aufgabenordner, und die neue Aufgabe öffnet sich als Seite.

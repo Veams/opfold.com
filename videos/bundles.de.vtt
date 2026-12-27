@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:08.208
+Ein Bundle ist ein Satz von Dateien und Plugins für eine Art von Arbeit, zum Beispiel Personas, Skills, Prompt-Vorlagen und Workflows.
+
+00:00:08.208 --> 00:00:10.739
+Die Bundles findest du in den Einstellungen.
+
+00:00:11.443 --> 00:00:13.526
+Dieser Vault hat noch kein Bundle.
+
+00:00:13.526 --> 00:00:17.325
+Bundle hinzufügen zeigt die Bundles, die du hinzufügen kannst.
+
+00:00:17.325 --> 00:00:20.083
+Das Bundle Learning ist in der App enthalten.
+
+00:00:20.788 --> 00:00:24.772
+Weitere Bundles findest du in der Opfold-Bibliothek auf GitHub.
+
+00:00:24.772 --> 00:00:25.847
+Suche ein Bundle.
+
+00:00:25.847 --> 00:00:34.068
+Developers bringt fünf Personas für die Software-Arbeit und die Plugins für Git, Worktrees, Pull-Request-Reviews und das Terminal.
+
+00:00:34.772 --> 00:00:36.823
+Hinzufügen öffnet eine Vorschau.
+
+00:00:36.823 --> 00:00:43.172
+Die Vorschau zeigt die Version und die Quelle des Bundles und jede Datei, die das Bundle hinzufügt.
+
+00:00:43.875 --> 00:00:48.030
+Die Personas kommen in den Ordner 00 Context deines Vaults.
+
+00:00:48.030 --> 00:00:52.114
+Ein Schalter schaltet jede Datei aus, die du nicht willst.
+
+00:00:52.818 --> 00:00:55.801
+Das Bundle schaltet außerdem vier Plugins ein.
+
+00:00:55.801 --> 00:00:57.747
+Installieren fügt alles hinzu.
+
+00:00:57.747 --> 00:01:02.418
+Das Bundle lädt die Plugins Worktrees und PR Reviews aus der Bibliothek.
+
+00:01:03.120 --> 00:01:09.150
+Die Seite des Bundles zeigt seine Version, seine Quelle und die Ressourcen, die eingeschaltet sind.
+
+00:01:09.150 --> 00:01:12.135
+Aktualisieren lädt eine neue Version des Bundles.
+
+00:01:12.135 --> 00:01:15.120
+Das Papierkorb-Symbol entfernt das Bundle wieder.
+
+00:01:15.825 --> 00:01:19.159
+Die neuen Plugins erscheinen in der Symbolleiste.
+
+00:01:19.159 --> 00:01:23.310
+Worktrees führt Code aus, darum wartet es auf deine Freigabe.
+
+00:01:23.310 --> 00:01:26.305
+Das Video über Plugins zeigt diese Schritte.
+
+00:01:27.008 --> 00:01:30.298
+Die Personas liegen jetzt im Ordner 00 Context.
+
+00:01:30.298 --> 00:01:38.208
+Ein Agent liest sie, zum Beispiel für ein Review oder einen Plan, und du kannst sie wie jede andere Notiz ändern.
+
+00:01:41.388 --> 00:01:46.988
+Du kannst ein Bundle auch von einer Git-Adresse oder aus einem Ordner auf deinem Computer hinzufügen.
+
+00:01:51.503 --> 00:01:58.123
+Bundle erstellen packt deine eigenen Skills, Prompt-Vorlagen, Workflows und andere Dateien in ein Bundle.
+
+00:01:58.123 --> 00:02:01.023
+Gib ihm einen Namen und wähle die Dateien aus.
+
+00:02:03.439 --> 00:02:07.537
+Bundle erstellen schreibt das Bundle in einen Ordner, den du auswählst.
+
+00:02:07.537 --> 00:02:12.559
+Teile den Ordner oder lade ihn in Git hoch, dann kann ein anderer Vault ihn hinzufügen.
+
+00:02:13.260 --> 00:02:16.460
+Das nächste Video zeigt die Aufgaben und die Projekte.

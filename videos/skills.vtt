@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:06.055
+A skill is a set of instructions for an agent, for example how to plan a task.
+
+00:00:06.055 --> 00:00:09.687
+The skills live in the folder skills of your vault.
+
+00:00:09.687 --> 00:00:12.180
+Open the settings, and then Skills.
+
+00:00:12.879 --> 00:00:18.685
+The shared skills belong to the vault, so each person of the vault gets the same skills.
+
+00:00:18.685 --> 00:00:23.039
+Select a skill to read its name, its version, and its description.
+
+00:00:23.741 --> 00:00:27.375
+Each agent CLI reads the skills from its own folder.
+
+00:00:27.375 --> 00:00:34.221
+Sync all to agents copies the skills into the folders of Claude Code, Codex, and the other agents.
+
+00:00:34.924 --> 00:00:39.874
+To adapt a shared skill only for your computer, select Extend locally.
+
+00:00:39.874 --> 00:00:44.684
+Opfold copies the skill into a local skill, and you change the copy.
+
+00:00:45.384 --> 00:00:49.719
+A local skill knows the version of the shared skill that it extends.
+
+00:00:49.719 --> 00:00:53.544
+When the vault gets a new version, the local skill shows it.
+
+00:00:54.246 --> 00:00:56.685
+Show changes compares the two versions.
+
+00:00:56.685 --> 00:01:01.126
+Adapt your local skill when necessary, and then accept the new version.
+
+00:01:04.055 --> 00:01:06.239
+A skill can have a file opfold.
+
+00:01:06.239 --> 00:01:08.282
+yaml beside its instructions.
+
+00:01:08.282 --> 00:01:16.455
+The file tells Opfold which task status the skill needs, which status it sets, and which files the agent must write.
+
+00:01:17.157 --> 00:01:19.912
+In the chat, a slash shows the skills.
+
+00:01:19.912 --> 00:01:22.015
+Opfold reads the file opfold.
+
+00:01:22.015 --> 00:01:27.237
+yaml, checks the task, and records the step in the timeline of the task.
+
+00:01:27.940 --> 00:01:29.755
+That is the end of the tour.
+
+00:01:29.755 --> 00:01:31.700
+Fold your work into one place.

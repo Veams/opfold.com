@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:09.451
+A bundle is a set of files and plugins for one type of work, for example personas, skills, prompt templates, and workflows.
+
+00:00:09.451 --> 00:00:11.780
+The bundles are in the settings.
+
+00:00:12.483 --> 00:00:14.363
+This vault has no bundle yet.
+
+00:00:14.363 --> 00:00:17.474
+Add a bundle shows the bundles that you can add.
+
+00:00:17.474 --> 00:00:20.003
+The bundle Learning comes with the app.
+
+00:00:20.704 --> 00:00:23.998
+More bundles are in the Opfold library on GitHub.
+
+00:00:23.998 --> 00:00:25.342
+Search for a bundle.
+
+00:00:25.342 --> 00:00:33.744
+Developers brings five personas for software work and the plugins for Git, worktrees, pull request reviews, and the terminal.
+
+00:00:34.447 --> 00:00:35.685
+Add opens a preview.
+
+00:00:35.685 --> 00:00:41.567
+The preview shows the version and the source of the bundle, and each file that the bundle adds.
+
+00:00:42.273 --> 00:00:46.706
+The personas go into the folder 00 Context of your vault.
+
+00:00:46.706 --> 00:00:50.593
+A switch turns off each file that you do not want.
+
+00:00:51.296 --> 00:00:53.968
+The bundle also turns on four plugins.
+
+00:00:53.968 --> 00:00:55.585
+Install adds all of it.
+
+00:00:55.585 --> 00:01:00.576
+The bundle loads the plugins Worktrees and PR Reviews from the library.
+
+00:01:01.276 --> 00:01:07.584
+The page of the bundle shows its version, its source, and the resources that are on.
+
+00:01:07.584 --> 00:01:10.663
+Update loads a new version of the bundle.
+
+00:01:10.663 --> 00:01:13.516
+The bin icon removes the bundle again.
+
+00:01:14.220 --> 00:01:16.771
+The new plugins show in the icon bar.
+
+00:01:16.771 --> 00:01:20.286
+Worktrees runs code, so it waits for your approval.
+
+00:01:20.286 --> 00:01:23.180
+The video about plugins shows these steps.
+
+00:01:23.884 --> 00:01:27.014
+The personas are now in the folder 00 Context.
+
+00:01:27.014 --> 00:01:33.884
+An agent reads them, for example for a review or a plan, and you can change them like any other note.
+
+00:01:38.273 --> 00:01:42.353
+You can also add a bundle from a Git address or from a folder on your computer.
+
+00:01:48.346 --> 00:01:54.793
+Create a bundle packs your own skills, prompt templates, workflows, and other files into a bundle.
+
+00:01:54.793 --> 00:01:57.226
+Give it a name, and select the files.
+
+00:02:00.253 --> 00:02:04.283
+Create the bundle writes the bundle into a folder that you select.
+
+00:02:04.283 --> 00:02:08.253
+Share the folder or push it to Git, and another vault can add it.
+
+00:02:08.955 --> 00:02:11.755
+The next video shows the tasks and the projects.

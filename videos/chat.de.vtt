@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.758
+Im Chat arbeitest du mit einem Agenten.
+
+00:00:02.758 --> 00:00:05.653
+Eine neue Session beginnt mit dem Nachrichtenfeld.
+
+00:00:05.653 --> 00:00:09.127
+Das Feld schlägt einen nächsten Schritt deiner Aufgaben vor.
+
+00:00:09.127 --> 00:00:10.980
+Drück Tab, um ihn zu übernehmen.
+
+00:00:11.680 --> 00:00:14.710
+Der Plus-Button hängt Dateien an die Nachricht an.
+
+00:00:14.710 --> 00:00:19.920
+Das Agenten-Menü wählt den Agenten, das Modell und den Denkaufwand der nächsten Runde.
+
+00:00:21.153 --> 00:00:25.100
+Der Berechtigungsmodus legt fest, was der Agent darf.
+
+00:00:25.100 --> 00:00:26.888
+Nur lesen ändert nichts.
+
+00:00:26.888 --> 00:00:30.612
+Manuell fragt vor jeder Änderung und jedem Befehl.
+
+00:00:30.612 --> 00:00:35.230
+Änderungen annehmen ändert Dateien und fragt vor einem Befehl.
+
+00:00:35.230 --> 00:00:38.433
+YOLO nimmt jede Berechtigung ohne Frage an.
+
+00:00:39.141 --> 00:00:41.223
+Schreib deine Nachricht und sende sie.
+
+00:00:41.223 --> 00:00:43.141
+Der Agent antwortet in der Session.
+
+00:00:49.098 --> 00:00:54.892
+Unter einer Antwort startet Ab hier abzweigen eine Kopie der Session an dieser Stelle.
+
+00:00:54.892 --> 00:00:59.338
+Neue Session ab hier macht mit einem leeren Kontextfenster weiter.
+
+00:01:00.043 --> 00:01:03.072
+Der Ring zeigt, wie voll das Kontextfenster ist.
+
+00:01:03.072 --> 00:01:08.813
+Sein Menü startet eine neue Session mit einer Zusammenfassung oder mit der letzten Antwort.
+
+00:01:08.813 --> 00:01:12.283
+Eine neue Session spart Tokens in jeder späteren Runde.
+
+00:01:12.993 --> 00:01:21.153
+Der Blitz-Button öffnet das Aktionen-Menü: die Spracheingabe, die Prompt-Vorlagen, Später senden und Automatisch fortsetzen.
+
+00:01:21.857 --> 00:01:27.638
+Automatisch fortsetzen startet von selbst eine neue Session, wenn das Kontextfenster voll ist.
+
+00:01:27.638 --> 00:01:29.914
+Der Agent setzt die Arbeit dort fort.
+
+00:01:29.914 --> 00:01:33.297
+Wähle es einmal, um es für diese Session einzuschalten.
+
+00:01:33.999 --> 00:01:39.867
+Später senden schickt die Nachricht zu einer Zeit, die du wählst, zum Beispiel in einer Stunde.
+
+00:01:39.867 --> 00:01:43.759
+Nutze es, wenn sich ein Limit deines Tarifs später zurücksetzt.
+
+00:01:44.460 --> 00:01:48.620
+Der Code-Button oben zeigt jede Dateiänderung des Agenten als Diff.
+
+00:01:49.325 --> 00:01:51.965
+Das nächste Video zeigt die Prompt-Vorlagen.
