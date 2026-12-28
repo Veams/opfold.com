@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:08.515
+Ein Zeitplan startet Arbeit zu einer Zeit, die du festlegst: eine Chat-Session, einen Workflow-Lauf oder einen Team-Raum.
+
+00:00:08.515 --> 00:00:10.900
+Öffne Zeitpläne in der Seitenleiste.
+
+00:00:11.600 --> 00:00:14.939
+Jede Zeile beginnt mit der Zeit des nächsten Laufs.
+
+00:00:14.939 --> 00:00:22.400
+Unter dem Namen zeigt die Zeile den Rhythmus und was der Zeitplan startet, zum Beispiel einen Workflow jede Nacht.
+
+00:00:23.102 --> 00:00:26.643
+Der Schalter schaltet einen Zeitplan ein oder aus.
+
+00:00:26.643 --> 00:00:29.051
+Die Play-Taste startet ihn sofort.
+
+00:00:29.051 --> 00:00:31.742
+Das Abzeichen öffnet den letzten Lauf.
+
+00:00:32.444 --> 00:00:33.904
+Wähle Neuer Zeitplan.
+
+00:00:33.904 --> 00:00:39.258
+Unter Start wählst du eine Chat-Session, einen Workflow oder einen Team-Raum.
+
+00:00:39.258 --> 00:00:44.124
+Ein Workflow braucht eine Aufgabe, und ein Team-Raum braucht ein Team.
+
+00:00:44.824 --> 00:00:47.594
+Für eine Chat-Session schreibst du den Prompt.
+
+00:00:47.594 --> 00:00:51.327
+Dann wählst du den Agenten, das Modell und die Berechtigungen.
+
+00:00:51.327 --> 00:00:56.504
+Niemand schaut einer geplanten Session zu, darum ist Änderungen annehmen der Standard.
+
+00:00:57.205 --> 00:01:06.761
+Unter Wiederholen wählst du, wann der Zeitplan startet: einmal, jeden Tag, jeden Werktag, jede Woche oder mit einer Cron-Zeile.
+
+00:01:06.761 --> 00:01:11.125
+Dann gibst du dem Zeitplan einen Namen und speicherst ihn.
+
+00:01:11.827 --> 00:01:14.013
+Der neue Zeitplan steht in der Liste.
+
+00:01:14.013 --> 00:01:16.730
+Um ihn auszuprobieren, wähle seine Play-Taste.
+
+00:01:16.730 --> 00:01:20.627
+Die Session startet, und die Seitenleiste zeigt sie mit einer Uhr.
+
+00:01:22.152 --> 00:01:25.558
+Opfold führt die Zeitpläne aus, solange es offen ist.
+
+00:01:25.558 --> 00:01:33.912
+In den Einstellungen der Zeitpläne kann ein Hintergrundprozess die Workflow-Zeitpläne auch ausführen, wenn Opfold geschlossen ist.
+
+00:01:34.614 --> 00:01:38.134
+Das nächste Video zeigt die Ansicht Heute und den Posteingang.
