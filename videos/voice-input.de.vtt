@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.561
+Mit der Spracheingabe sprichst du, und Opfold schreibt den Text in das Nachrichtenfeld.
+
+00:00:05.561 --> 00:00:11.380
+Ein Whisper-Modell auf diesem Computer schreibt den Text, darum verlässt das Audio nie den Computer.
+
+00:00:12.082 --> 00:00:16.752
+Lade vor der ersten Aufnahme das Sprachmodell im Tab Einstellungen herunter.
+
+00:00:16.752 --> 00:00:18.595
+Whisper Small ist die Vorgabe.
+
+00:00:18.595 --> 00:00:24.002
+Der Download kommt von Hugging Face, und danach funktioniert das Modell ohne Verbindung.
+
+00:00:24.707 --> 00:00:28.475
+Die automatische Sprache erkennt die Sprache jeder Aufnahme.
+
+00:00:28.475 --> 00:00:30.547
+Eine feste Sprache ist schneller.
+
+00:00:31.250 --> 00:00:37.369
+Ein Modell kann den Text auch bereinigen: Es entfernt Füllwörter und setzt die Satzzeichen.
+
+00:00:37.369 --> 00:00:41.000
+Ein lokales Modell lässt den Text auf diesem Computer.
+
+00:00:41.000 --> 00:00:46.850
+Unter Meine Begriffe listest du die Wörter, die die Bereinigung richtig schreiben muss.
+
+00:00:47.552 --> 00:00:49.334
+Jetzt diktierst du im Chat.
+
+00:00:49.334 --> 00:00:53.228
+Klick in das Nachrichtenfeld und drück Umschalt, Befehl, D.
+
+00:00:53.228 --> 00:00:56.197
+Der Button wird rot, während Opfold aufnimmt.
+
+00:00:56.197 --> 00:00:59.232
+Sprich, und drück den Button dann noch einmal.
+
+00:01:01.480 --> 00:01:05.116
+Der Text kommt an der Cursor-Position in das Feld.
+
+00:01:05.116 --> 00:01:07.225
+Opfold sendet ihn nie selbst.
+
+00:01:07.225 --> 00:01:11.080
+Lies den Text, ändere ihn, wenn nötig, und sende ihn.
+
+00:01:11.779 --> 00:01:16.050
+Das Aktionen-Menü der Nachricht hat die Spracheingabe auch.
+
+00:01:16.050 --> 00:01:21.623
+Du kannst auch Umschalt, Befehl, D halten, sprechen und die Tasten loslassen.
+
+00:01:21.623 --> 00:01:23.795
+Escape verwirft eine Aufnahme.
+
+00:01:23.795 --> 00:01:28.499
+Ein Team-Raum und eine Wissensfrage haben die Spracheingabe auch.
+
+00:01:29.201 --> 00:01:32.777
+Das nächste Video zeigt die lokalen Modelle mit llama.
+
+00:01:32.777 --> 00:01:33.041
+cpp.

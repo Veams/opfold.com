@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.146
+Eine Prompt-Vorlage ist ein Prompt, den du immer wieder nutzt.
+
+00:00:04.146 --> 00:00:09.145
+Das Plugin Prompt-Vorlagen speichert jede Vorlage als Markdown-Datei in deinem Vault.
+
+00:00:09.145 --> 00:00:13.379
+Öffne die Vorlagen mit dem Anführungszeichen-Symbol in der Symbolleiste.
+
+00:00:14.082 --> 00:00:18.457
+Die Ansicht listet die Vorlagen des Ordners Prompts im Vorlagen-Ordner.
+
+00:00:18.457 --> 00:00:24.802
+Eine Vorlage kann einen Besitzer und eine Version haben, zum Beispiel von einem Team oder einem Bundle.
+
+00:00:25.504 --> 00:00:29.769
+Wähle eine Vorlage, und ihre Datei öffnet sich im Dateibereich.
+
+00:00:29.769 --> 00:00:34.304
+Dort kannst du den Text lesen und ändern, so wie jede andere Notiz.
+
+00:00:35.008 --> 00:00:38.080
+Neue Vorlage erstellt eine Vorlage in der App.
+
+00:00:38.080 --> 00:00:41.351
+Gib einen Namen und den Prompt ein und speichere.
+
+00:00:41.351 --> 00:00:43.888
+Die Datei kommt in den Ordner Prompts.
+
+00:00:48.376 --> 00:00:52.319
+Im Chat drückst du Umschalt, Befehl, P im Nachrichtenfeld.
+
+00:00:52.319 --> 00:00:54.699
+Die Liste der Vorlagen öffnet sich.
+
+00:00:54.699 --> 00:00:57.758
+Tippe einen Teil des Namens und drücke Enter.
+
+00:00:57.758 --> 00:01:01.496
+Der Text kommt an der Cursor-Position in die Nachricht.
+
+00:01:02.198 --> 00:01:05.685
+Ändere den Text, wenn nötig, und sende die Nachricht.
+
+00:01:05.685 --> 00:01:11.078
+Eine Vorlage hat keine Platzhalter, darum ergänzt du die Details in der Nachricht.
+
+00:01:11.781 --> 00:01:15.005
+Das Aktionen-Menü der Nachricht hat dieselbe Liste.
+
+00:01:15.005 --> 00:01:16.901
+Wähle Prompt-Vorlage einfügen.
+
+00:01:17.602 --> 00:01:21.154
+Die Plugin-Einstellungen fügen weitere Vorlagen-Ordner hinzu.
+
+00:01:21.154 --> 00:01:24.648
+Ein aktiviertes Plugin kann auch eigene Vorlagen mitbringen.
+
+00:01:24.648 --> 00:01:27.442
+Die Liste zeigt sie mit dem Plugin als Besitzer.
+
+00:01:28.149 --> 00:01:30.949
+Das nächste Video zeigt die Spracheingabe.

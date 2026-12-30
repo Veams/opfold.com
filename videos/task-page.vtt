@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.609
+Each task opens as a page.
+
+00:00:02.609 --> 00:00:06.260
+Open Tasks in the sidebar, and select a task.
+
+00:00:12.236 --> 00:00:16.956
+The header shows the title of the task, its state, and the path of the task file.
+
+00:00:18.509 --> 00:00:19.968
+The goal comes first.
+
+00:00:19.968 --> 00:00:23.649
+The ring shows how many acceptance criteria are done.
+
+00:00:23.649 --> 00:00:27.469
+A click on a criterion sets its check mark in the file.
+
+00:00:28.171 --> 00:00:34.491
+The working areas group the files of the task: plan, build, review, and ship.
+
+00:00:34.491 --> 00:00:37.691
+A file that no agent wrote yet is pale.
+
+00:00:38.392 --> 00:00:43.659
+Progress shows each step of the task with its skill, its agent, and its result.
+
+00:00:43.659 --> 00:00:47.192
+A workflow run and a skill in a chat both add a step.
+
+00:00:47.898 --> 00:00:52.858
+The working memory holds the focus, the open points, and the next action for the agents.
+
+00:00:53.559 --> 00:00:56.031
+Properties opens each field of the task.
+
+00:00:56.031 --> 00:00:59.799
+A change goes into the front matter of the task file at once.
+
+00:01:02.675 --> 00:01:06.015
+The toolbar has the state field and the pin.
+
+00:01:06.015 --> 00:01:11.555
+Actions starts a session, a workflow run, or an agent team with the task.
