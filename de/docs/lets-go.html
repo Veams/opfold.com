@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lass loslegen · Opfold-Dokumentation</title>
+    <meta name="description" content="Lass loslegen: Dokumentation von Opfold, der App, die deine Arbeit an einem Ort bündelt." />
+    <link rel="icon" href="../../favicon.ico?v=3" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../../icon.svg?v=3" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../../assets/site-R7VcgOOv.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/site-CEJoKfnl.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, Startseite">
+          <svg class="c-logo__mark" viewBox="0 0 150 104" aria-hidden="true"><use href="../../icons.svg#logo" /></svg>
+          <svg class="c-logo__name" viewBox="0 0 179 104" aria-hidden="true"><use href="../../icons.svg#logo-name" /></svg>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Warum Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Rundgang</a>
+          <a class="c-nav__link" href="../index.html#features">Funktionen</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Dokumentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../../docs/lets-go.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <button class="c-theme-switch" type="button" aria-label="Dunkles Design" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Seiten der Dokumentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./dashboard.html">Dashboard</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./lets-go.html" aria-current="page">Lass loslegen</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-terminal.html">Terminal</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-voice-input.html">Spracheingabe</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Dokumentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Dokumentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Einstieg</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault-Starter</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">Erste Schritte</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Grundlagen</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">Der Vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./dashboard.html">Dashboard</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./lets-go.html" aria-current="page">Lass loslegen</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Aufgaben und Projekte</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Wissensbasis</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates und Zweige</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Läufe</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Zeitpläne</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow-Datei</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Steuerung</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Eingang und Meldungen</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">KI-Monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Einstellungen</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Ein Plugin schreiben</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow-Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent-CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Wissenssuche</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Wissensgraph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-terminal.html">Terminal</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-voice-input.html">Spracheingabe</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Heute</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agentengedächtnis</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt-Vorlagen</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF-Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Aktionsblöcke</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Lokales LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Karteikarten</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Mehr</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Kommandozeile</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Fehlerbehebung</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Lass loslegen</h1>
+<figure class="c-video">
+  <video class="c-video__player" src="../../videos/lets-go.de.mp4" poster="../../videos/lets-go-poster.de.jpg" width="1920" height="1080" controls playsinline preload="metadata" aria-label="Video: Lass loslegen"></video>
+</figure>
+<p>„Lass loslegen“ macht aus einem Befehl einen Plan. Du sprichst oder schreibst, was du willst. Opfold teilt den Befehl in Schritte, prüft jeden Namen gegen deinen Vault und zeigt den Plan. Nichts läuft, bevor du den Plan freigibst.</p>
+<p>Ein Beispiel: „Erstelle eine Aufgabe für das Cookie-Banner. Plane sie mit dem Checkout Team. Starte nach der Planung den Workflow.“ Dieser Befehl ergibt einen Plan mit zwei Schritten und einem Gate:</p>
+<ol>
+<li>Aufgabe „Cookie-Banner“ erstellen.</li>
+<li>Checkout Team arbeitet daran · Aufgabe planen.</li>
+<li>Gate · Workflow nach dem Team.</li>
+</ol>
+<p>Ein Befehl mit mehr als einer Aufgabe bekommt eine Plandatei. Ihre Spuren laufen gleichzeitig. Siehe <a href="#plaene-mit-spuren">Pläne mit Spuren</a>.</p>
+<p>Der Bereich <strong>Lass loslegen</strong> plant auch deinen Tag, mit deinen Besprechungen, deinen Aufgaben und der Arbeit deiner Agenten. Siehe <a href="#der-tag">Der Tag</a>.</p>
+<h2 id="vor-dem-ersten-plan">Vor dem ersten Plan</h2>
+<p>„Lass loslegen“ nutzt zwei Modelle. Wähle sie unter <strong>Einstellungen &gt; Lass loslegen</strong>:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Modell</th>
+<th>Macht</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kurze Befehle</td>
+<td>Liest einen Befehl und macht seine Schritte. Ein kleines Modell antwortet schneller.</td>
+</tr>
+<tr>
+<td>Pläne mit Spuren</td>
+<td>Liest deine Aufgaben und den Code und teilt einen groben Text in Spuren. Ein starkes Modell macht bessere Pläne.</td>
+</tr>
+</tbody></table></div>
+<p>Mit <strong>Automatisch</strong> nutzt Opfold den ersten bereiten Agenten mit seinem Standardmodell.</p>
+<h2 id="einen-befehl-geben">Einen Befehl geben</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Wo</th>
+<th>Wie</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>In jeder App</td>
+<td>Drücke <code>⌥Leertaste</code> (<code>Alt+Leertaste</code> unter Windows und Linux). Opfold startet die Spracheingabe. Drücke die Tasten noch einmal, um die Spracheingabe zu beenden und den Befehl zu senden.</td>
+</tr>
+<tr>
+<td>Im Chat</td>
+<td>Öffne das Aktionsmenü der Nachricht und wähle <strong>Lass loslegen</strong>, oder drücke <code>⇧⌘L</code> (<code>Strg+Umschalt+L</code> unter Windows und Linux). Ein Hinweis über dem Nachrichtenfeld zeigt, dass der Modus an ist. Schreib oder sprich dann den Befehl und sende ihn.</td>
+</tr>
+<tr>
+<td>Im Panel der Menüleiste</td>
+<td>Wähle unter macOS <strong>Lass loslegen</strong> im Panel. Das Planfenster öffnet sich neben dem Panel mit einem Feld für den Befehl.</td>
+</tr>
+<tr>
+<td>In der Handy-App</td>
+<td>Wähle <strong>Lass loslegen</strong> auf der Startseite oder im Startmenü.</td>
+</tr>
+</tbody></table></div>
+<p>Die Spracheingabe braucht das Plugin Spracheingabe. Ein geschriebener Befehl braucht dieses Plugin nicht.</p>
+<h2 id="die-schritte-eines-plans">Die Schritte eines Plans</h2>
+<p>Ein Befehl kann mehr als einen Schritt haben. Ein Plan kann diese Arten von Schritten haben:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Schritt</th>
+<th>Macht</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aufgabe</td>
+<td>Erstellt eine Aufgabe, synchronisiert ein Jira-Issue in eine Aufgabe oder nutzt eine Aufgabe des Vaults.</td>
+</tr>
+<tr>
+<td>Team</td>
+<td>Ein Team arbeitet an der Aufgabe des Schritts davor, zum Beispiel schreibt es ihren Plan.</td>
+</tr>
+<tr>
+<td>Workflow</td>
+<td>Startet einen Workflow für die Aufgabe eines Schritts davor.</td>
+</tr>
+<tr>
+<td>Session</td>
+<td>Startet eine Chat-Session mit einem Prompt, und mit einem Skill, wenn der Befehl einen nennt.</td>
+</tr>
+<tr>
+<td>Datei</td>
+<td>Erstellt eine Datei: ein PDF oder ein Textformat wie CSV, JSON, Markdown oder HTML.</td>
+</tr>
+<tr>
+<td>Wissen</td>
+<td>Fragt die Wissensbasen des Vaults.</td>
+</tr>
+<tr>
+<td>Plugin</td>
+<td>Führt eine Aktion eines Plugins aus.</td>
+</tr>
+<tr>
+<td>Zeitplan</td>
+<td>Speichert eine Session für einen späteren Zeitpunkt, einmal oder immer wieder.</td>
+</tr>
+<tr>
+<td>Öffnen</td>
+<td>Öffnet einen Bereich, eine Einstellungsseite, eine Plugin-Seite oder eine Session der App.</td>
+</tr>
+</tbody></table></div>
+<p>Ein Teil des Befehls, der zu keiner Art passt, bekommt keinen Schritt.</p>
+<p>Ein Schritt mit einem Jira-Issue braucht eine Jira-Verbindung. Ohne Verbindung zeigt der Plan einen Hinweis, und die Aufgabe hat keinen Jira-Schlüssel.</p>
+<h2 id="dateien-erstellen-und-senden">Dateien erstellen und senden</h2>
+<p>Ein Beispiel: „Arbeite an Aufgabe 12. Wenn das Konzept fertig ist, mach ein PDF daraus und schick es dann per E-Mail an Ada.“ Dieser Befehl ergibt einen Plan mit vier Schritten:</p>
+<ol>
+<li>Die Aufgabe „Cookie-Banner“ nutzen.</li>
+<li>Eine Session starten.</li>
+<li>Die Datei concept.pdf erstellen.</li>
+<li>E-Mail schreiben ausführen.</li>
+</ol>
+<p><strong>Der Datei-Schritt.</strong> Opfold erstellt ein PDF aus einer Markdown-Datei, ohne Agenten. Jedes andere Format schreibt ein Agent: <code>csv</code>, <code>tsv</code>, <code>json</code>, <code>md</code>, <code>txt</code>, <code>html</code>, <code>xml</code> und <code>yaml</code>. Für Excel nutzt du <code>csv</code>.</p>
+<ul>
+<li>Die Datei liegt im Ordner <code>outputs</code> der Aufgabe. Ohne Aufgabe liegt sie im Eingang. Opfold überschreibt keine Datei: Eine zweite Datei bekommt eine Nummer im Namen.</li>
+<li>Wenn es die Quelle noch nicht gibt, zum Beispiel <code>concept.md</code>, wartet der Schritt. Er startet, sobald es die Datei gibt.</li>
+<li>Ein späterer Schritt bekommt die Datei mit <code>{{file}}</code> in einem Prompt oder in einem Feld. <code>{{files}}</code> gibt alle Dateien der Schritte davor.</li>
+</ul>
+<p><strong>Die E-Mail und die Chat-Nachricht.</strong> Das Plugin Microsoft 365 der <a href="./plugins.html">Opfold-Bibliothek</a> hat die Aktionen <strong>E-Mail schreiben</strong> und <strong>Teams-Nachricht senden</strong>. Sie brauchen den Schreibzugriff des Plugins. Der Agent findet die Person in deinen Kontakten, und du gibst jedes Senden in der App auf deinem Computer frei, auch mit <strong>YOLO</strong>. Der Schritt endet nach dem Senden. Wenn der Agent dich etwas fragt oder wenn du das Senden ablehnst, wartet der Schritt, und du machst in seiner Session weiter. Eine Teams-Nachricht hat keinen Anhang.</p>
+<h2 id="der-agent-eines-schritts">Der Agent eines Schritts</h2>
+<p>Ein Session-Schritt, ein Datei-Schritt, ein Wissens-Schritt, ein Plugin-Schritt und ein Zeitplan-Schritt laufen mit einem Agenten. Jeder dieser Schritte hat seinen eigenen Agenten, sein eigenes Modell und seinen eigenen Aufwand. Wenn der Befehl einen Agenten oder ein Modell nennt, zum Beispiel „Prüfe den Pull Request mit Codex“ oder „Frag die Wissensbasis mit Opus“, nutzt der Schritt ihn. Sonst nutzt der Schritt den ersten bereiten Agenten der Einstellungen mit seinem Standardmodell.</p>
+<p>Ein Agent, der nicht bereit ist, und ein Agent, den die Einstellungen nicht haben, geben einen Hinweis. Der Schritt nutzt dann den ersten bereiten Agenten.</p>
+<h2 id="sessions-verketten">Sessions verketten</h2>
+<p>Ein Session-Schritt kann die Arbeit des Session-Schritts direkt davor fortsetzen. Die Übergabe des Schritts legt fest, wie:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Übergabe</th>
+<th>Macht</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Neue Session</td>
+<td>Der Schritt startet eine neue Session.</td>
+</tr>
+<tr>
+<td>Gleiche Session</td>
+<td>Der Schritt sendet seinen Prompt als nächste Nachricht der Session des Schritts davor. Der Agent kennt die bisherige Arbeit. Wenn der Schritt einen anderen Agenten hat, bekommt dieser Agent die früheren Nachrichten als Text.</td>
+</tr>
+<tr>
+<td>Zusammenfassung</td>
+<td>Der Agent des Schritts davor schreibt eine Zusammenfassung für die Aufgabe des Schritts. Der Schritt startet dann den nächsten Teil dieser Session mit der Zusammenfassung, darum startet sein Agent mit einem leeren Kontextfenster.</td>
+</tr>
+</tbody></table></div>
+<p>Wenn der Befehl die Arbeit des Schritts davor fortsetzt, zum Beispiel „Prüfe Pull Request 42, dann behebe die Befunde“, nutzt der Plan <strong>Gleiche Session</strong>. Sag „mit einer Zusammenfassung“ oder „mit frischem Kontext“, um <strong>Zusammenfassung</strong> zu bekommen.</p>
+<ul>
+<li>Nur ein Session-Schritt nach einem Session-Schritt oder einem Plugin-Schritt kann eine Session fortsetzen.</li>
+<li>Ein Schritt mit einer Übergabe behält den Agenten des Schritts davor, wenn der Befehl keinen anderen Agenten nennt.</li>
+<li>Ein Schritt mit einer Übergabe wartet auf das Ende des Schritts davor.</li>
+<li>Das Ergebnis eines Session-Schritts zeigt den Anfang der letzten Antwort seines Agenten. <strong>Session öffnen</strong> zeigt die ganze Antwort.</li>
+</ul>
+<h2 id="fragen-und-gates">Fragen und Gates</h2>
+<ul>
+<li><strong>Eine Frage</strong> erscheint, wenn ein Wert unklar ist, zum Beispiel das Projekt einer neuen Aufgabe, oder das Jira-Issue, wenn die Suche mehr als eines findet. Beantworte jede Frage vor der Freigabe.</li>
+<li><strong>Ein Gate</strong> ist eine Entscheidung für später. Ein Workflow nach einem Team ist ein Gate: Opfold fragt, welcher Workflow läuft, wenn das Team fertig ist. Nach dem Plan eines Teams empfiehlt Opfold den Workflow <code>implement-code</code>, wenn der Vault ihn hat.</li>
+</ul>
+<h2 id="den-plan-pruefen">Den Plan prüfen</h2>
+<p>Das Planfenster zeigt den Befehl, jeden Schritt und die Werte jedes Schritts. Vor der Freigabe kannst du das tun:</p>
+<ul>
+<li><strong>Einen Schritt ändern:</strong> Wähle die Stift-Schaltfläche des Schritts.</li>
+<li><strong>Einen Schritt entfernen:</strong> Wähle die Papierkorb-Schaltfläche des Schritts.</li>
+<li><strong>Den Agenten eines Schritts ändern:</strong> Wähle die Agenten-Schaltfläche des Schritts. Die Auswahl ist dieselbe wie im Chat: der Agent, das Modell und der Aufwand.</li>
+<li><strong>Eine Session fortsetzen:</strong> Wähle <strong>Neue Session</strong>, <strong>Gleiche Session</strong> oder <strong>Zusammenfassung</strong> an einem Session-Schritt.</li>
+<li><strong>Zwei Schritte zusammen starten:</strong> Wähle <strong>Wartet</strong> an einem Schritt. Der Schritt zeigt dann <strong>Parallel</strong> und startet zusammen mit dem Schritt davor. Ein Schritt, der das Ergebnis des Schritts davor braucht, kann nicht zusammen mit ihm starten.</li>
+<li><strong>Den Zugriff des Agenten festlegen:</strong> Mit <strong>Bestätigen</strong> fragt der Agent vor jedem Befehl und jeder Änderung. Mit <strong>YOLO</strong> führt der Agent jeden Befehl und jedes Tool ohne Rückfrage aus.</li>
+<li><strong>Probelauf:</strong> zeigt die Eingaben, die jeder Schritt nutzen würde. Ein Probelauf ändert nichts. <strong>Zurück zum Plan</strong> öffnet den Plan wieder.</li>
+<li><strong>Alles freigeben:</strong> startet den Lauf.</li>
+<li><strong>Verwerfen:</strong> entfernt den Plan.</li>
+</ul>
+<h2 id="der-lauf">Der Lauf</h2>
+<p>Der Plan läuft im Hintergrund. Das Planfenster bleibt über den anderen Fenstern und zeigt den Fortschritt und das Ergebnis jedes Schritts. Das Panel der Menüleiste und die Handy-App zeigen denselben Plan. An einem Gate wartet der Plan auf deine Entscheidung. <strong>Stoppen</strong> beendet den Lauf.</p>
+<ul>
+<li>Ein neuer Befehl wartet, bis der laufende Plan endet.</li>
+<li>Opfold behält die letzten 20 Pläne aus kurzen Befehlen im Arbeitsspeicher. Ein Neustart der App entfernt sie. Die Aufgaben, die Sessions und die Läufe, die ein Plan gestartet hat, bleiben. Ein Plan mit Spuren ist eine Datei und bleibt deshalb.</li>
+</ul>
+<h2 id="der-tag">Der Tag</h2>
+<p>Der Bereich <strong>Lass loslegen</strong> hat zwei Tabs. <strong>Pläne</strong> zeigt die Pläne mit Spuren, und <strong>Tag</strong> zeigt den Ablauf eines Tages. Der Bereich öffnet sich mit den Plänen.</p>
+<p>Die linke Spalte zeigt deine Besprechungen und deine Blöcke. Die rechte Spalte zeigt die Arbeit deiner Agenten. Die Liste <strong>Nicht geplant</strong> zeigt jeden offenen Eintrag ohne Zeit.</p>
+<h3 id="was-auf-der-liste-steht">Was auf der Liste steht</h3>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Eintrag</th>
+<th>Woher er kommt</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agenten warten auf dich</td>
+<td>Die Gates der Workflow-Läufe, die Fragen der Pläne und die Ergebnisse, die du prüfst.</td>
+</tr>
+<tr>
+<td>Andere Personen warten auf dich</td>
+<td>Die offenen Pull Requests, die auf dein Review warten. Die GitHub CLI (<code>gh</code>) liest sie. Ohne <code>gh</code> hat die Liste keine Pull Requests.</td>
+</tr>
+<tr>
+<td>Deine Aufgaben</td>
+<td>Die Aufgaben in Arbeit und im Review und höchstens acht neue Aufgaben.</td>
+</tr>
+<tr>
+<td>Mails und Chats</td>
+<td>Ein Block für die ungelesenen Mails und Chats von Microsoft 365.</td>
+</tr>
+</tbody></table></div>
+<p>Die Zeit einer Aufgabe ist ihre Schätzung. Für eine Aufgabe ohne Schätzung schlägt Opfold eine Zeit vor und zeigt ein Fragezeichen. <strong>Vorschlag verwenden</strong> schreibt die Zeit in die Aufgabe.</p>
+<h3 id="den-tag-planen">Den Tag planen</h3>
+<ol>
+<li>Öffne den Tab <strong>Tag</strong> und wähle <strong>Tag vorschlagen</strong>. Opfold füllt die freie Zeit. Es nutzt keinen Agenten und keine Tokens.</li>
+<li>Ändere den Ablauf. Ziehe einen Block, oder wähle ihn aus und ändere seinen Beginn und seine Zeit. Trifft ein Block auf einen anderen Block, verschiebt Opfold den anderen Block.</li>
+<li>Wähle <strong>Hinzufügen</strong> für eine weitere Aufgabe, für einen eigenen Block oder für Agentenarbeit.</li>
+<li>Wähle <strong>Tag starten</strong>.</li>
+</ol>
+<p>Du kannst eine Änderung auch schreiben oder sprechen, zum Beispiel „Keine Fokusarbeit nach 15:00“. Das Modell der Einstellung <strong>Kurze Befehle</strong> liest den Satz. Opfold wendet die Änderung dann an.</p>
+<h3 id="arbeit-fuer-agenten">Arbeit für Agenten</h3>
+<p>Mit <strong>Hinzufügen &gt; Agentenarbeit</strong> wählst du eine Aufgabe und einen oder mehrere Workflows. <strong>Tag starten</strong> macht daraus einen Plan mit Spuren. Nach jedem Workflow wartet der Agent auf dich. Wähle den Block des Ergebnisses und dann <strong>Ergebnis freigeben</strong>. Danach beginnt der nächste Workflow.</p>
+<p>Die Länge eines Laufs ist der Median seiner früheren Läufe. Ein Workflow ohne früheren Lauf hat keine Schätzung.</p>
+<h3 id="dein-kalender">Dein Kalender</h3>
+<p>Opfold liest die Besprechungen deines Kalenders. Es kann deine Blöcke auch als belegte Zeit in den Kalender schreiben. Ein Plugin verbindet den Kalender, zum Beispiel <strong>Microsoft 365</strong> aus der Opfold-Bibliothek:</p>
+<ol>
+<li>Installiere das Plugin unter <strong>Einstellungen &gt; Plugins</strong> und gib es frei.</li>
+<li>Melde dich auf der Seite des Plugins an. Wenn Opfold deine Blöcke schreiben soll, schalte dort auch den Schreibzugriff ein.</li>
+<li>Wähle den Kalender unter <strong>Einstellungen &gt; Lass loslegen</strong>.</li>
+</ol>
+<p>Ein Vault, der den Kalender vor dieser Version genutzt hat, behält ihn, bis das Plugin ihn übernimmt.</p>
+<ul>
+<li><strong>Blöcke buchen</strong> zeigt eine Anfrage mit jedem neuen, geänderten und gelöschten Termin. Der Kalender ändert sich erst nach deiner Freigabe.</li>
+<li>Wenn du ohne diese Anfrage schreiben willst, schalte <strong>Vor jeder Kalender-Aktualisierung fragen</strong> in den Einstellungen aus. <strong>Kalender aktualisieren</strong> und <strong>Tag starten</strong> schreiben dann sofort. Ein Agent braucht immer deine Freigabe.</li>
+<li>Wenn du einen Block verschiebst, zeigt <strong>Kalender aktualisieren</strong> die Zahl der offenen Änderungen.</li>
+<li>Opfold ändert und löscht nur die Termine, die es selbst erstellt hat. Kein Termin hat Teilnehmende.</li>
+<li>Andere Personen können den Titel eines Termins sehen. Deshalb hat jeder Termin den Titel „Fokuszeit“. Die Einstellung <strong>Titel eines Blocks</strong> ändert den Titel in den Namen der Aufgabe oder des Pull Requests.</li>
+</ul>
+<p>Ohne Kalender funktioniert der Tag mit deinen Aufgaben und deinen eigenen Blöcken.</p>
+<h3 id="waehrend-des-tages">Während des Tages</h3>
+<ul>
+<li>Verschiebt sich eine Besprechung, verschiebt Opfold deine Blöcke und zeigt, was sich geändert hat.</li>
+<li>Ist ein Block an seinem Ende offen, fragt Opfold, ob du weitermachst, aufhörst oder fertig bist.</li>
+<li>30 Minuten vor dem Ende der Arbeitszeit bietet Opfold an, die offenen Einträge auf den nächsten Arbeitstag zu verschieben und den Tag abzuschließen.</li>
+<li>Nach einem Neustart der App sind die Agenten pausiert. Wähle <strong>Agenten fortsetzen</strong>.</li>
+<li><strong>Woche</strong> zeigt die freie Zeit jedes Arbeitstages von Montag bis Freitag.</li>
+</ul>
+<p>Das Dashboard hat das Widget <strong>Tag</strong> mit den nächsten Blöcken. Der <a href="./today.html#der-morgenbericht">Morgenbericht</a> hat einen Abschnitt für den Tagesplan.</p>
+<h3 id="die-datei-des-tages">Die Datei des Tages</h3>
+<p>Jeder Tag ist eine Markdown-Datei in <code>01 Inbox/_local/day-plans/</code>. Git ignoriert jeden Ordner <code>_local/</code>. Deshalb bleibt die Datei auf deinem Computer. Das Seitensymbol oben zeigt die Datei. Du kannst sie in einem Editor ändern:</p>
+<pre><code class="language-markdown">## You
+
+- [x] 08:30-09:00 review: Review #118: Kontaktformular reparieren
+- [ ] 09:00-11:00 focus: WEB task-002 · Angebot für den Relaunch
+
+## Not planned
+
+- [ ] 30m focus: Agentur anrufen
+</code></pre>
+<p>Wenn Opfold eine Zeile nicht lesen kann, zeigt die Seite die Nummer der Zeile, und Opfold ändert die Datei nicht.</p>
+<h3 id="einstellungen-des-tages">Einstellungen des Tages</h3>
+<p>Die Einstellungen sind unter <strong>Einstellungen &gt; Lass loslegen</strong>: der Kalender, der Titel eines Blocks, die Frage vor jeder Kalender-Aktualisierung, die Zeit zwischen zwei Abrufen, die Arbeitszeit, die festen Blöcke wie die Mittagspause und die Zeiten des Vorschlags.</p>
+<h2 id="plaene-mit-spuren">Pläne mit Spuren</h2>
+<p>Ein Plan mit Spuren ist für einen groben Text mit mehr als einer Aufgabe. Ein Planungsagent liest deine Aufgaben und den Code und schreibt dann eine Plandatei. Jede Spur enthält die Schritte einer Aufgabe in ihrer Reihenfolge. Die Spuren laufen gleichzeitig.</p>
+<h3 id="einen-plan-mit-spuren-machen">Einen Plan mit Spuren machen</h3>
+<ul>
+<li>Öffne den Bereich <strong>Lass loslegen</strong>, wähle <strong>Neuer Plan</strong> und sprich oder schreib den Text. Wähle dann <strong>Planen</strong>.</li>
+<li>Oder gib im Planfenster oder auf dem Handy einen Befehl mit mehr als einer Aufgabe. Opfold macht dann einen Plan mit Spuren.</li>
+<li>Oder wähle <strong>Ausführlich planen</strong> beim Plan eines kurzen Befehls.</li>
+</ul>
+<p>Der Planungsagent kann einige Minuten brauchen. Er kann dir Fragen stellen, bevor er den Plan schreibt. In dieser Zeit siehst du die Dateien, die er liest. Er nutzt das Modell der Einstellung <strong>Pläne mit Spuren</strong>.</p>
+<p>Prüfe den Plan und wähle <strong>Freigeben und starten</strong>. <strong>Probelauf</strong> zeigt die Eingaben jedes Schritts und führt nichts aus.</p>
+<h3 id="wo-du-die-plaene-siehst">Wo du die Pläne siehst</h3>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Wo</th>
+<th>Was</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Der Bereich <strong>Lass loslegen</strong></td>
+<td>Alle Pläne. Ein Plan zeigt zuerst die Schritte, die dich brauchen, und dann seine Spuren.</td>
+</tr>
+<tr>
+<td>Die Seitenleiste</td>
+<td>Den Abschnitt der Pläne und die Anzahl der Schritte, die dich brauchen.</td>
+</tr>
+<tr>
+<td>Der Posteingang</td>
+<td>Die Schritte, die dich brauchen.</td>
+</tr>
+<tr>
+<td>Die Seite eines Projekts oder einer Aufgabe</td>
+<td>Den offenen Plan des Projekts oder der Aufgabe.</td>
+</tr>
+<tr>
+<td>Das Planfenster</td>
+<td>Die Schritte, die dich brauchen. <strong>Alle Pläne</strong> öffnet sie von einem kurzen Befehl aus.</td>
+</tr>
+<tr>
+<td>Die Handy-App</td>
+<td>Die Pläne, die Schritte, die dich brauchen, und die Antworten. Die Schritte eines Plans änderst du am Computer.</td>
+</tr>
+</tbody></table></div>
+<h3 id="spuren-die-warten">Spuren, die warten</h3>
+<p>Eine Spur kann auf andere Spuren warten. Die wartende Spur steht unter der Spur, auf die sie wartet, und zeigt den Grund. Wenn ein Schritt dich braucht, nennt er jede Spur, die auf ihn wartet.</p>
+<h3 id="einen-plan-aendern">Einen Plan ändern</h3>
+<p>Du kannst einen Plan vor dem Start und während des Laufs ändern. Öffne eine Spur, um ihre Schritte zu sehen.</p>
+<ul>
+<li><strong>Füge einen Schritt hinzu</strong>, zwischen zwei Schritten oder am Ende einer Spur. Fülle das Formular aus, oder schreib einen Satz und lass Opfold die Schritte machen.</li>
+<li><strong>Ändere</strong>, verschiebe oder entferne einen Schritt, der noch nicht gestartet ist.</li>
+<li><strong>Füge eine Spur hinzu</strong> und wähle die Spuren, auf die sie wartet.</li>
+</ul>
+<p>Ein Plan mit Spuren hat die Schritte eines kurzen Plans und zwei weitere:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Schritt</th>
+<th>Macht</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Entscheidung</td>
+<td>Stellt dir eine Frage. Die Spur wartet auf deine Antwort. Die späteren Schritte bekommen die Antwort.</td>
+</tr>
+<tr>
+<td>Zusammenführen</td>
+<td>Mergt einen Pull Request oder wartet, bis du ihn mergst.</td>
+</tr>
+</tbody></table></div>
+<h3 id="ein-schritt-ist-fehlgeschlagen">Ein Schritt ist fehlgeschlagen</h3>
+<p>Nur die Spur des fehlgeschlagenen Schritts hält an, und die Spuren, die auf sie warten. Wähle eine dieser Aktionen:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Aktion</th>
+<th>Macht</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Erneut versuchen</td>
+<td>Setzt den Schritt an der Stelle fort, an der er fehlgeschlagen ist.</td>
+</tr>
+<tr>
+<td>Neuer Lauf</td>
+<td>Startet den Workflow ab seinem ersten Schritt.</td>
+</tr>
+<tr>
+<td>Ich habe es behoben</td>
+<td>Markiert den Schritt als erledigt und setzt die Spur fort.</td>
+</tr>
+<tr>
+<td>Überspringen</td>
+<td>Geht ohne Ergebnis zum nächsten Schritt.</td>
+</tr>
+</tbody></table></div>
+<p>Du kannst den fehlgeschlagenen Workflow auch im Bereich <strong>Workflows</strong>, auf dem Smartphone oder in einem Terminal erneut ausführen. Der Schritt folgt dann dem neuen Lauf, und die Spur geht nach dessen Erfolg weiter.</p>
+<p><strong>Ab hier erneut ausführen</strong> öffnet einen erledigten Schritt und jeden späteren Schritt seiner Spur wieder.</p>
+<h3 id="einstellungen-eines-plans">Einstellungen eines Plans</h3>
+<p>Jeder Plan hat diese Einstellungen. Die Standardwerte stehen in den Einstellungen der App unter <strong>Lass loslegen</strong>.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Einstellung</th>
+<th>Werte</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Spuren gleichzeitig</td>
+<td>1 bis 5. Der Standard ist 3.</td>
+</tr>
+<tr>
+<td>Pull Requests</td>
+<td>Mit <strong>Ich merge</strong> wartet die Spur, bis du den Pull Request mergst. Mit <strong>Opfold mergt</strong> macht Opfold einen Merge-Commit, wenn die Prüfungen bestanden sind und der Pull Request keinen Konflikt hat. Ohne Prüfungen im Repository fragt Opfold dich. Der Standard ist <strong>Ich merge</strong>.</td>
+</tr>
+<tr>
+<td>Befehle des Agenten</td>
+<td><strong>Bestätigen</strong> oder <strong>YOLO</strong>, wie in einem kurzen Plan.</td>
+</tr>
+</tbody></table></div>
+<p>Pläne verschiedener Projekte laufen gleichzeitig. Ein zweiter Plan desselben Projekts wartet auf den ersten Plan. Die App-Einstellung <strong>Spuren aller Pläne</strong> begrenzt die Spuren aller Pläne zusammen.</p>
+<h3 id="einen-plan-loeschen">Einen Plan löschen</h3>
+<p>Öffne den Plan und wähle <strong>Plan löschen</strong>. Die Plandatei kommt in den Papierkorb des Computers. Laufende Schritte stoppen. Die Aufgaben, die Sessions und die Läufe des Plans bleiben.</p>
+<h3 id="die-plandatei">Die Plandatei</h3>
+<p>Der Plan ist eine Markdown-Datei in <code>01 Inbox/_local/planning/</code>. Git ignoriert jeden Ordner <code>_local/</code>, deshalb bleibt die Datei auf deinem Computer. Opfold markiert jeden erledigten Schritt in der Datei. Nach einem Neustart der App ist ein laufender Plan pausiert. Wähle <strong>Weiter</strong>, um seine nächsten Schritte zu starten.</p>
+<p>Du kannst die Datei in einem Editor ändern. Die Wörter des Formats sind immer englisch:</p>
+<pre><code class="language-markdown">## Lane A: Prototypen der Einstellungen
+
+- [x] **A1** Session: Fünf Prototypen gestalten
+- [ ] **A2** Decision: Eine Variante auswählen
+  - options: Flach | Ruhige Karten | Geteilte Ansicht
+
+## Lane B: Bereich der Einstellungen
+
+waits for: A
+
+- [ ] **B1** Workflow: implement-code
+- [ ] **B2** Merge
+</code></pre>
+<p><strong>Plandatei</strong> oben im Plan öffnet die Datei. Wenn Opfold eine Zeile nicht lesen kann, zeigt der Plan die Nummer der Zeile und läuft nicht. Korrigiere die Zeile und wähle <strong>Erneut prüfen</strong>.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Vorherige und nächste Seite">
+          <a class="c-docs-pager__link" href="./chat.html"><span class="c-docs-pager__label">Zurück</span>Chat</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./tasks-and-projects.html"><span class="c-docs-pager__label">Weiter</span>Aufgaben und Projekte</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="Auf dieser Seite">
+          <p class="c-docs-nav__title">Auf dieser Seite</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#vor-dem-ersten-plan">Vor dem ersten Plan</a></li>
+            <li><a class="c-docs-nav__link" href="#einen-befehl-geben">Einen Befehl geben</a></li>
+            <li><a class="c-docs-nav__link" href="#die-schritte-eines-plans">Die Schritte eines Plans</a></li>
+            <li><a class="c-docs-nav__link" href="#dateien-erstellen-und-senden">Dateien erstellen und senden</a></li>
+            <li><a class="c-docs-nav__link" href="#der-agent-eines-schritts">Der Agent eines Schritts</a></li>
+            <li><a class="c-docs-nav__link" href="#sessions-verketten">Sessions verketten</a></li>
+            <li><a class="c-docs-nav__link" href="#fragen-und-gates">Fragen und Gates</a></li>
+            <li><a class="c-docs-nav__link" href="#den-plan-pruefen">Den Plan prüfen</a></li>
+            <li><a class="c-docs-nav__link" href="#der-lauf">Der Lauf</a></li>
+            <li><a class="c-docs-nav__link" href="#der-tag">Der Tag</a></li>
+            <li><a class="c-docs-nav__link" href="#plaene-mit-spuren">Pläne mit Spuren</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Bündle deine Arbeit an einem Ort. Entfalte dein Potenzial.</p>
+        <a class="c-footer__link" href="../privacy.html">Datenschutz</a>
+        <a class="c-footer__link" href="../impressum.html">Impressum</a>
+      </div>
+    </footer>
+  </body>
+</html>

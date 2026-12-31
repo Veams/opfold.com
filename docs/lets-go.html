@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Let’s go · Opfold documentation</title>
+    <meta name="description" content="Let’s go: documentation of Opfold, the app that folds your work into one place." />
+    <link rel="icon" href="../favicon.ico?v=3" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="../icon.svg?v=3" sizes="any" type="image/svg+xml" />
+    <script>
+      // The theme of the page: the choice of the visitor, or the color setting of the system.
+      // The script runs before the first paint, so the page does not change its colors after the load.
+      (() => {
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem('opfold-theme');
+        } catch {
+          // A browser without storage uses the color setting of the system.
+        }
+
+        document.documentElement.dataset.theme = stored ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/site-R7VcgOOv.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/site-CEJoKfnl.css">
+  </head>
+  <body>
+    <a class="c-skip-link" href="#main">Go to the content</a>
+
+    <header class="c-header">
+      <div class="c-header__inner r-container r-container--wide">
+        <a class="c-logo" href="../index.html" aria-label="Opfold, start page">
+          <svg class="c-logo__mark" viewBox="0 0 150 104" aria-hidden="true"><use href="../icons.svg#logo" /></svg>
+          <svg class="c-logo__name" viewBox="0 0 179 104" aria-hidden="true"><use href="../icons.svg#logo-name" /></svg>
+        </a>
+        <nav class="c-nav" aria-label="Website">
+          <a class="c-nav__link" href="../index.html#why">Why Opfold</a>
+          <a class="c-nav__link" href="../index.html#tour">Tour</a>
+          <a class="c-nav__link" href="../index.html#features">Features</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#teams">Teams</a>
+          <a class="c-nav__link c-nav__link--wide" href="../index.html#plugins">Plugins</a>
+          <a class="c-nav__link c-nav__link--docs is-active" href="./index.html" aria-current="true">Documentation</a>
+        </nav>
+        <a class="c-lang-switch" href="../de/docs/lets-go.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+        <button class="c-theme-switch" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="c-icon c-theme-switch__moon" aria-hidden="true"><use href="../icons.svg#moon" /></svg>
+          <svg class="c-icon c-theme-switch__sun" aria-hidden="true"><use href="../icons.svg#sun" /></svg>
+        </button>
+        <a class="c-button c-button--primary" href="../index.html#download">Download</a>
+      </div>
+    </header>
+
+    <div class="r-docs r-container r-container--wide">
+      <details class="c-docs-menu">
+        <summary class="c-docs-menu__summary">Pages of the documentation</summary>
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./dashboard.html">Dashboard</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./lets-go.html" aria-current="page">Let’s go</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-terminal.html">Terminal</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-voice-input.html">Voice input</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      <nav class="c-docs-side" aria-label="Documentation">
+        <ul class="c-docs-nav">
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Start</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./index.html">Documentation</a></li>
+              <li><a class="c-docs-nav__link" href="./getting-started.html">Getting started</a></li>
+              <li><a class="c-docs-nav__link" href="./vault-starters.html">Vault starters</a></li>
+              <li><a class="c-docs-nav__link" href="./first-steps.html">First steps</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">The basics</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./vault.html">The vault</a></li>
+              <li><a class="c-docs-nav__link" href="./bundles.html">Bundles</a></li>
+              <li><a class="c-docs-nav__link" href="./dashboard.html">Dashboard</a></li>
+              <li><a class="c-docs-nav__link" href="./chat.html">Chat</a></li>
+              <li><a class="c-docs-nav__link is-active" href="./lets-go.html" aria-current="page">Let’s go</a></li>
+              <li><a class="c-docs-nav__link" href="./tasks-and-projects.html">Tasks and projects</a></li>
+              <li><a class="c-docs-nav__link" href="./today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./knowledge-base.html">Knowledge base</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Workflows</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./workflows.html">Workflows</a></li>
+              <li><a class="c-docs-nav__link" href="./gates-and-branches.html">Gates and branches</a></li>
+              <li><a class="c-docs-nav__link" href="./runs.html">Runs</a></li>
+              <li><a class="c-docs-nav__link" href="./schedules.html">Schedules</a></li>
+              <li><a class="c-docs-nav__link" href="./teams.html">Teams</a></li>
+              <li><a class="c-docs-nav__link" href="./skills.html">Skills</a></li>
+              <li><a class="c-docs-nav__link" href="./workflow-file.html">Workflow file</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Control</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./inbox-and-notices.html">Inbox and notices</a></li>
+              <li><a class="c-docs-nav__link" href="./ai-monitor.html">AI monitor</a></li>
+              <li><a class="c-docs-nav__link" href="./settings.html">Settings</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">Plugins</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./plugins.html">Plugins</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-development.html">Write a plugin</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-workflow-orchestrator.html">Workflow Orchestrator</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-agent-clis.html">Agent CLIs</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-search.html">Knowledge Search</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-knowledge-graph.html">Knowledge Graph</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-atlassian.html">Atlassian</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-git.html">Git</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-terminal.html">Terminal</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-voice-input.html">Voice input</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-today.html">Today</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-memory.html">Agent memory</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-prompt-templates.html">Prompt templates</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-pdf-export.html">PDF Export</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-action-block.html">Action Blocks</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-local-llm.html">Local LLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-litellm.html">LiteLLM</a></li>
+              <li><a class="c-docs-nav__link" href="./plugin-flashcards.html">Flashcards</a></li>
+            </ul>
+          </li>
+          <li class="c-docs-nav__group">
+            <p class="c-docs-nav__title">More</p>
+            <ul class="c-docs-nav__list">
+              <li><a class="c-docs-nav__link" href="./command-line.html">Command line</a></li>
+              <li><a class="c-docs-nav__link" href="./troubleshooting.html">Troubleshooting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="c-docs-main" id="main">
+        <article class="c-prose">
+<h1>Let’s go</h1>
+<figure class="c-video">
+  <video class="c-video__player" src="../videos/lets-go.mp4" poster="../videos/lets-go-poster.jpg" width="1920" height="1080" controls playsinline preload="metadata" aria-label="Video: Let’s go"></video>
+</figure>
+<p>&quot;Let’s go&quot; makes a plan from one command. You speak or write what you want. Opfold splits the command into steps, checks each name against your vault, and shows the plan. Nothing runs before you approve the plan.</p>
+<p>An example: &quot;Create a task for the cookie banner. Plan it with the Checkout Team. After the planning, start the workflow.&quot; This command gives a plan with two steps and one gate:</p>
+<ol>
+<li>Create the task &quot;Cookie banner&quot;.</li>
+<li>Checkout Team works on it · Plan a task.</li>
+<li>Gate · Workflow after the team.</li>
+</ol>
+<p>A command with more than one task gets a plan file. Its lanes run at the same time. See <a href="#plans-with-lanes">Plans with lanes</a>.</p>
+<p>The area <strong>Let’s go</strong> also plans your day, with your meetings, your tasks, and the work of your agents. See <a href="#the-day">The day</a>.</p>
+<h2 id="before-the-first-plan">Before the first plan</h2>
+<p>&quot;Let’s go&quot; uses two models. Select them in <strong>Settings &gt; Let’s go</strong>:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Short commands</td>
+<td>Reads a command and makes its steps. A small model answers faster.</td>
+</tr>
+<tr>
+<td>Plans with lanes</td>
+<td>Reads your tasks and the code, and splits a rough text into lanes. A strong model makes better plans.</td>
+</tr>
+</tbody></table></div>
+<p>With <strong>Automatic</strong>, Opfold uses the first ready agent with its default model.</p>
+<h2 id="give-a-command">Give a command</h2>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Where</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>In each app</td>
+<td>Press <code>⌥Space</code> (<code>Alt+Space</code> on Windows and Linux). Opfold starts the voice input. Press the keys again to end the voice input and to send the command.</td>
+</tr>
+<tr>
+<td>In the chat</td>
+<td>Open the Actions menu of the message and select <strong>Let’s go</strong>, or press <code>⇧⌘L</code> (<code>Ctrl+Shift+L</code> on Windows and Linux). A hint above the message field shows that the mode is on. Then write or speak the command and send it.</td>
+</tr>
+<tr>
+<td>In the menu bar panel</td>
+<td>On macOS, select <strong>Let’s go</strong> in the panel. The plan window opens beside the panel with a field for the command.</td>
+</tr>
+<tr>
+<td>In the phone app</td>
+<td>Select <strong>Let’s go</strong> on the home screen or on the start sheet.</td>
+</tr>
+</tbody></table></div>
+<p>The voice input needs the plugin Voice input. A written command does not need this plugin.</p>
+<h2 id="the-steps-of-a-plan">The steps of a plan</h2>
+<p>One command can have more than one step. A plan can have these kinds of steps:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Task</td>
+<td>Creates a task, syncs a Jira issue into a task, or uses a task of the vault.</td>
+</tr>
+<tr>
+<td>Team</td>
+<td>A team works on the task of the step before, for example to write its plan.</td>
+</tr>
+<tr>
+<td>Workflow</td>
+<td>Starts a workflow for the task of a step before.</td>
+</tr>
+<tr>
+<td>Session</td>
+<td>Starts a chat session with a prompt, and with a skill when the command names one.</td>
+</tr>
+<tr>
+<td>File</td>
+<td>Creates a file: a PDF, or a text format such as CSV, JSON, Markdown, or HTML.</td>
+</tr>
+<tr>
+<td>Knowledge</td>
+<td>Asks the knowledge bases of the vault.</td>
+</tr>
+<tr>
+<td>Plugin</td>
+<td>Runs an action of a plugin.</td>
+</tr>
+<tr>
+<td>Schedule</td>
+<td>Saves a session for a later time, one time or again and again.</td>
+</tr>
+<tr>
+<td>Open</td>
+<td>Opens an area, a settings page, a plugin page, or a session of the app.</td>
+</tr>
+</tbody></table></div>
+<p>A part of the command that matches no kind gets no step.</p>
+<p>A step with a Jira issue needs a Jira connection. Without a connection, the plan shows a note, and the task has no Jira key.</p>
+<h2 id="create-and-send-files">Create and send files</h2>
+<p>An example: &quot;Work on task 12. When the concept is ready, make a PDF of it, and then send it to Ada by mail.&quot; This command gives a plan with four steps:</p>
+<ol>
+<li>Use the task &quot;Cookie banner&quot;.</li>
+<li>Start a session.</li>
+<li>Create the file concept.pdf.</li>
+<li>Run Write a mail.</li>
+</ol>
+<p><strong>The file step.</strong> Opfold makes a PDF from a Markdown file, without an agent. An agent writes each other format: <code>csv</code>, <code>tsv</code>, <code>json</code>, <code>md</code>, <code>txt</code>, <code>html</code>, <code>xml</code>, and <code>yaml</code>. For Excel, use <code>csv</code>.</p>
+<ul>
+<li>The file goes into the folder <code>outputs</code> of the task. Without a task, it goes into the inbox. Opfold overwrites no file: a second file gets a number in its name.</li>
+<li>When the source does not exist yet, for example <code>concept.md</code>, the step waits. It starts when the file exists.</li>
+<li>A later step gets the file with <code>{{file}}</code> in a prompt or in a field. <code>{{files}}</code> gives all files of the steps before.</li>
+</ul>
+<p><strong>The mail and the chat message.</strong> The plugin Microsoft 365 of the <a href="./plugins.html">Opfold library</a> has the actions <strong>Write a mail</strong> and <strong>Send a Teams message</strong>. They need the write access of the plugin. The agent finds the person in your contacts, and you approve each send in the app on your computer, also with <strong>YOLO</strong>. The step ends after the send. When the agent asks you something, or when you deny the send, the step waits, and you continue in its session. A Teams message has no attachment.</p>
+<h2 id="the-agent-of-a-step">The agent of a step</h2>
+<p>A session step, a file step, a knowledge step, a plugin step, and a schedule step run with an agent. Each of these steps has its own agent, model, and effort. When the command names an agent or a model, for example &quot;Review the pull request with Codex&quot; or &quot;Ask the knowledge base with Opus&quot;, the step uses it. Else the step uses the first ready agent of the settings with its default model.</p>
+<p>An agent that is not ready and an agent that the settings do not have give a note. The step then uses the first ready agent.</p>
+<h2 id="chain-sessions">Chain sessions</h2>
+<p>A session step can continue the work of the session step directly before it. The handover of the step sets how:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Handover</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>New session</td>
+<td>The step starts a new session.</td>
+</tr>
+<tr>
+<td>Same session</td>
+<td>The step sends its prompt as the next message of the session of the step before it. The agent knows the work so far. When the step has another agent, that agent gets the earlier messages as text.</td>
+</tr>
+<tr>
+<td>Summary</td>
+<td>The agent of the step before writes a summary for the job of the step. The step then starts the next part of that session with the summary, so its agent starts with an empty context window.</td>
+</tr>
+</tbody></table></div>
+<p>When the command continues the work of the step before, for example &quot;Review pull request 42, then fix the findings&quot;, the plan uses <strong>Same session</strong>. Say &quot;with a summary&quot; or &quot;with a fresh context&quot; to get <strong>Summary</strong>.</p>
+<ul>
+<li>Only a session step after a session step or a plugin step can continue a session.</li>
+<li>A step with a handover keeps the agent of the step before it, when the command names no other agent.</li>
+<li>A step with a handover waits for the end of the step before it.</li>
+<li>The result of a session step shows the start of the last answer of its agent. <strong>Open the session</strong> shows the full answer.</li>
+</ul>
+<h2 id="questions-and-gates">Questions and gates</h2>
+<ul>
+<li><strong>A question</strong> shows when a value is not clear, for example the project of a new task, or the Jira issue when the search finds more than one. Answer each question before the approval.</li>
+<li><strong>A gate</strong> is a decision for a later time. A workflow after a team is a gate: Opfold asks which workflow runs when the team ends. After the plan of a team, Opfold recommends the workflow <code>implement-code</code> when the vault has it.</li>
+</ul>
+<h2 id="check-the-plan">Check the plan</h2>
+<p>The plan window shows the command, each step, and the values of each step. Before the approval, you can do this:</p>
+<ul>
+<li><strong>Change a step:</strong> select the pencil button of the step.</li>
+<li><strong>Remove a step:</strong> select the trash button of the step.</li>
+<li><strong>Change the agent of a step:</strong> select the agent button of the step. The picker is the same as in the chat: the agent, the model, and the effort.</li>
+<li><strong>Continue a session:</strong> select <strong>New session</strong>, <strong>Same session</strong>, or <strong>Summary</strong> on a session step.</li>
+<li><strong>Start two steps together:</strong> select <strong>Waits</strong> on a step. The step then shows <strong>Parallel</strong>, and it starts together with the step before it. A step that needs the result of the step before it cannot start together with it.</li>
+<li><strong>Set the access of the agent:</strong> with <strong>Confirm</strong>, the agent asks before each command and each change. With <strong>YOLO</strong>, the agent runs each command and each tool without a question.</li>
+<li><strong>Dry run:</strong> shows the inputs that each step would use. A dry run changes nothing. <strong>Back to the plan</strong> opens the plan again.</li>
+<li><strong>Approve all:</strong> starts the run.</li>
+<li><strong>Discard:</strong> removes the plan.</li>
+</ul>
+<h2 id="the-run">The run</h2>
+<p>The plan runs in the background. The plan window stays above the other windows, and it shows the progress and the result of each step. The menu bar panel and the phone app show the same plan. At a gate, the plan waits for your decision. <strong>Stop</strong> ends the run.</p>
+<ul>
+<li>A new command waits until the plan in progress ends.</li>
+<li>Opfold keeps the last 20 plans of short commands in memory. A restart of the app removes them. The tasks, the sessions, and the runs that a plan started stay. A plan with lanes is a file, so it stays.</li>
+</ul>
+<h2 id="the-day">The day</h2>
+<p>The area <strong>Let’s go</strong> has two tabs. <strong>Plans</strong> shows the plans with lanes, and <strong>Day</strong> shows the schedule of one day. The area opens with the plans.</p>
+<p>The left column of the schedule shows your meetings and your blocks. The right column shows the work of your agents. The list <strong>Not planned</strong> shows each open item without a time.</p>
+<h3 id="what-is-on-the-list">What is on the list</h3>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Where it comes from</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agents wait for you</td>
+<td>The gates of the workflow runs, the questions of the plans, and the results that you check.</td>
+</tr>
+<tr>
+<td>Other persons wait for you</td>
+<td>The open pull requests that wait for your review. The GitHub CLI (<code>gh</code>) reads them. Without <code>gh</code>, the list has no pull requests.</td>
+</tr>
+<tr>
+<td>Your tasks</td>
+<td>The tasks in progress and in review, and at most eight new tasks.</td>
+</tr>
+<tr>
+<td>Mails and chats</td>
+<td>One block for the unread mails and chats of Microsoft 365.</td>
+</tr>
+</tbody></table></div>
+<p>The time of a task is its estimate. For a task without an estimate, Opfold proposes a time and shows a question mark. <strong>Use the proposal</strong> writes the time into the task.</p>
+<h3 id="plan-the-day">Plan the day</h3>
+<ol>
+<li>Open the tab <strong>Day</strong> and select <strong>Propose the day</strong>. Opfold fills the free time. It uses no agent and no tokens.</li>
+<li>Change the schedule. Drag a block, or select it and change its start and its time. When a block hits another block, Opfold moves the other block.</li>
+<li>Select <strong>Add</strong> for one more task, for an own block, or for agent work.</li>
+<li>Select <strong>Start the day</strong>.</li>
+</ol>
+<p>You can also write or speak a change, for example &quot;No focus work after 15:00&quot;. The model of the setting <strong>Short commands</strong> reads the sentence. Opfold then applies the change.</p>
+<h3 id="work-for-agents">Work for agents</h3>
+<p>With <strong>Add &gt; Agent work</strong>, you select a task and one or more workflows. <strong>Start the day</strong> makes one plan with lanes for this work. After each workflow, the agent waits for you. Select the block of the result, and then <strong>Approve the result</strong>. The next workflow then starts.</p>
+<p>The length of a run is the median of its earlier runs. A workflow without an earlier run has no estimate.</p>
+<h3 id="your-calendar">Your calendar</h3>
+<p>Opfold reads the meetings of your calendar. It can also write your blocks into the calendar as busy time. A plugin connects the calendar, for example <strong>Microsoft 365</strong> of the Opfold library:</p>
+<ol>
+<li>Install the plugin in <strong>Settings &gt; Plugins</strong>. Then approve the plugin.</li>
+<li>Sign in on the page of the plugin. To write your blocks, also turn on the write access there.</li>
+<li>Select the calendar in <strong>Settings &gt; Let’s go</strong>.</li>
+</ol>
+<p>A vault that already uses the calendar without a plugin keeps the calendar until a plugin registers it.</p>
+<ul>
+<li><strong>Book blocks</strong> shows one request with each new, changed, and deleted event. The calendar changes only after your approval.</li>
+<li>To write without this request, turn off <strong>Ask before each calendar update</strong> in the settings. <strong>Update the calendar</strong> and <strong>Start the day</strong> then write at once. An agent always needs your approval.</li>
+<li>When you move a block, <strong>Update the calendar</strong> shows the count of the open changes.</li>
+<li>Opfold changes and deletes only the events that it made. No event has attendees.</li>
+<li>Other persons can see the title of an event. Thus each event has the title &quot;Focus time&quot;. The setting <strong>Title of a block</strong> changes the title to the name of the task or the pull request.</li>
+</ul>
+<p>Without a calendar, the day works with your tasks and your own blocks.</p>
+<h3 id="during-the-day">During the day</h3>
+<ul>
+<li>When a meeting moves, Opfold moves your blocks and shows what changed.</li>
+<li>When a block is open at its end, Opfold asks if you continue, stop, or are done.</li>
+<li>30 minutes before the end of the work time, Opfold offers to move the open items to the next work day and to close the day.</li>
+<li>After a restart of the app, the agents are on pause. Select <strong>Continue the agents</strong>.</li>
+<li><strong>Week</strong> shows the free time of each work day from Monday to Friday.</li>
+</ul>
+<p>The dashboard has the widget <strong>Day</strong> with the next blocks. The <a href="./today.html#the-morning-brief">morning brief</a> has a section for the day plan.</p>
+<h3 id="the-file-of-the-day">The file of the day</h3>
+<p>Each day is a Markdown file in <code>01 Inbox/_local/day-plans/</code>. Git ignores each <code>_local/</code> folder, so the file stays on your computer. The page icon at the top shows the file. You can change it in an editor:</p>
+<pre><code class="language-markdown">## You
+
+- [x] 08:30-09:00 review: Review #118: Fix the contact form
+- [ ] 09:00-11:00 focus: WEB task-002 · Relaunch offer
+
+## Not planned
+
+- [ ] 30m focus: Call the agency
+</code></pre>
+<p>When Opfold cannot read a line, the page shows the number of the line, and Opfold does not change the file.</p>
+<h3 id="settings-of-the-day">Settings of the day</h3>
+<p>The settings are in <strong>Settings &gt; Let’s go</strong>: the calendar, the title of a block, the question before each calendar update, the time between two reads, the work time, the fixed blocks such as lunch, and the times of the proposal.</p>
+<h2 id="plans-with-lanes">Plans with lanes</h2>
+<p>A plan with lanes is for a rough text with more than one task. A planning agent reads your tasks and the code, and then writes a plan file. Each lane holds the steps of one task, in their order. The lanes run at the same time.</p>
+<h3 id="make-a-plan-with-lanes">Make a plan with lanes</h3>
+<ul>
+<li>Open the area <strong>Let’s go</strong>, select <strong>New plan</strong>, and speak or write the text. Then select <strong>Plan it</strong>.</li>
+<li>Or give a command with more than one task in the plan window or on the phone. Opfold then makes a plan with lanes.</li>
+<li>Or select <strong>Plan in detail</strong> on the plan of a short command.</li>
+</ul>
+<p>The planning agent can need some minutes. It can ask you some questions before it writes the plan. During this time, you see the files that it reads. It uses the model of the setting <strong>Plans with lanes</strong>.</p>
+<p>Check the plan and select <strong>Approve and start</strong>. <strong>Dry run</strong> shows the inputs of each step and runs nothing.</p>
+<h3 id="where-you-see-the-plans">Where you see the plans</h3>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Where</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The area <strong>Let’s go</strong></td>
+<td>All plans. A plan shows first the steps that need you, then its lanes.</td>
+</tr>
+<tr>
+<td>The sidebar</td>
+<td>The section of the plans, and the count of the steps that need you.</td>
+</tr>
+<tr>
+<td>The inbox</td>
+<td>The steps that need you.</td>
+</tr>
+<tr>
+<td>The page of a project or a task</td>
+<td>The open plan of the project or the task.</td>
+</tr>
+<tr>
+<td>The plan window</td>
+<td>The steps that need you. <strong>All plans</strong> opens it from a short command.</td>
+</tr>
+<tr>
+<td>The phone app</td>
+<td>The plans, the steps that need you, and the answers. You change the steps of a plan on the computer.</td>
+</tr>
+</tbody></table></div>
+<h3 id="lanes-that-wait">Lanes that wait</h3>
+<p>A lane can wait for other lanes. The waiting lane is below the lane that it waits for, and it shows the reason. When a step needs you, the step names each lane that waits for it.</p>
+<h3 id="change-a-plan">Change a plan</h3>
+<p>You can change a plan before its start and during its run. Open a lane to see its steps.</p>
+<ul>
+<li><strong>Add a step</strong> between two steps or at the end of a lane. Fill in the form, or write one sentence and let Opfold make the steps.</li>
+<li><strong>Change</strong>, move, or remove a step that did not start.</li>
+<li><strong>Add a lane</strong>, and select the lanes that it waits for.</li>
+</ul>
+<p>A plan with lanes has the steps of a short plan and two more:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Decision</td>
+<td>Asks you a question. The lane waits for your answer. The later steps get the answer.</td>
+</tr>
+<tr>
+<td>Merge</td>
+<td>Merges a pull request, or waits until you merge it.</td>
+</tr>
+</tbody></table></div>
+<h3 id="a-step-that-failed">A step that failed</h3>
+<p>Only the lane of the failed step stops, and the lanes that wait for it. Select one of these actions:</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Retry</td>
+<td>Continues the step at the place where it failed.</td>
+</tr>
+<tr>
+<td>New run</td>
+<td>Starts the workflow from its first step.</td>
+</tr>
+<tr>
+<td>I fixed it</td>
+<td>Marks the step as done and continues the lane.</td>
+</tr>
+<tr>
+<td>Skip</td>
+<td>Goes to the next step without a result.</td>
+</tr>
+</tbody></table></div>
+<p>You can also run the failed workflow again in the area <strong>Workflows</strong>, on the phone, or in a terminal. The step then follows the new run, and the lane continues after its success.</p>
+<p><strong>Run again from here</strong> opens a finished step and each later step of its lane again.</p>
+<h3 id="settings-of-a-plan">Settings of a plan</h3>
+<p>Each plan has these settings. The defaults are in the settings of the app, in <strong>Let’s go</strong>.</p>
+<div class="c-prose__table"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Values</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Lanes at a time</td>
+<td>1 to 5. The default is 3.</td>
+</tr>
+<tr>
+<td>Pull requests</td>
+<td>With <strong>I merge</strong>, the lane waits until you merge the pull request. With <strong>Opfold merges</strong>, Opfold makes a merge commit when the checks pass and the pull request has no conflict. When the repository has no checks, Opfold asks you. The default is <strong>I merge</strong>.</td>
+</tr>
+<tr>
+<td>Agent commands</td>
+<td><strong>Confirm</strong> or <strong>YOLO</strong>, as in a short plan.</td>
+</tr>
+</tbody></table></div>
+<p>Plans of different projects run at the same time. A second plan of the same project waits for the first plan. The app setting <strong>Lanes of all plans</strong> limits the lanes of all plans together.</p>
+<h3 id="delete-a-plan">Delete a plan</h3>
+<p>Open the plan and select <strong>Delete plan</strong>. The plan file goes into the trash of the computer. The steps in progress stop. The tasks, the sessions, and the runs of the plan stay.</p>
+<h3 id="the-plan-file">The plan file</h3>
+<p>The plan is a Markdown file in <code>01 Inbox/_local/planning/</code>. Git ignores each <code>_local/</code> folder, so the file stays on your computer. Opfold marks each finished step in the file. After a restart of the app, a plan in progress is on pause. Select <strong>Continue</strong> to start its next steps.</p>
+<p>You can change the file in an editor:</p>
+<pre><code class="language-markdown">## Lane A: Settings prototypes
+
+- [x] **A1** Session: Design five prototypes
+- [ ] **A2** Decision: Select a variant
+  - options: Flat | Quiet cards | Split view
+
+## Lane B: Settings area
+
+waits for: A
+
+- [ ] **B1** Workflow: implement-code
+- [ ] **B2** Merge
+</code></pre>
+<p><strong>Plan file</strong> at the top of the plan opens the file. When Opfold cannot read a line, the plan shows the number of the line and does not run. Correct the line and select <strong>Check again</strong>.</p>
+
+        </article>
+        <nav class="c-docs-pager" aria-label="Page before and next page">
+          <a class="c-docs-pager__link" href="./chat.html"><span class="c-docs-pager__label">Before</span>Chat</a>
+          <a class="c-docs-pager__link c-docs-pager__link--next" href="./tasks-and-projects.html"><span class="c-docs-pager__label">Next</span>Tasks and projects</a>
+        </nav>
+      </main>
+
+        <nav class="c-docs-toc" aria-label="On this page">
+          <p class="c-docs-nav__title">On this page</p>
+          <ul class="c-docs-nav__list">
+            <li><a class="c-docs-nav__link" href="#before-the-first-plan">Before the first plan</a></li>
+            <li><a class="c-docs-nav__link" href="#give-a-command">Give a command</a></li>
+            <li><a class="c-docs-nav__link" href="#the-steps-of-a-plan">The steps of a plan</a></li>
+            <li><a class="c-docs-nav__link" href="#create-and-send-files">Create and send files</a></li>
+            <li><a class="c-docs-nav__link" href="#the-agent-of-a-step">The agent of a step</a></li>
+            <li><a class="c-docs-nav__link" href="#chain-sessions">Chain sessions</a></li>
+            <li><a class="c-docs-nav__link" href="#questions-and-gates">Questions and gates</a></li>
+            <li><a class="c-docs-nav__link" href="#check-the-plan">Check the plan</a></li>
+            <li><a class="c-docs-nav__link" href="#the-run">The run</a></li>
+            <li><a class="c-docs-nav__link" href="#the-day">The day</a></li>
+            <li><a class="c-docs-nav__link" href="#plans-with-lanes">Plans with lanes</a></li>
+          </ul>
+        </nav>
+    </div>
+
+    <footer class="c-footer">
+      <div class="c-footer__inner r-container r-container--wide">
+        <p class="c-footer__text">Opfold · Fold your work into one place. Unfold your potential.</p>
+        <a class="c-footer__link" href="../privacy.html">Privacy</a>
+        <a class="c-footer__link" href="../impressum.html">Legal notice</a>
+      </div>
+    </footer>
+  </body>
+</html>
