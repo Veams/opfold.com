@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.483
+Opfold works with the AI agents on your computer.
+
+00:00:03.483 --> 00:00:08.660
+Before you start, make sure that Claude Code, Codex, or a similar agent is installed.
+
+00:00:09.362 --> 00:00:11.428
+Then log in to your agent.
+
+00:00:11.428 --> 00:00:16.908
+Open the terminal of Opfold with Shift, Command, T, and start Claude.
+
+00:00:16.908 --> 00:00:20.402
+Claude asks you to log in with your account.
+
+00:00:21.105 --> 00:00:24.497
+After the login, Opfold finds the agent.
+
+00:00:24.497 --> 00:00:28.312
+Next, choose the models that you want to use.
+
+00:00:28.312 --> 00:00:33.484
+Open the providers in the settings, and select Detect models.
+
+00:00:33.484 --> 00:00:36.705
+Opfold asks each agent for its models.
+
+00:00:37.411 --> 00:00:40.594
+Add each model that you want to see.
+
+00:00:40.594 --> 00:00:45.103
+Here, we add Opus and Sonnet for Claude, and GPT-5.
+
+00:00:45.103 --> 00:00:46.695
+5 Codex for Codex.
+
+00:00:46.695 --> 00:00:50.851
+The agent menu shows only these visible models.
+
+00:00:51.552 --> 00:00:52.823
+Your agent is ready.
+
+00:00:52.823 --> 00:00:55.872
+Write your first message, and the agent answers.
+
+00:01:03.170 --> 00:01:06.210
+Each chat can use another agent, model, and effort.
+
+00:01:06.210 --> 00:01:09.250
+Select them in the agent menu of the message field.
+
+00:01:09.953 --> 00:01:13.531
+You can also change the provider in the same session.
+
+00:01:13.531 --> 00:01:16.231
+Select Codex, and ask the next question.
+
+00:01:16.231 --> 00:01:21.633
+Opfold gives the earlier messages to Codex, so the chat continues without a gap.
+
+00:01:22.337 --> 00:01:25.570
+Opfold also prepares the context for each step.
+
+00:01:25.570 --> 00:01:33.826
+When a message names a task or starts with a skill command, Opfold adds the task, its status, and the rules of the step.
+
+00:01:33.826 --> 00:01:36.097
+The video about tasks shows this.
+
+00:01:36.801 --> 00:01:39.121
+The next video shows the basics of Opfold.

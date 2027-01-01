@@ -1,0 +1,223 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.992
+Knowledge holds the evergreen knowledge of your vault.
+
+00:00:03.992 --> 00:00:06.968
+An agent writes wiki articles from your notes.
+
+00:00:06.968 --> 00:00:10.719
+Then you ask a question, and the answer names its sources.
+
+00:00:10.719 --> 00:00:12.660
+Open Knowledge in the sidebar.
+
+00:00:13.361 --> 00:00:15.425
+The area has four tabs.
+
+00:00:15.425 --> 00:00:18.925
+Questions, Articles, Graph, and Upkeep.
+
+00:00:18.925 --> 00:00:23.681
+Each tab is one part of the work with your knowledge.
+
+00:00:24.384 --> 00:00:27.463
+Articles shows a card for each knowledge base.
+
+00:00:27.463 --> 00:00:30.743
+A project with a wiki folder is a knowledge base.
+
+00:00:30.743 --> 00:00:34.624
+The folder 03 Wiki is a knowledge base of the whole vault.
+
+00:00:35.327 --> 00:00:40.575
+Each card counts the sources, the articles, and the date of the newest article.
+
+00:00:40.575 --> 00:00:42.767
+Select Open to read the articles.
+
+00:00:43.467 --> 00:00:45.396
+The reader has three columns.
+
+00:00:45.396 --> 00:00:49.386
+The list of the articles, the article, and the front matter.
+
+00:00:49.386 --> 00:00:54.107
+An article is a Markdown file, so you can also change it in the editor.
+
+00:00:54.809 --> 00:00:58.159
+The front matter holds the facts of the article.
+
+00:00:58.159 --> 00:01:01.647
+A summary, one type, one collection, and the tags.
+
+00:01:01.647 --> 00:01:04.089
+The agent sets them at each update.
+
+00:01:04.790 --> 00:01:08.039
+To set the facts yourself, select Facts.
+
+00:01:08.039 --> 00:01:11.774
+Select the type, the collection, and the tags.
+
+00:01:11.774 --> 00:01:15.590
+Here, the interviews also get the tag checkout.
+
+00:01:16.296 --> 00:01:21.458
+Save the facts writes the front matter with the line facts by me.
+
+00:01:21.458 --> 00:01:23.999
+The agent then keeps your facts.
+
+00:01:23.999 --> 00:01:27.256
+This change needs no agent and no tokens.
+
+00:01:27.958 --> 00:01:32.975
+The graph shows the articles as points and their links as lines.
+
+00:01:32.975 --> 00:01:35.718
+Select a point to open the article.
+
+00:01:36.421 --> 00:01:40.535
+In Questions, select New question, and write the question.
+
+00:01:40.535 --> 00:01:43.656
+Opfold first searches the passages that fit.
+
+00:01:43.656 --> 00:01:47.061
+Then the agent answers only from these passages.
+
+00:01:50.243 --> 00:01:52.921
+The bar above the answer shows the four steps.
+
+00:01:52.921 --> 00:01:58.163
+The question, the wikis that it reads, the search with the cited passages, and the answer.
+
+00:01:58.866 --> 00:02:01.286
+The answer ends with the references.
+
+00:02:01.286 --> 00:02:04.646
+Each reference is an article that the answer used.
+
+00:02:04.646 --> 00:02:07.266
+Select a reference to open the article.
+
+00:02:07.967 --> 00:02:12.970
+Wikis of the question selects the knowledge bases for the next question.
+
+00:02:12.970 --> 00:02:16.443
+Select one wiki for a narrow answer, or all wikis.
+
+00:02:16.443 --> 00:02:18.250
+Each question is a thread.
+
+00:02:18.250 --> 00:02:21.167
+Select an earlier thread to read it again.
+
+00:02:21.869 --> 00:02:25.574
+To keep a good answer, select Save as an article.
+
+00:02:25.574 --> 00:02:28.749
+The agent writes the answer into the wiki.
+
+00:02:29.455 --> 00:02:32.507
+Upkeep keeps each knowledge base current.
+
+00:02:32.507 --> 00:02:34.962
+Each one goes through four steps.
+
+00:02:34.962 --> 00:02:39.055
+The sources, the wiki, the search index, and the check.
+
+00:02:39.991 --> 00:02:44.655
+Website Relaunch has one source that changed after the wiki.
+
+00:02:44.655 --> 00:02:45.744
+Select Update.
+
+00:02:45.744 --> 00:02:50.951
+The dialog shows the sources, the work of the agent, and the index.
+
+00:02:51.657 --> 00:02:56.807
+The agent reads only the changed sources, and writes the new and the changed articles.
+
+00:02:56.807 --> 00:03:02.137
+Start the update in the background, or in a chat session, where you can follow each step.
+
+00:03:02.838 --> 00:03:07.394
+The app builds the search index by itself, and it costs no tokens.
+
+00:03:07.394 --> 00:03:10.501
+The index of Website Relaunch has six chunks.
+
+00:03:10.501 --> 00:03:14.918
+The check looks for conflicts and for articles without a source.
+
+00:03:15.625 --> 00:03:19.679
+The check also proposes new tags and better types.
+
+00:03:19.679 --> 00:03:21.220
+Open the proposals.
+
+00:03:21.220 --> 00:03:27.465
+Accept a proposal, and the app writes it into the list and into each article.
+
+00:03:28.171 --> 00:03:31.448
+The gear opens the settings of the knowledge bases.
+
+00:03:31.448 --> 00:03:36.331
+Knowledge bases shows the wiki and the index of each base, with its sources.
+
+00:03:37.326 --> 00:03:40.268
+Search index selects the model of the search.
+
+00:03:40.268 --> 00:03:45.889
+The standard model understands German, English, and about one hundred other languages.
+
+00:03:45.889 --> 00:03:48.046
+The search runs on your computer.
+
+00:03:48.750 --> 00:03:56.156
+Update from sources sets the sources of each base, the folders that the agent must not read, and the prompt of the update.
+
+00:03:56.156 --> 00:03:59.070
+A schedule can start the update at a fixed time.
+
+00:03:59.776 --> 00:04:07.296
+Folders and plugins sets the wiki folders, and turns the plugins Knowledge Search and Knowledge Graph on or off.
+
+00:04:07.998 --> 00:04:11.727
+Types and tags holds the three lists that the agent uses.
+
+00:04:11.727 --> 00:04:13.296
+Each type has a meaning.
+
+00:04:13.296 --> 00:04:17.678
+The agent reads the meaning when it selects the type of an article.
+
+00:04:18.381 --> 00:04:21.345
+The tags show how many articles use them.
+
+00:04:21.345 --> 00:04:26.334
+The tag website is on each article, so the list marks it as too wide.
+
+00:04:26.334 --> 00:04:29.661
+A tag that is on each article divides nothing.
+
+00:04:30.361 --> 00:04:33.266
+To rename a tag, change its name and save.
+
+00:04:33.266 --> 00:04:36.654
+The app changes the front matter of each article.
+
+00:04:36.654 --> 00:04:42.601
+Merge moves the articles to another tag, and the old name becomes another word for it.
+
+00:04:43.306 --> 00:04:48.732
+Below the list, the app shows the values that articles use and the list does not hold.
+
+00:04:48.732 --> 00:04:51.066
+Select a value to add it to the list.
+
+00:04:51.769 --> 00:04:54.569
+The next video shows the skills of your agents.
